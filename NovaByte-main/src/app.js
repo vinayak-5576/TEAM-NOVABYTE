@@ -557,11 +557,24 @@ async function updateActiveRunnerData() {
 
   // Auto-set date range to the full span of the runner's data
   if (history.length > 0) {
-    const dates = history.map(r => r.Date).sort();
-    const earliest = dates[0];
-    const latest = dates[dates.length - 1];
-    document.getElementById("filterStartDate").value = earliest;
-    document.getElementById("filterEndDate").value = latest;
+    const parseTime = (dateStr) => {
+      if (!dateStr) return 0;
+      const parts = dateStr.split('-');
+      if (parts.length === 3 && parts[2].length === 4) {
+        return new Date(`${parts[2]}-${parts[1]}-${parts[0]}`).getTime();
+      }
+      return new Date(dateStr).getTime();
+    };
+
+    const toInputFormat = (timestamp) => {
+      const d = new Date(timestamp);
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    };
+
+    const sortedTimes = history.map(r => parseTime(r.Date)).sort((a, b) => a - b);
+
+    document.getElementById("filterStartDate").value = toInputFormat(sortedTimes[0]);
+    document.getElementById("filterEndDate").value = toInputFormat(sortedTimes[sortedTimes.length - 1]);
   }
 
   // Update sidebar level
