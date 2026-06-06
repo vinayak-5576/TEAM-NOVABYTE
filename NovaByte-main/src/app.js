@@ -1,4 +1,4 @@
-import { dbService, tryAutoInitFirebase, initFirebase } from "./firebase-db.js";
+import { dbService } from "./firebase-db.js";
 import { sendMessage, getApiKey, saveApiKey, hasApiKey, clearChatHistory, QUICK_ACTIONS } from "./chatbot.js";
 
 // Global Application State
@@ -107,13 +107,7 @@ function showView(viewId) {
 function updateAuthUI() {
   const authContainer = document.getElementById("authContainer");
   const appLayout = document.getElementById("appLayout");
-  const modeText = document.getElementById("currentModeText");
   const chatBubble = document.getElementById("chatBubbleBtn");
-
-  // Update mode badge in sidebar
-  const currentMode = dbService.getMode();
-  modeText.textContent = currentMode;
-  modeText.className = `mode-badge ${currentMode.toLowerCase().includes('firebase') ? 'firebase' : 'mock'}`;
 
   if (currentUser) {
     authContainer.style.display = "none";
@@ -661,17 +655,13 @@ document.addEventListener("DOMContentLoaded", async () => {
   // Set default logging date to today
   document.getElementById("logDate").value = new Date().toISOString().split('T')[0];
 
-  // Try auto init firebase config or seed mock database
+  // Initialize local mock database from CSV
   const loaderText = document.getElementById("loadingText");
   try {
-    const result = await tryAutoInitFirebase();
-    if (result.success) {
-      showToast("Connected to Firebase Firestore");
-    } else {
-      showToast("Running in Mock Mode. CSV preloaded.", "info");
-    }
+    await dbService.seedFromCSV();
+    showToast("Running Locally. CSV data loaded successfully.", "info");
   } catch (e) {
-    showToast("Error starting database: " + e.message, "error");
+    showToast("Error loading CSV: " + e.message, "error");
   } finally {
     // Hide loader
     document.getElementById("loadingOverlay").style.opacity = "0";
@@ -680,11 +670,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     }, 500);
   }
 
-  // Load configuration inputs if any saved config exists
-  const savedConfig = localStorage.getItem("athlete_recovery_firebase_config");
-  if (savedConfig) {
-    document.getElementById("configJson").value = JSON.stringify(JSON.parse(savedConfig), null, 2);
-  }
 
   // Always show the login page on start (no auto-login)
 
@@ -881,57 +866,6 @@ document.addEventListener("DOMContentLoaded", async () => {
       await updateActiveRunnerData();
     } else {
       showToast("Error saving workout: " + res.error, "error");
-    }
-  });
-
-  // --- BIND CONFIG MODAL ACTION ACTIONS ---
-
-  document.getElementById("openConfigBtn").addEventListener("click", () => {
-    document.getElementById("configModal").classList.add("active");
-  });
-
-  document.getElementById("closeConfigBtn").addEventListener("click", () => {
-    document.getElementById("configModal").classList.remove("active");
-  });
-
-  document.getElementById("useMockModeBtn").addEventListener("click", () => {
-    dbService.setMockMode();
-    document.getElementById("configModal").classList.remove("active");
-    updateAuthUI();
-    populateRunnersDropdown();
-    showToast("Reverted to Mock local storage database.", "info");
-  });
-
-  document.getElementById("firebaseConfigForm").addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const configStr = document.getElementById("configJson").value.trim();
-    if (!configStr) {
-      showToast("Please enter a valid Firebase configuration JSON object.", "error");
-      return;
-    }
-
-    try {
-      const config = JSON.parse(configStr);
-      const loader = document.getElementById("loadingOverlay");
-      loader.style.display = "flex";
-      loader.style.opacity = "1";
-      document.getElementById("loadingText").textContent = "Connecting to your Firebase project...";
-
-      const res = await initFirebase(config);
-
-      loader.style.opacity = "0";
-      setTimeout(() => loader.style.display = "none", 500);
-      document.getElementById("configModal").classList.remove("active");
-
-      if (res.success) {
-        showToast("Connected to Firebase live database!");
-        updateAuthUI();
-        await populateRunnersDropdown();
-      } else {
-        showToast("Firebase connection failed: " + res.error, "error");
-      }
-    } catch (err) {
-      showToast("Invalid JSON formatting: " + err.message, "error");
     }
   });
 
