@@ -1,0 +1,1351 @@
+Runner_ID,Runner_Level,Date,Workout_Type,Distance_km,Actual_Pace_min_per_km,Suggested_Pace_min_per_km,Workout_Completed,Fatigue_Score,Sleep_Hours,Perceived_Recovery_Score,Injury_Flag,Injury_Type,Runner_Notes
+R01,Beginner,01-05-2026,Easy Run,3.9,07:28,08:00,Yes,5.5,7.1,53,No,None,Ran faster than suggested again. Legs feel tight but keeping the streak alive.
+R01,Beginner,02-05-2026,Long Run,7.2,07:58,08:15,Yes,9.5,7.9,23,No,None,Ran faster than suggested again. Legs feel tight but keeping the streak alive.
+R01,Beginner,03-05-2026,Rest,,,,,7,5.3,34,No,None,"Rest day, but slept poorly. Still feeling a bit tired."
+R01,Beginner,04-05-2026,Rest,,,,,4.2,8.2,70,No,None,Active recovery day. Legs feel refreshed and ready.
+R01,Beginner,05-05-2026,Easy Run,4.5,07:32,08:00,Yes,6.7,7.7,47,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R01,Beginner,06-05-2026,Easy Run,4.3,07:36,08:00,Yes,9.7,9.8,26,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R01,Beginner,07-05-2026,Tempo Run,2.1,07:09,07:00,No,10,6,1,Yes,Ankle,"Felt some pain in Ankle yesterday, keeping it completely rested today."
+R01,Beginner,08-05-2026,Rest,,,,,6.9,7.1,4,Yes,Ankle,Complete rest. Waiting for Ankle to heal before running again.
+R01,Beginner,09-05-2026,Rest,,,,,4.2,7.9,28,Yes,Ankle,"Felt some pain in Ankle yesterday, keeping it completely rested today."
+R01,Beginner,10-05-2026,Rest,,,,,2.1,7.6,50,Yes,Ankle,Active rehab for Ankle. Doing mobility work today.
+R01,Beginner,11-05-2026,Rest,,,,,1,7.4,52,Yes,Ankle,Complete rest. Waiting for Ankle to heal before running again.
+R01,Beginner,12-05-2026,Rest,,,,,1,8.1,57,Yes,Ankle,"Felt some pain in Ankle yesterday, keeping it completely rested today."
+R01,Beginner,13-05-2026,Easy Run,4.6,07:35,08:00,Yes,4.8,5.7,47,No,None,Fatigued but forced myself through it. Heart rate was higher than normal.
+R01,Beginner,14-05-2026,Tempo Run,4.1,06:37,07:00,No,10,7.7,1,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R01,Beginner,15-05-2026,Rest,,,,,7.3,5.4,1,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R01,Beginner,16-05-2026,Rest,,,,,5.2,5.2,12,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R01,Beginner,17-05-2026,Rest,,,,,2.6,8.8,48,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R01,Beginner,18-05-2026,Rest,,,,,1,7.3,90,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R01,Beginner,19-05-2026,Easy Run,4,07:39,08:00,Yes,3.5,7.1,72,No,None,Ignored the suggested slow pace. Pushed hard to see what I could do.
+R01,Beginner,20-05-2026,Easy Run,3.8,07:31,08:00,Yes,6.5,8,47,No,None,Ran faster than suggested again. Legs feel tight but keeping the streak alive.
+R01,Beginner,21-05-2026,Tempo Run,3.9,06:38,07:00,No,10,7.5,1,Yes,Hamstring,Nursing my Hamstring. Feels a bit stiff but slowly improving.
+R01,Beginner,22-05-2026,Rest,,,,,7.3,5.4,1,Yes,Hamstring,Complete rest. Waiting for Hamstring to heal before running again.
+R01,Beginner,23-05-2026,Rest,,,,,5.1,5.8,15,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R01,Beginner,24-05-2026,Rest,,,,,2.8,7.8,45,Yes,Hamstring,"Felt some pain in Hamstring yesterday, keeping it completely rested today."
+R01,Beginner,25-05-2026,Rest,,,,,1,7.9,62,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R01,Beginner,26-05-2026,Rest,,,,,1,8.2,57,Yes,Hamstring,Active rehab for Hamstring. Doing mobility work today.
+R01,Beginner,27-05-2026,Easy Run,4.8,07:38,08:00,Yes,4,7,69,No,None,Ignored the suggested slow pace. Pushed hard to see what I could do.
+R01,Beginner,28-05-2026,Tempo Run,3.5,06:32,07:00,Yes,8.4,6.5,29,No,None,Fatigued but forced myself through it. Heart rate was higher than normal.
+R01,Beginner,29-05-2026,Easy Run,3.8,07:16,08:00,Yes,10,6.1,11,No,None,Fatigued but forced myself through it. Heart rate was higher than normal.
+R01,Beginner,30-05-2026,Long Run,7.1,07:44,08:15,Yes,10,6.3,7,No,None,Fatigued but forced myself through it. Heart rate was higher than normal.
+R02,Beginner,01-05-2026,Easy Run,4.2,07:33,08:00,Yes,4.5,7.6,65,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R02,Beginner,02-05-2026,Long Run,7.6,07:39,08:15,Yes,10,6.7,7,No,None,Ignored the suggested slow pace. Pushed hard to see what I could do.
+R02,Beginner,03-05-2026,Rest,,,,,7.2,6,27,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R02,Beginner,04-05-2026,Rest,,,,,4.4,8.1,64,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R02,Beginner,05-05-2026,Easy Run,4.7,07:37,08:00,Yes,6.9,7.8,42,No,None,Ignored the suggested slow pace. Pushed hard to see what I could do.
+R02,Beginner,06-05-2026,Easy Run,4.6,07:30,08:00,Yes,9.9,8.1,15,No,None,Ran faster than suggested again. Legs feel tight but keeping the streak alive.
+R02,Beginner,07-05-2026,Tempo Run,3.6,06:34,07:00,No,10,6.1,1,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R02,Beginner,08-05-2026,Rest,,,,,7.2,6.1,1,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R02,Beginner,09-05-2026,Rest,,,,,4.6,7.4,21,Yes,Shin,Complete rest. Waiting for Shin to heal before running again.
+R02,Beginner,10-05-2026,Rest,,,,,2.5,7.3,44,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R02,Beginner,11-05-2026,Rest,,,,,1,8.5,62,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R02,Beginner,12-05-2026,Rest,,,,,1,8.5,57,Yes,Shin,Complete rest. Waiting for Shin to heal before running again.
+R02,Beginner,13-05-2026,Rest,,,,,1,7.4,57,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R02,Beginner,14-05-2026,Rest,,,,,1,8.2,60,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R02,Beginner,15-05-2026,Easy Run,4.2,07:27,08:00,Yes,4,6.9,66,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R02,Beginner,16-05-2026,Long Run,6.5,07:57,08:15,Yes,8,7.7,35,No,None,Ignored the suggested slow pace. Pushed hard to see what I could do.
+R02,Beginner,17-05-2026,Rest,,,,,5.6,5.9,51,No,None,"Rest day, but slept poorly. Still feeling a bit tired."
+R02,Beginner,18-05-2026,Rest,,,,,3.3,7.6,78,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R02,Beginner,19-05-2026,Easy Run,4.9,07:33,08:00,Yes,5.8,7.5,51,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R02,Beginner,20-05-2026,Easy Run,4.2,07:28,08:00,Yes,8.8,6.6,27,No,None,Fatigued but forced myself through it. Heart rate was higher than normal.
+R02,Beginner,21-05-2026,Tempo Run,4.3,06:36,07:00,Yes,10,6.9,13,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R02,Beginner,22-05-2026,Easy Run,4.9,07:17,08:00,No,10,6.2,1,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R02,Beginner,23-05-2026,Rest,,,,,7.1,6.4,1,Yes,Hamstring,"Felt some pain in Hamstring yesterday, keeping it completely rested today."
+R02,Beginner,24-05-2026,Rest,,,,,4.7,6.7,21,Yes,Hamstring,Nursing my Hamstring. Feels a bit stiff but slowly improving.
+R02,Beginner,25-05-2026,Rest,,,,,2.6,7.3,41,Yes,Hamstring,Active rehab for Hamstring. Doing mobility work today.
+R02,Beginner,26-05-2026,Rest,,,,,1,7.8,59,Yes,Hamstring,Complete rest. Waiting for Hamstring to heal before running again.
+R02,Beginner,27-05-2026,Rest,,,,,1,7.9,57,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R02,Beginner,28-05-2026,Rest,,,,,1,8,56,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R02,Beginner,29-05-2026,Rest,,,,,1,7.8,55,Yes,Hamstring,"Felt some pain in Hamstring yesterday, keeping it completely rested today."
+R02,Beginner,30-05-2026,Rest,,,,,1,7.9,58,Yes,Hamstring,Active rehab for Hamstring. Doing mobility work today.
+R03,Beginner,01-05-2026,Rest,,,,,1,8.4,97,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R03,Beginner,02-05-2026,Long Run,6.7,08:21,08:15,Yes,4.5,8,65,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R03,Beginner,03-05-2026,Rest,,,,,2.3,7.8,77,No,None,Active recovery day. Legs feel refreshed and ready.
+R03,Beginner,04-05-2026,Rest,,,,,1,8.7,100,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R03,Beginner,05-05-2026,Easy Run,3.6,07:59,08:00,Yes,2,7.9,86,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R03,Beginner,06-05-2026,Rest,,,,,1,7.9,92,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R03,Beginner,07-05-2026,Easy Run,4.7,08:04,08:00,Yes,2,7.9,85,No,None,Great session. Felt fully recovered and executed the plan as written.
+R03,Beginner,08-05-2026,Rest,,,,,1,8.1,88,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R03,Beginner,09-05-2026,Long Run,6.7,08:20,08:15,Yes,4.5,7.6,62,No,None,Great session. Felt fully recovered and executed the plan as written.
+R03,Beginner,10-05-2026,Rest,,,,,2.2,8.2,83,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R03,Beginner,11-05-2026,Rest,,,,,1,8.5,93,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R03,Beginner,12-05-2026,Easy Run,4.3,07:59,08:00,Yes,2,8.3,91,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R03,Beginner,13-05-2026,Rest,,,,,1,7.4,89,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R03,Beginner,14-05-2026,Easy Run,4.4,08:14,08:00,Yes,2,7.8,86,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R03,Beginner,15-05-2026,Rest,,,,,1,8.4,94,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R03,Beginner,16-05-2026,Long Run,7.7,08:14,08:15,Yes,4.5,8.3,69,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R03,Beginner,17-05-2026,Rest,,,,,2.1,8.7,88,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R03,Beginner,18-05-2026,Rest,,,,,1,8.6,100,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R03,Beginner,19-05-2026,Easy Run,4.7,07:56,08:00,Yes,2,7.6,84,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R03,Beginner,20-05-2026,Rest,,,,,1,7.9,91,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R03,Beginner,21-05-2026,Easy Run,4.7,07:57,08:00,Yes,2,7.9,83,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R03,Beginner,22-05-2026,Rest,,,,,1,7.9,95,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R03,Beginner,23-05-2026,Long Run,7.3,08:18,08:15,Yes,4.5,8.2,63,No,None,Great session. Felt fully recovered and executed the plan as written.
+R03,Beginner,24-05-2026,Rest,,,,,2.2,8.2,86,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R03,Beginner,25-05-2026,Rest,,,,,1,7.6,98,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R03,Beginner,26-05-2026,Easy Run,4.8,08:05,08:00,Yes,2,7,85,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R03,Beginner,27-05-2026,Rest,,,,,1,7.9,90,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R03,Beginner,28-05-2026,Easy Run,3.6,07:59,08:00,Yes,2,8,85,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R03,Beginner,29-05-2026,Rest,,,,,1,9,100,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R03,Beginner,30-05-2026,Long Run,7.6,08:18,08:15,Yes,4.5,8.2,66,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R04,Beginner,01-05-2026,Rest,,,,,4.9,7,24,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R04,Beginner,02-05-2026,Rest,,,,,2.6,8,37,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R04,Beginner,03-05-2026,Rest,,,,,1,8.9,64,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R04,Beginner,04-05-2026,Rest,,,,,1,8,58,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R04,Beginner,05-05-2026,Rest,,,,,1,7.5,55,Yes,Shin,Complete rest. Waiting for Shin to heal before running again.
+R04,Beginner,06-05-2026,Easy Run,1.6,08:36,08:00,Yes,2.1,7.6,82,No,None,Recovery is going well. Mileage starting to feel normal again.
+R04,Beginner,07-05-2026,Rest,,,,,1,7,87,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R04,Beginner,08-05-2026,Rest,,,,,1,7.7,98,No,None,Active recovery day. Legs feel refreshed and ready.
+R04,Beginner,09-05-2026,Easy Run,2.5,08:53,08:00,Yes,1.6,7.1,87,No,None,No pain at all. Pace is coming back naturally.
+R04,Beginner,10-05-2026,Rest,,,,,1,6.3,89,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R04,Beginner,11-05-2026,Rest,,,,,1,8,97,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R04,Beginner,12-05-2026,Rest,,,,,1,7,84,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R04,Beginner,13-05-2026,Easy Run,3.1,08:33,08:00,Yes,1.6,7.4,82,No,None,Recovery is going well. Mileage starting to feel normal again.
+R04,Beginner,14-05-2026,Rest,,,,,1,7.2,85,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R04,Beginner,15-05-2026,Rest,,,,,1,8.5,96,No,None,Active recovery day. Legs feel refreshed and ready.
+R04,Beginner,16-05-2026,Easy Run,4.5,08:25,08:00,Yes,1.6,7.3,86,No,None,No pain at all. Pace is coming back naturally.
+R04,Beginner,17-05-2026,Rest,,,,,1,7.4,94,No,None,Active recovery day. Legs feel refreshed and ready.
+R04,Beginner,18-05-2026,Rest,,,,,1,6.2,83,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R04,Beginner,19-05-2026,Rest,,,,,1,8.2,90,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R04,Beginner,20-05-2026,Easy Run,3.8,07:50,08:00,Yes,2,7.2,77,No,None,Recovery is going well. Mileage starting to feel normal again.
+R04,Beginner,21-05-2026,Rest,,,,,1,8.5,99,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R04,Beginner,22-05-2026,Rest,,,,,1,6.6,82,No,None,Active recovery day. Legs feel refreshed and ready.
+R04,Beginner,23-05-2026,Easy Run,4.7,07:52,08:00,Yes,2,7.9,83,No,None,No pain at all. Pace is coming back naturally.
+R04,Beginner,24-05-2026,Rest,,,,,1,8.9,100,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R04,Beginner,25-05-2026,Rest,,,,,1,7.2,99,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R04,Beginner,26-05-2026,Rest,,,,,1,8,91,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R04,Beginner,27-05-2026,Easy Run,3.6,07:55,08:00,Yes,2,7.9,88,No,None,Recovery is going well. Mileage starting to feel normal again.
+R04,Beginner,28-05-2026,Rest,,,,,1,7,86,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R04,Beginner,29-05-2026,Rest,,,,,1,7.1,94,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R04,Beginner,30-05-2026,Easy Run,4.8,07:54,08:00,Yes,2,8.4,84,No,None,Felt stable and strong. Glad to be back in consistent training.
+R05,Beginner,01-05-2026,Rest,,,,,4.8,7.3,20,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R05,Beginner,02-05-2026,Rest,,,,,2.7,7.4,45,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R05,Beginner,03-05-2026,Rest,,,,,1,7.2,54,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R05,Beginner,04-05-2026,Rest,,,,,1,8.4,62,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R05,Beginner,05-05-2026,Rest,,,,,1,7.7,61,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R05,Beginner,06-05-2026,Easy Run,1.7,08:25,08:00,Yes,2.1,7.2,81,No,None,Recovery is going well. Mileage starting to feel normal again.
+R05,Beginner,07-05-2026,Rest,,,,,1,7.7,93,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R05,Beginner,08-05-2026,Rest,,,,,1,5.4,80,No,None,"Rest day, but slept poorly. Still feeling a bit tired."
+R05,Beginner,09-05-2026,Easy Run,2.8,08:41,08:00,Yes,1.6,7.6,80,No,None,Recovery is going well. Mileage starting to feel normal again.
+R05,Beginner,10-05-2026,Rest,,,,,1,7.5,93,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R05,Beginner,11-05-2026,Rest,,,,,1,8.1,95,No,None,Active recovery day. Legs feel refreshed and ready.
+R05,Beginner,12-05-2026,Rest,,,,,1,6.5,90,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R05,Beginner,13-05-2026,Easy Run,4,08:55,08:00,Yes,1.6,7.8,87,No,None,No pain at all. Pace is coming back naturally.
+R05,Beginner,14-05-2026,Rest,,,,,1,6.3,87,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R05,Beginner,15-05-2026,Rest,,,,,1,7.2,95,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R05,Beginner,16-05-2026,Easy Run,4.5,08:27,08:00,Yes,1.6,7.8,80,No,None,Recovery is going well. Mileage starting to feel normal again.
+R05,Beginner,17-05-2026,Rest,,,,,1,6.9,86,No,None,Active recovery day. Legs feel refreshed and ready.
+R05,Beginner,18-05-2026,Rest,,,,,1,8.1,96,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R05,Beginner,19-05-2026,Rest,,,,,1,7.7,91,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R05,Beginner,20-05-2026,Easy Run,3.5,07:59,08:00,Yes,2,8.5,88,No,None,No pain at all. Pace is coming back naturally.
+R05,Beginner,21-05-2026,Rest,,,,,1,7.9,91,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R05,Beginner,22-05-2026,Rest,,,,,1,7.4,85,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R05,Beginner,23-05-2026,Easy Run,4.3,07:57,08:00,Yes,2,7.6,84,No,None,Felt stable and strong. Glad to be back in consistent training.
+R05,Beginner,24-05-2026,Rest,,,,,1,7.4,91,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R05,Beginner,25-05-2026,Rest,,,,,1,7.3,91,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R05,Beginner,26-05-2026,Rest,,,,,1,6,84,No,None,Active recovery day. Legs feel refreshed and ready.
+R05,Beginner,27-05-2026,Easy Run,4.9,07:50,08:00,Yes,2,7.9,79,No,None,Felt stable and strong. Glad to be back in consistent training.
+R05,Beginner,28-05-2026,Rest,,,,,1,7.6,93,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R05,Beginner,29-05-2026,Rest,,,,,1,7.7,94,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R05,Beginner,30-05-2026,Easy Run,4.9,07:50,08:00,Yes,2,6.8,84,No,None,Felt stable and strong. Glad to be back in consistent training.
+R06,Beginner,01-05-2026,Rest,,,,,1.1,8,87,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R06,Beginner,02-05-2026,Easy Run,3.4,07:55,08:00,Yes,2.1,7.3,82,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R06,Beginner,03-05-2026,Rest,,,,,1,6.5,92,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R06,Beginner,04-05-2026,Rest,,,,,1,6.9,92,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R06,Beginner,05-05-2026,Easy Run,3,08:05,08:00,Yes,2,7.8,83,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R06,Beginner,06-05-2026,Rest,,,,,1,7,90,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R06,Beginner,07-05-2026,Rest,,,,,1,7.2,91,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R06,Beginner,08-05-2026,Rest,,,,,1,7.9,95,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R06,Beginner,09-05-2026,Easy Run,3.5,08:01,08:00,Yes,2,7.7,82,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R06,Beginner,10-05-2026,Rest,,,,,1,8.7,100,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R06,Beginner,11-05-2026,Rest,,,,,1,7.5,94,No,None,Active recovery day. Legs feel refreshed and ready.
+R06,Beginner,12-05-2026,Easy Run,4,07:54,08:00,Yes,2,7,76,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R06,Beginner,13-05-2026,Rest,,,,,1,8.3,100,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R06,Beginner,14-05-2026,Easy Run,3.2,07:49,08:00,Yes,2,6.8,82,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R06,Beginner,15-05-2026,Rest,,,,,1,7.5,91,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R06,Beginner,16-05-2026,Long Run,7.1,07:58,08:15,Yes,4.5,7.3,58,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R06,Beginner,17-05-2026,Rest,,,,,2.1,8.8,90,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R06,Beginner,18-05-2026,Rest,,,,,1,7.3,94,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R06,Beginner,19-05-2026,Easy Run,4.3,07:59,08:00,Yes,2,7.2,79,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R06,Beginner,20-05-2026,Rest,,,,,1,7.5,95,No,None,Active recovery day. Legs feel refreshed and ready.
+R06,Beginner,21-05-2026,Easy Run,4.3,07:50,08:00,Yes,2,6.8,74,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R06,Beginner,22-05-2026,Rest,,,,,1,6.7,90,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R06,Beginner,23-05-2026,Long Run,7.8,07:57,08:15,Yes,4.5,7.1,55,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R06,Beginner,24-05-2026,Rest,,,,,2.2,8.1,84,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R06,Beginner,25-05-2026,Rest,,,,,1,7.4,91,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R06,Beginner,26-05-2026,Easy Run,5.4,07:43,08:00,Yes,2,8.1,87,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R06,Beginner,27-05-2026,Rest,,,,,1,8.6,93,No,None,Active recovery day. Legs feel refreshed and ready.
+R06,Beginner,28-05-2026,Easy Run,4.2,07:40,08:00,Yes,3.5,9,69,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R06,Beginner,29-05-2026,Rest,,,,,1.7,7.2,85,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R06,Beginner,30-05-2026,Long Run,9,08:10,08:15,Yes,5.2,7.4,56,No,None,Felt amazing! Pace felt easier than last week.
+R07,Beginner,01-05-2026,Rest,,,,,1.5,7.2,86,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R07,Beginner,02-05-2026,Easy Run,3.9,08:07,08:00,Yes,2.5,7.1,77,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R07,Beginner,03-05-2026,Rest,,,,,1,8,97,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R07,Beginner,04-05-2026,Rest,,,,,1,9.1,100,No,None,Active recovery day. Legs feel refreshed and ready.
+R07,Beginner,05-05-2026,Easy Run,2.9,07:57,08:00,Yes,2,7,80,No,None,Felt amazing! Pace felt easier than last week.
+R07,Beginner,06-05-2026,Rest,,,,,1,5.9,84,No,None,"Rest day, but slept poorly. Still feeling a bit tired."
+R07,Beginner,07-05-2026,Rest,,,,,1,8,96,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R07,Beginner,08-05-2026,Rest,,,,,1,8.7,97,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R07,Beginner,09-05-2026,Easy Run,4.3,08:10,08:00,Yes,2,8.3,91,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R07,Beginner,10-05-2026,Rest,,,,,1,8,96,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R07,Beginner,11-05-2026,Rest,,,,,1,7.9,91,No,None,Active recovery day. Legs feel refreshed and ready.
+R07,Beginner,12-05-2026,Easy Run,3.3,07:52,08:00,Yes,2,8.3,85,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R07,Beginner,13-05-2026,Rest,,,,,1,8,95,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R07,Beginner,14-05-2026,Easy Run,3.8,07:46,08:00,Yes,2,7.7,86,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R07,Beginner,15-05-2026,Rest,,,,,1,6.5,87,No,None,Active recovery day. Legs feel refreshed and ready.
+R07,Beginner,16-05-2026,Long Run,6.5,08:02,08:15,Yes,4.5,8.3,67,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R07,Beginner,17-05-2026,Rest,,,,,2.3,8,79,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R07,Beginner,18-05-2026,Rest,,,,,1,8.3,94,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R07,Beginner,19-05-2026,Easy Run,4.5,07:45,08:00,Yes,2,7.8,85,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R07,Beginner,20-05-2026,Rest,,,,,1,7.1,84,No,None,Active recovery day. Legs feel refreshed and ready.
+R07,Beginner,21-05-2026,Easy Run,4.9,07:49,08:00,Yes,2,7.1,80,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R07,Beginner,22-05-2026,Rest,,,,,1,6.8,85,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R07,Beginner,23-05-2026,Long Run,9.4,07:44,08:15,Yes,6,7.2,49,No,None,Felt amazing! Pace felt easier than last week.
+R07,Beginner,24-05-2026,Rest,,,,,3.7,6.9,65,No,None,Active recovery day. Legs feel refreshed and ready.
+R07,Beginner,25-05-2026,Rest,,,,,1.6,8,86,No,None,Active recovery day. Legs feel refreshed and ready.
+R07,Beginner,26-05-2026,Easy Run,4.5,07:37,08:00,Yes,4.1,7.7,62,No,None,Felt amazing! Pace felt easier than last week.
+R07,Beginner,27-05-2026,Rest,,,,,2,7.8,86,No,None,Active recovery day. Legs feel refreshed and ready.
+R07,Beginner,28-05-2026,Easy Run,4.4,07:40,08:00,Yes,4.5,8.6,67,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R07,Beginner,29-05-2026,Rest,,,,,2.2,8.1,83,No,None,Active recovery day. Legs feel refreshed and ready.
+R07,Beginner,30-05-2026,Long Run,10.1,08:06,08:15,Yes,5.7,8.2,60,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R08,Beginner,01-05-2026,Rest,,,,,1,7.7,98,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R08,Beginner,02-05-2026,Rest,,,,,1,6.6,87,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R08,Beginner,03-05-2026,Easy Run,4.9,08:13,08:00,Yes,2,7.9,81,No,None,Felt light on my feet. Great run today.
+R08,Beginner,04-05-2026,Easy Run,4.2,07:57,08:00,Yes,3.5,9.2,77,No,None,Solid run. A little tight in the calves but overall good.
+R08,Beginner,05-05-2026,Rest,,,,,1.8,6.8,84,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R08,Beginner,06-05-2026,Rest,,,,,1,7.9,93,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R08,Beginner,07-05-2026,Rest,,,,,1,9.2,99,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R08,Beginner,08-05-2026,Easy Run,3.6,08:01,08:00,Yes,2,7.6,81,No,None,Felt light on my feet. Great run today.
+R08,Beginner,09-05-2026,Rest,,,,,1,7.6,91,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R08,Beginner,10-05-2026,Rest,,,,,1,7.9,92,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R08,Beginner,11-05-2026,Rest,,,,,1,6.8,90,No,None,Active recovery day. Legs feel refreshed and ready.
+R08,Beginner,12-05-2026,Rest,,,,,1,8,95,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R08,Beginner,13-05-2026,Rest,,,,,1,7.5,92,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R08,Beginner,14-05-2026,Rest,,,,,1,7.5,86,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R08,Beginner,15-05-2026,Rest,,,,,1,8.2,90,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R08,Beginner,16-05-2026,Rest,,,,,1,6.3,85,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R08,Beginner,17-05-2026,Rest,,,,,1,7.9,100,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R08,Beginner,18-05-2026,Rest,,,,,1,6.9,90,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R08,Beginner,19-05-2026,Rest,,,,,1,8.2,95,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R08,Beginner,20-05-2026,Rest,,,,,1,6.9,91,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R08,Beginner,21-05-2026,Rest,,,,,1,7,85,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R08,Beginner,22-05-2026,Easy Run,4.2,08:02,08:00,Yes,2,8.1,87,No,None,Strong finish. Feeling fit and well-recovered.
+R08,Beginner,23-05-2026,Easy Run,3.7,08:02,08:00,Yes,3.5,7.9,70,No,None,"Standard run. Felt decent, keeping up consistency."
+R08,Beginner,24-05-2026,Rest,,,,,1.7,7,82,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R08,Beginner,25-05-2026,Rest,,,,,1,7.2,87,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R08,Beginner,26-05-2026,Rest,,,,,1,7.2,91,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R08,Beginner,27-05-2026,Rest,,,,,1,7.7,94,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R08,Beginner,28-05-2026,Rest,,,,,1,7.2,88,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R08,Beginner,29-05-2026,Rest,,,,,1,8,96,No,None,Active recovery day. Legs feel refreshed and ready.
+R08,Beginner,30-05-2026,Rest,,,,,1,8.2,94,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R09,Beginner,01-05-2026,Rest,,,,,1.1,6.7,85,No,None,Active recovery day. Legs feel refreshed and ready.
+R09,Beginner,02-05-2026,Rest,,,,,1,7.9,94,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R09,Beginner,03-05-2026,Rest,,,,,1,7.2,92,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R09,Beginner,04-05-2026,Easy Run,4.9,07:50,08:00,Yes,2,7.9,83,No,None,Excellent session. Heart rate was low and energy was high.
+R09,Beginner,05-05-2026,Rest,,,,,1,6.3,84,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R09,Beginner,06-05-2026,Easy Run,4.7,07:50,08:00,Yes,2,7.7,82,No,None,Excellent session. Heart rate was low and energy was high.
+R09,Beginner,07-05-2026,Easy Run,4.7,08:05,08:00,Yes,3.5,7.7,79,No,None,Decent workout. Pace was steady and breathing controlled.
+R09,Beginner,08-05-2026,Rest,,,,,1.7,7.3,79,No,None,Active recovery day. Legs feel refreshed and ready.
+R09,Beginner,09-05-2026,Easy Run,4.6,07:59,08:00,Yes,3.5,6.4,67,No,None,Decent workout. Pace was steady and breathing controlled.
+R09,Beginner,10-05-2026,Easy Run,4.7,08:07,08:00,Yes,5,7,55,No,None,Decent workout. Pace was steady and breathing controlled.
+R09,Beginner,11-05-2026,Easy Run,3.6,07:47,08:00,Yes,7,7.6,38,No,None,"Standard run. Felt decent, keeping up consistency."
+R09,Beginner,12-05-2026,Easy Run,5,08:04,08:00,Yes,9.5,7,11,No,None,Struggled today. Even the easy pace felt like a chore.
+R09,Beginner,13-05-2026,Rest,,,,,6.4,7.6,43,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R09,Beginner,14-05-2026,Rest,,,,,3.8,7.8,72,No,None,Active recovery day. Legs feel refreshed and ready.
+R09,Beginner,15-05-2026,Easy Run,3.9,07:59,08:00,Yes,4.8,7.1,52,No,None,"Standard run. Felt decent, keeping up consistency."
+R09,Beginner,16-05-2026,Rest,,,,,2.8,6.8,76,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R09,Beginner,17-05-2026,Easy Run,4.1,07:59,08:00,Yes,4.6,6.3,51,No,None,Decent workout. Pace was steady and breathing controlled.
+R09,Beginner,18-05-2026,Rest,,,,,2.4,7.9,86,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R09,Beginner,19-05-2026,Rest,,,,,1,7.4,89,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R09,Beginner,20-05-2026,Rest,,,,,1,7.7,90,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R09,Beginner,21-05-2026,Rest,,,,,1,8.3,93,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R09,Beginner,22-05-2026,Rest,,,,,1,8.1,100,No,None,Active recovery day. Legs feel refreshed and ready.
+R09,Beginner,23-05-2026,Easy Run,3.8,08:10,08:00,Yes,2,7.9,83,No,None,Excellent session. Heart rate was low and energy was high.
+R09,Beginner,24-05-2026,Rest,,,,,1,7.3,89,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R09,Beginner,25-05-2026,Rest,,,,,1,7.5,94,No,None,Active recovery day. Legs feel refreshed and ready.
+R09,Beginner,26-05-2026,Easy Run,4.6,07:52,08:00,Yes,2,8.4,86,No,None,Felt light on my feet. Great run today.
+R09,Beginner,27-05-2026,Easy Run,3.8,07:59,08:00,Yes,4.3,6.3,59,No,None,Decent workout. Pace was steady and breathing controlled.
+R09,Beginner,28-05-2026,Rest,,,,,2.2,7.5,83,No,None,Active recovery day. Legs feel refreshed and ready.
+R09,Beginner,29-05-2026,Rest,,,,,1,7.2,87,No,None,Active recovery day. Legs feel refreshed and ready.
+R09,Beginner,30-05-2026,Rest,,,,,1,7.2,89,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R10,Beginner,01-05-2026,Rest,,,,,1,7.5,95,No,None,Active recovery day. Legs feel refreshed and ready.
+R10,Beginner,02-05-2026,Easy Run,4.1,07:56,08:00,Yes,2,6.7,77,No,None,Decent workout. Pace was steady and breathing controlled.
+R10,Beginner,03-05-2026,Easy Run,4.8,08:07,08:00,Yes,3.5,6.9,71,No,None,Decent workout. Pace was steady and breathing controlled.
+R10,Beginner,04-05-2026,Easy Run,3.8,08:08,08:00,Yes,5.5,7.5,53,No,None,"Standard run. Felt decent, keeping up consistency."
+R10,Beginner,05-05-2026,Rest,,,,,3.1,7.9,77,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R10,Beginner,06-05-2026,Rest,,,,,1.4,7.1,87,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R10,Beginner,07-05-2026,Easy Run,4.7,08:09,08:00,Yes,2.4,8.3,85,No,None,Felt light on my feet. Great run today.
+R10,Beginner,08-05-2026,Rest,,,,,1,7.4,89,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R10,Beginner,09-05-2026,Easy Run,4.3,08:01,08:00,No,3,7.3,40,Yes,Knee,Nursing my Knee. Feels a bit stiff but slowly improving.
+R10,Beginner,10-05-2026,Rest,,,,,1.1,8.1,60,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R10,Beginner,11-05-2026,Rest,,,,,1,7.7,57,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R10,Beginner,12-05-2026,Rest,,,,,1,8.8,62,Yes,Knee,Complete rest. Waiting for Knee to heal before running again.
+R10,Beginner,13-05-2026,Rest,,,,,1,7.6,56,Yes,Knee,Resting due to Knee pain. Focused on light stretching and ice.
+R10,Beginner,14-05-2026,Rest,,,,,1,6.5,89,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R10,Beginner,15-05-2026,Rest,,,,,1,8,93,No,None,Active recovery day. Legs feel refreshed and ready.
+R10,Beginner,16-05-2026,Easy Run,3.7,07:52,08:00,Yes,2.8,6.3,67,No,None,Solid run. A little tight in the calves but overall good.
+R10,Beginner,17-05-2026,Easy Run,3.8,07:50,08:00,Yes,4.3,8.3,67,No,None,"Standard run. Felt decent, keeping up consistency."
+R10,Beginner,18-05-2026,Rest,,,,,2,8.5,90,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R10,Beginner,19-05-2026,Rest,,,,,1,5.8,79,No,None,"Rest day, but slept poorly. Still feeling a bit tired."
+R10,Beginner,20-05-2026,Rest,,,,,1,7.4,90,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R10,Beginner,21-05-2026,Rest,,,,,1,8.4,95,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R10,Beginner,22-05-2026,Easy Run,4.5,08:04,08:00,Yes,2,7.5,83,No,None,Felt light on my feet. Great run today.
+R10,Beginner,23-05-2026,Easy Run,3.7,08:01,08:00,Yes,3.5,7.3,68,No,None,Decent workout. Pace was steady and breathing controlled.
+R10,Beginner,24-05-2026,Easy Run,3.8,08:04,08:00,Yes,5.5,8.4,58,No,None,Decent workout. Pace was steady and breathing controlled.
+R10,Beginner,25-05-2026,Rest,,,,,3.6,5.9,65,No,None,"Rest day, but slept poorly. Still feeling a bit tired."
+R10,Beginner,26-05-2026,Rest,,,,,1.3,9.2,100,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R10,Beginner,27-05-2026,Rest,,,,,1,8.3,97,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R10,Beginner,28-05-2026,Easy Run,4.6,07:52,08:00,Yes,2,7.2,77,No,None,Solid run. A little tight in the calves but overall good.
+R10,Beginner,29-05-2026,Easy Run,3.8,07:59,08:00,Yes,3.5,7.9,75,No,None,Solid run. A little tight in the calves but overall good.
+R10,Beginner,30-05-2026,Easy Run,4.5,07:57,08:00,Yes,5.5,7.4,56,No,None,Decent workout. Pace was steady and breathing controlled.
+R11,Beginner,01-05-2026,Rest,,,,,1,7.7,95,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R11,Beginner,02-05-2026,Easy Run,3.5,07:40,08:00,Yes,3.5,7.2,67,No,None,Felt good and ran way faster than suggested. Heavy breathing at the end.
+R11,Beginner,03-05-2026,Rest,,,,,1.8,6.9,82,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R11,Beginner,04-05-2026,Rest,,,,,1,8,91,No,None,Active recovery day. Legs feel refreshed and ready.
+R11,Beginner,05-05-2026,Easy Run,4,07:28,08:00,Yes,3.5,6.9,68,No,None,Got carried away by enthusiasm and sprinted the last 2km. Spent now.
+R11,Beginner,06-05-2026,Rest,,,,,1.6,7.4,88,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R11,Beginner,07-05-2026,Rest,,,,,1,8.1,98,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R11,Beginner,08-05-2026,Rest,,,,,1,7.7,89,No,None,Active recovery day. Legs feel refreshed and ready.
+R11,Beginner,09-05-2026,Easy Run,4,07:40,08:00,Yes,3.5,6.5,65,No,None,Got carried away by enthusiasm and sprinted the last 2km. Spent now.
+R11,Beginner,10-05-2026,Rest,,,,,1.7,7.2,81,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R11,Beginner,11-05-2026,Rest,,,,,1,7.8,99,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R11,Beginner,12-05-2026,Easy Run,4.3,07:40,08:00,Yes,3.5,8.6,75,No,None,Ran too fast. Need to learn to control my pacing on easy days.
+R11,Beginner,13-05-2026,Rest,,,,,1.5,7.8,90,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R11,Beginner,14-05-2026,Easy Run,5,07:34,08:00,Yes,4,7.3,66,No,None,Ran too fast. Need to learn to control my pacing on easy days.
+R11,Beginner,15-05-2026,Rest,,,,,2,7.4,82,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R11,Beginner,16-05-2026,Easy Run,3.8,07:40,08:00,Yes,4.5,8.4,69,No,None,Ran too fast. Need to learn to control my pacing on easy days.
+R11,Beginner,17-05-2026,Rest,,,,,2.3,7.9,82,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R11,Beginner,18-05-2026,Rest,,,,,1,6.8,91,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R11,Beginner,19-05-2026,Easy Run,3.8,07:40,08:00,Yes,3.5,8.4,71,No,None,Got carried away by enthusiasm and sprinted the last 2km. Spent now.
+R11,Beginner,20-05-2026,Rest,,,,,1.8,6.8,85,No,None,Active recovery day. Legs feel refreshed and ready.
+R11,Beginner,21-05-2026,Rest,,,,,1,6.8,94,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R11,Beginner,22-05-2026,Rest,,,,,1,8,92,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R11,Beginner,23-05-2026,Easy Run,4.9,07:37,08:00,Yes,3.5,7.9,77,No,None,Got carried away by enthusiasm and sprinted the last 2km. Spent now.
+R11,Beginner,24-05-2026,Rest,,,,,1.5,7.9,88,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R11,Beginner,25-05-2026,Rest,,,,,1,6.6,86,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R11,Beginner,26-05-2026,Easy Run,4.6,07:28,08:00,Yes,3.5,7.6,68,No,None,Ran too fast. Need to learn to control my pacing on easy days.
+R11,Beginner,27-05-2026,Rest,,,,,1.5,7.8,87,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R11,Beginner,28-05-2026,Easy Run,4.3,07:34,08:00,Yes,4,7.7,67,No,None,Pushed the pace too hard. Calves feel very tight now.
+R11,Beginner,29-05-2026,Rest,,,,,2,7.4,84,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R11,Beginner,30-05-2026,Easy Run,3.7,07:28,08:00,Yes,4.5,7.6,61,No,None,Ran too fast. Need to learn to control my pacing on easy days.
+R12,Beginner,01-05-2026,Rest,,,,,1.2,6.8,87,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R12,Beginner,02-05-2026,Easy Run,4.5,07:19,08:00,Yes,3.7,7.6,65,No,None,Pushed the pace too hard. Calves feel very tight now.
+R12,Beginner,03-05-2026,Rest,,,,,1.6,8.3,94,No,None,Active recovery day. Legs feel refreshed and ready.
+R12,Beginner,04-05-2026,Rest,,,,,1,7.3,90,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R12,Beginner,05-05-2026,Easy Run,4.3,07:46,08:00,Yes,2,8.8,93,No,None,Strong finish. Feeling fit and well-recovered.
+R12,Beginner,06-05-2026,Rest,,,,,1,8.6,93,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R12,Beginner,07-05-2026,Rest,,,,,1,8.1,95,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R12,Beginner,08-05-2026,Rest,,,,,1,7,88,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R12,Beginner,09-05-2026,Easy Run,4,07:37,08:00,Yes,4.3,5.6,55,No,None,Ran too fast. Need to learn to control my pacing on easy days.
+R12,Beginner,10-05-2026,Rest,,,,,2.4,6.7,70,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R12,Beginner,11-05-2026,Rest,,,,,1,9.6,100,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R12,Beginner,12-05-2026,Easy Run,3.9,07:27,08:00,Yes,3.5,7.7,69,No,None,Ran too fast. Need to learn to control my pacing on easy days.
+R12,Beginner,13-05-2026,Rest,,,,,1.7,7.3,82,No,None,Active recovery day. Legs feel refreshed and ready.
+R12,Beginner,14-05-2026,Rest,,,,,1,7.5,87,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R12,Beginner,15-05-2026,Rest,,,,,1,6,88,No,None,Active recovery day. Legs feel refreshed and ready.
+R12,Beginner,16-05-2026,Easy Run,3.6,07:33,08:00,Yes,3.5,7,68,No,None,Felt good and ran way faster than suggested. Heavy breathing at the end.
+R12,Beginner,17-05-2026,Rest,,,,,1.6,7.4,87,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R12,Beginner,18-05-2026,Rest,,,,,1,8.5,95,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R12,Beginner,19-05-2026,Easy Run,4.6,07:32,08:00,Yes,4.3,6.4,59,No,None,Got carried away by enthusiasm and sprinted the last 2km. Spent now.
+R12,Beginner,20-05-2026,Rest,,,,,2.4,6.9,73,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R12,Beginner,21-05-2026,Easy Run,4.1,07:48,08:00,Yes,3.4,6.9,63,No,None,Solid run. A little tight in the calves but overall good.
+R12,Beginner,22-05-2026,Rest,,,,,1.9,5.8,71,No,None,"Rest day, but slept poorly. Still feeling a bit tired."
+R12,Beginner,23-05-2026,Easy Run,3.6,07:36,08:00,Yes,4.4,8,65,No,None,Pushed the pace too hard. Calves feel very tight now.
+R12,Beginner,24-05-2026,Rest,,,,,2.4,7,81,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R12,Beginner,25-05-2026,Rest,,,,,1,7.6,89,No,None,Active recovery day. Legs feel refreshed and ready.
+R12,Beginner,26-05-2026,Easy Run,4.9,07:34,08:00,Yes,3.5,7.2,69,No,None,Felt good and ran way faster than suggested. Heavy breathing at the end.
+R12,Beginner,27-05-2026,Rest,,,,,1.7,7.3,82,No,None,Active recovery day. Legs feel refreshed and ready.
+R12,Beginner,28-05-2026,Easy Run,4.1,07:41,08:00,Yes,4.2,6.5,59,No,None,Felt good and ran way faster than suggested. Heavy breathing at the end.
+R12,Beginner,29-05-2026,Rest,,,,,2.3,7.1,85,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R12,Beginner,30-05-2026,Easy Run,5,07:37,08:00,Yes,4.8,7.1,58,No,None,Got carried away by enthusiasm and sprinted the last 2km. Spent now.
+R13,Beginner,01-05-2026,Rest,,,,,1,7.6,96,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R13,Beginner,02-05-2026,Long Run,10.3,08:20,08:15,No,5.5,7.1,21,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R13,Beginner,03-05-2026,Rest,,,,,2.9,8.8,51,Yes,Shin,Complete rest. Waiting for Shin to heal before running again.
+R13,Beginner,04-05-2026,Rest,,,,,1.1,7.7,60,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R13,Beginner,05-05-2026,Rest,,,,,1,7,55,Yes,Shin,Complete rest. Waiting for Shin to heal before running again.
+R13,Beginner,06-05-2026,Rest,,,,,1,7.5,55,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R13,Beginner,07-05-2026,Rest,,,,,1,6.4,51,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R13,Beginner,08-05-2026,Rest,,,,,1,9.1,100,No,None,Active recovery day. Legs feel refreshed and ready.
+R13,Beginner,09-05-2026,Long Run,11.5,08:22,08:15,Yes,4.5,8.7,68,No,None,Tried to go long after missing several runs. My legs are absolutely destroyed.
+R13,Beginner,10-05-2026,Rest,,,,,2.1,8.8,89,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R13,Beginner,11-05-2026,Rest,,,,,1,7,94,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R13,Beginner,12-05-2026,Rest,,,,,1,7.7,95,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R13,Beginner,13-05-2026,Rest,,,,,1,6.9,90,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R13,Beginner,14-05-2026,Rest,,,,,1,8,95,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R13,Beginner,15-05-2026,Rest,,,,,1,7.9,92,No,None,Active recovery day. Legs feel refreshed and ready.
+R13,Beginner,16-05-2026,Long Run,10.8,08:17,08:15,No,5.5,7.8,19,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R13,Beginner,17-05-2026,Rest,,,,,3.2,7.3,40,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R13,Beginner,18-05-2026,Rest,,,,,1.1,8.7,58,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R13,Beginner,19-05-2026,Rest,,,,,1,8.1,61,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R13,Beginner,20-05-2026,Rest,,,,,1,8,61,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R13,Beginner,21-05-2026,Rest,,,,,1,7.4,56,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R13,Beginner,22-05-2026,Rest,,,,,1,8.7,62,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R13,Beginner,23-05-2026,Rest,,,,,1,8.1,64,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R13,Beginner,24-05-2026,Rest,,,,,1,6.8,53,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R13,Beginner,25-05-2026,Rest,,,,,1,7.8,89,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R13,Beginner,26-05-2026,Rest,,,,,1,8.1,94,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R13,Beginner,27-05-2026,Rest,,,,,1,7.4,96,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R13,Beginner,28-05-2026,Rest,,,,,1,6.9,85,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R13,Beginner,29-05-2026,Rest,,,,,1,6.9,89,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R13,Beginner,30-05-2026,Long Run,12.1,08:11,08:15,Yes,4.5,7.5,64,No,None,Long run felt very heavy. Muscle soreness starting immediately after.
+R14,Beginner,01-05-2026,Rest,,,,,1,7.1,83,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R14,Beginner,02-05-2026,Long Run,10.2,08:16,08:15,No,5.5,8.3,16,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R14,Beginner,03-05-2026,Rest,,,,,3.3,7.2,30,Yes,Shin,Complete rest. Waiting for Shin to heal before running again.
+R14,Beginner,04-05-2026,Rest,,,,,1.4,7.7,57,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R14,Beginner,05-05-2026,Rest,,,,,1,7.8,57,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R14,Beginner,06-05-2026,Rest,,,,,1,7.1,49,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R14,Beginner,07-05-2026,Rest,,,,,1,8.6,61,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R14,Beginner,08-05-2026,Rest,,,,,1,7.6,56,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R14,Beginner,09-05-2026,Rest,,,,,1,7.9,60,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R14,Beginner,10-05-2026,Rest,,,,,1,6.9,53,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R14,Beginner,11-05-2026,Rest,,,,,1,7.8,91,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R14,Beginner,12-05-2026,Rest,,,,,1,6.9,96,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R14,Beginner,13-05-2026,Rest,,,,,1,7.7,96,No,None,Active recovery day. Legs feel refreshed and ready.
+R14,Beginner,14-05-2026,Rest,,,,,1,7.5,89,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R14,Beginner,15-05-2026,Rest,,,,,1,7.7,90,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R14,Beginner,16-05-2026,Long Run,12,08:21,08:15,Yes,4.5,8.4,65,No,None,Tried to go long after missing several runs. My legs are absolutely destroyed.
+R14,Beginner,17-05-2026,Rest,,,,,2.3,7.9,81,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R14,Beginner,18-05-2026,Rest,,,,,1,8.7,98,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R14,Beginner,19-05-2026,Rest,,,,,1,7.9,95,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R14,Beginner,20-05-2026,Rest,,,,,1,8.4,93,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R14,Beginner,21-05-2026,Rest,,,,,1,8,89,No,None,Active recovery day. Legs feel refreshed and ready.
+R14,Beginner,22-05-2026,Rest,,,,,1,7.7,89,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R14,Beginner,23-05-2026,Long Run,11.5,08:19,08:15,No,5.5,7.2,17,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R14,Beginner,24-05-2026,Rest,,,,,3,8.3,41,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R14,Beginner,25-05-2026,Rest,,,,,1.2,7.6,59,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R14,Beginner,26-05-2026,Rest,,,,,1,7.4,54,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R14,Beginner,27-05-2026,Rest,,,,,1,8.1,56,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R14,Beginner,28-05-2026,Rest,,,,,1,7.3,92,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R14,Beginner,29-05-2026,Rest,,,,,1,7.9,95,No,None,Active recovery day. Legs feel refreshed and ready.
+R14,Beginner,30-05-2026,Long Run,10.4,08:15,08:15,Yes,4.5,7.4,60,No,None,Tried to go long after missing several runs. My legs are absolutely destroyed.
+R15,Beginner,01-05-2026,Rest,,,,,1.3,6.9,84,No,None,Active recovery day. Legs feel refreshed and ready.
+R15,Beginner,02-05-2026,Long Run,12.8,08:13,08:15,Yes,4.8,8.5,58,No,None,Hard to finish. Walked the last kilometer due to cramping.
+R15,Beginner,03-05-2026,Rest,,,,,2,9.9,93,No,None,Active recovery day. Legs feel refreshed and ready.
+R15,Beginner,04-05-2026,Rest,,,,,1,5.7,84,No,None,"Rest day, but slept poorly. Still feeling a bit tired."
+R15,Beginner,05-05-2026,Rest,,,,,1,8,97,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R15,Beginner,06-05-2026,Rest,,,,,1,8.8,99,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R15,Beginner,07-05-2026,Rest,,,,,1,6.9,94,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R15,Beginner,08-05-2026,Rest,,,,,1,8.7,99,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R15,Beginner,09-05-2026,Long Run,12.8,08:05,08:15,No,5.5,6.9,18,Yes,Shin,Complete rest. Waiting for Shin to heal before running again.
+R15,Beginner,10-05-2026,Rest,,,,,3.3,7.1,38,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R15,Beginner,11-05-2026,Rest,,,,,1.4,7.8,57,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R15,Beginner,12-05-2026,Rest,,,,,1,7.4,58,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R15,Beginner,13-05-2026,Rest,,,,,1,7.6,58,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R15,Beginner,14-05-2026,Rest,,,,,1,6.1,52,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R15,Beginner,15-05-2026,Rest,,,,,1,8.2,59,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R15,Beginner,16-05-2026,Long Run,10.7,08:13,08:15,No,6.8,5.8,1,Yes,Shin,Complete rest. Waiting for Shin to heal before running again.
+R15,Beginner,17-05-2026,Rest,,,,,4.3,7.2,25,Yes,Shin,Complete rest. Waiting for Shin to heal before running again.
+R15,Beginner,18-05-2026,Rest,,,,,2.2,7.7,46,Yes,Shin,Complete rest. Waiting for Shin to heal before running again.
+R15,Beginner,19-05-2026,Rest,,,,,1,7.8,58,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R15,Beginner,20-05-2026,Rest,,,,,1,7.5,54,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R15,Beginner,21-05-2026,Rest,,,,,1,7.6,96,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R15,Beginner,22-05-2026,Rest,,,,,1,7.3,90,No,None,Active recovery day. Legs feel refreshed and ready.
+R15,Beginner,23-05-2026,Long Run,13.7,08:12,08:15,Yes,4.5,7,59,No,None,Tried to go long after missing several runs. My legs are absolutely destroyed.
+R15,Beginner,24-05-2026,Rest,,,,,2.3,7.8,83,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R15,Beginner,25-05-2026,Rest,,,,,1,6.3,86,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R15,Beginner,26-05-2026,Rest,,,,,1,7.1,91,No,None,Active recovery day. Legs feel refreshed and ready.
+R15,Beginner,27-05-2026,Rest,,,,,1,7.1,89,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R15,Beginner,28-05-2026,Rest,,,,,1,7.5,94,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R15,Beginner,29-05-2026,Rest,,,,,1,7,87,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R15,Beginner,30-05-2026,Long Run,13.4,08:03,08:15,Yes,4.5,8.2,62,No,None,Long run felt very heavy. Muscle soreness starting immediately after.
+R16,Intermediate,01-05-2026,Tempo Run,9.1,04:52,05:15,Yes,6.1,7.6,48,No,None,Ignored the suggested slow pace. Pushed hard to see what I could do.
+R16,Intermediate,02-05-2026,Long Run,17,05:59,06:30,Yes,10,8.1,16,No,None,Ignored the suggested slow pace. Pushed hard to see what I could do.
+R16,Intermediate,03-05-2026,Easy Run,6.6,05:49,06:15,Yes,10,6.5,13,No,None,Ran faster than suggested again. Legs feel tight but keeping the streak alive.
+R16,Intermediate,04-05-2026,Rest,,,,,7.2,6,30,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R16,Intermediate,05-05-2026,Tempo Run,9,04:41,05:15,No,10,6.2,1,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R16,Intermediate,06-05-2026,Rest,,,,,7.2,5.7,1,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R16,Intermediate,07-05-2026,Rest,,,,,4.8,6.5,18,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R16,Intermediate,08-05-2026,Rest,,,,,2.6,7.5,40,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R16,Intermediate,09-05-2026,Rest,,,,,1,8.2,56,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R16,Intermediate,10-05-2026,Easy Run,7.9,05:40,06:15,Yes,3.8,7,66,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R16,Intermediate,11-05-2026,Rest,,,,,1.8,7.5,83,No,None,Active recovery day. Legs feel refreshed and ready.
+R16,Intermediate,12-05-2026,Tempo Run,7.6,04:54,05:15,Yes,5.1,7.8,63,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R16,Intermediate,13-05-2026,Interval Run,7.5,04:19,04:45,Yes,10,7,11,No,None,Ran faster than suggested again. Legs feel tight but keeping the streak alive.
+R16,Intermediate,14-05-2026,Easy Run,6.9,05:36,06:15,Yes,10,6.7,13,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R16,Intermediate,15-05-2026,Tempo Run,7.7,04:59,05:15,No,10,7.2,1,Yes,Ankle,"Felt some pain in Ankle yesterday, keeping it completely rested today."
+R16,Intermediate,16-05-2026,Rest,,,,,7,6.6,1,Yes,Ankle,Resting due to Ankle pain. Focused on light stretching and ice.
+R16,Intermediate,17-05-2026,Rest,,,,,4.5,7.2,24,Yes,Ankle,Resting due to Ankle pain. Focused on light stretching and ice.
+R16,Intermediate,18-05-2026,Rest,,,,,2.4,7.5,49,Yes,Ankle,Active rehab for Ankle. Doing mobility work today.
+R16,Intermediate,19-05-2026,Tempo Run,8.4,04:47,05:15,Yes,4.8,6.7,55,No,None,Ran faster than suggested again. Legs feel tight but keeping the streak alive.
+R16,Intermediate,20-05-2026,Interval Run,6.7,04:12,04:45,No,10,7.9,1,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R16,Intermediate,21-05-2026,Rest,,,,,7.1,6.2,1,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R16,Intermediate,22-05-2026,Rest,,,,,5,5.3,9,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R16,Intermediate,23-05-2026,Rest,,,,,2.8,7.6,41,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R16,Intermediate,24-05-2026,Rest,,,,,1,8.4,57,Yes,Shin,Complete rest. Waiting for Shin to heal before running again.
+R16,Intermediate,25-05-2026,Rest,,,,,1,8.1,61,Yes,Shin,Complete rest. Waiting for Shin to heal before running again.
+R16,Intermediate,26-05-2026,Rest,,,,,1,7.8,49,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R16,Intermediate,27-05-2026,Interval Run,7,04:25,04:45,Yes,5.2,7.2,55,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R16,Intermediate,28-05-2026,Easy Run,8.9,05:41,06:15,Yes,8,7.8,37,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R16,Intermediate,29-05-2026,Tempo Run,8.9,05:04,05:15,No,10,5.6,1,Yes,Hamstring,"Felt some pain in Hamstring yesterday, keeping it completely rested today."
+R16,Intermediate,30-05-2026,Rest,,,,,7.2,6,1,Yes,Hamstring,Active rehab for Hamstring. Doing mobility work today.
+R17,Intermediate,01-05-2026,Tempo Run,8.2,04:58,05:15,Yes,4.1,6.9,65,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R17,Intermediate,02-05-2026,Long Run,14,05:59,06:30,Yes,10,7.8,15,No,None,Fatigued but forced myself through it. Heart rate was higher than normal.
+R17,Intermediate,03-05-2026,Easy Run,3.3,06:38,06:15,No,10,5.7,9,No,None,Had to abandon workout. Legs felt completely empty and fatigued.
+R17,Intermediate,04-05-2026,Rest,,,,,7.4,5,27,No,None,"Rest day, but slept poorly. Still feeling a bit tired."
+R17,Intermediate,05-05-2026,Tempo Run,7.1,04:38,05:15,Yes,10,4.5,1,No,None,Ignored the suggested slow pace. Pushed hard to see what I could do.
+R17,Intermediate,06-05-2026,Interval Run,4.3,05:25,04:45,No,10,6,9,No,None,Had to abandon workout. Legs felt completely empty and fatigued.
+R17,Intermediate,07-05-2026,Easy Run,3.2,06:50,06:15,No,10,5.1,1,Yes,Hamstring,"Felt some pain in Hamstring yesterday, keeping it completely rested today."
+R17,Intermediate,08-05-2026,Rest,,,,,7.1,6.3,1,Yes,Hamstring,Nursing my Hamstring. Feels a bit stiff but slowly improving.
+R17,Intermediate,09-05-2026,Rest,,,,,4.8,6.3,17,Yes,Hamstring,Complete rest. Waiting for Hamstring to heal before running again.
+R17,Intermediate,10-05-2026,Rest,,,,,2.6,7.5,51,Yes,Hamstring,Complete rest. Waiting for Hamstring to heal before running again.
+R17,Intermediate,11-05-2026,Rest,,,,,1,8.2,61,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R17,Intermediate,12-05-2026,Rest,,,,,1,7.8,61,Yes,Hamstring,"Felt some pain in Hamstring yesterday, keeping it completely rested today."
+R17,Intermediate,13-05-2026,Rest,,,,,1,7.8,62,Yes,Hamstring,"Felt some pain in Hamstring yesterday, keeping it completely rested today."
+R17,Intermediate,14-05-2026,Rest,,,,,1,7.6,57,Yes,Hamstring,Complete rest. Waiting for Hamstring to heal before running again.
+R17,Intermediate,15-05-2026,Rest,,,,,1,8.2,59,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R17,Intermediate,16-05-2026,Long Run,16.4,06:04,06:30,Yes,5.6,7.2,55,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R17,Intermediate,17-05-2026,Easy Run,6.4,06:00,06:15,Yes,6.8,7,42,No,None,Ignored the suggested slow pace. Pushed hard to see what I could do.
+R17,Intermediate,18-05-2026,Rest,,,,,4.3,7.2,63,No,None,Active recovery day. Legs feel refreshed and ready.
+R17,Intermediate,19-05-2026,Tempo Run,9.4,04:30,05:15,Yes,8.4,5.8,24,No,None,Fatigued but forced myself through it. Heart rate was higher than normal.
+R17,Intermediate,20-05-2026,Interval Run,6.9,04:23,04:45,No,10,6.5,1,Yes,Shin,Complete rest. Waiting for Shin to heal before running again.
+R17,Intermediate,21-05-2026,Rest,,,,,7.6,4.3,1,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R17,Intermediate,22-05-2026,Rest,,,,,5.4,5.6,9,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R17,Intermediate,23-05-2026,Rest,,,,,3,8,40,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R17,Intermediate,24-05-2026,Rest,,,,,1,8.6,60,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R17,Intermediate,25-05-2026,Rest,,,,,1,7.4,91,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R17,Intermediate,26-05-2026,Tempo Run,8.1,04:52,05:15,Yes,4.3,7.4,61,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R17,Intermediate,27-05-2026,Interval Run,6,04:17,04:45,Yes,10,7,14,No,None,Ran faster than suggested again. Legs feel tight but keeping the streak alive.
+R17,Intermediate,28-05-2026,Easy Run,6.9,05:50,06:15,Yes,10,5.4,1,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R17,Intermediate,29-05-2026,Tempo Run,3.6,05:23,05:15,No,10,6.6,1,Yes,Knee,"Felt some pain in Knee yesterday, keeping it completely rested today."
+R17,Intermediate,30-05-2026,Rest,,,,,7.1,6.4,1,Yes,Knee,Nursing my Knee. Feels a bit stiff but slowly improving.
+R18,Intermediate,01-05-2026,Easy Run,8.6,06:12,06:15,Yes,3.6,7.9,71,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R18,Intermediate,02-05-2026,Long Run,13.1,06:26,06:30,Yes,6.7,8.1,43,No,None,Great session. Felt fully recovered and executed the plan as written.
+R18,Intermediate,03-05-2026,Rest,,,,,4.1,7.9,67,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R18,Intermediate,04-05-2026,Rest,,,,,1.8,8.5,90,No,None,Active recovery day. Legs feel refreshed and ready.
+R18,Intermediate,05-05-2026,Easy Run,8,06:16,06:15,Yes,2.5,7.7,83,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R18,Intermediate,06-05-2026,Tempo Run,9.9,05:19,05:15,Yes,4.8,8.4,63,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R18,Intermediate,07-05-2026,Rest,,,,,2.5,8.1,79,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R18,Intermediate,08-05-2026,Easy Run,7.1,06:16,06:15,Yes,3.2,8.5,83,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R18,Intermediate,09-05-2026,Long Run,13,06:35,06:30,Yes,6.3,7.8,48,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R18,Intermediate,10-05-2026,Rest,,,,,3.9,7.3,61,No,None,Active recovery day. Legs feel refreshed and ready.
+R18,Intermediate,11-05-2026,Rest,,,,,1.7,8.4,92,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R18,Intermediate,12-05-2026,Easy Run,6.1,06:05,06:15,Yes,2.5,7.9,81,No,None,Great session. Felt fully recovered and executed the plan as written.
+R18,Intermediate,13-05-2026,Tempo Run,8.4,05:14,05:15,Yes,4.8,7.6,57,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R18,Intermediate,14-05-2026,Rest,,,,,2.6,7.6,77,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R18,Intermediate,15-05-2026,Easy Run,7.7,06:09,06:15,Yes,3.4,8,73,No,None,Great session. Felt fully recovered and executed the plan as written.
+R18,Intermediate,16-05-2026,Long Run,12.1,06:35,06:30,Yes,6.5,8.5,50,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R18,Intermediate,17-05-2026,Rest,,,,,4,7.4,63,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R18,Intermediate,18-05-2026,Rest,,,,,1.9,8,89,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R18,Intermediate,19-05-2026,Easy Run,6.3,06:14,06:15,Yes,2.6,7.7,80,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R18,Intermediate,20-05-2026,Tempo Run,9.7,05:16,05:15,Yes,4.9,7.2,58,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R18,Intermediate,21-05-2026,Rest,,,,,2.4,8.9,80,No,None,Active recovery day. Legs feel refreshed and ready.
+R18,Intermediate,22-05-2026,Easy Run,6.9,06:09,06:15,Yes,3.1,8.2,74,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R18,Intermediate,23-05-2026,Long Run,12.1,06:36,06:30,Yes,6.2,8,51,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R18,Intermediate,24-05-2026,Rest,,,,,3.7,7.6,74,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R18,Intermediate,25-05-2026,Rest,,,,,1.5,8.5,95,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R18,Intermediate,26-05-2026,Easy Run,6.8,06:11,06:15,Yes,2.2,8.4,80,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R18,Intermediate,27-05-2026,Tempo Run,7.5,05:17,05:15,Yes,4.5,7.9,62,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R18,Intermediate,28-05-2026,Rest,,,,,2.1,8.5,94,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R18,Intermediate,29-05-2026,Easy Run,8.4,06:05,06:15,Yes,2.9,8.1,76,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R18,Intermediate,30-05-2026,Long Run,12.9,06:40,06:30,Yes,6,7.5,48,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R19,Intermediate,01-05-2026,Easy Run,7.6,06:19,06:15,Yes,4,7.2,64,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R19,Intermediate,02-05-2026,Long Run,13.8,06:29,06:30,Yes,7.1,8,40,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R19,Intermediate,03-05-2026,Rest,,,,,4.4,7.9,65,No,None,Active recovery day. Legs feel refreshed and ready.
+R19,Intermediate,04-05-2026,Rest,,,,,2.1,8.2,86,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R19,Intermediate,05-05-2026,Easy Run,8,06:19,06:15,Yes,2.9,8.9,85,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R19,Intermediate,06-05-2026,Tempo Run,9.5,05:19,05:15,Yes,5.2,8.1,64,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R19,Intermediate,07-05-2026,Rest,,,,,2.9,7.8,79,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R19,Intermediate,08-05-2026,Easy Run,7,06:10,06:15,Yes,3.6,8.3,75,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R19,Intermediate,09-05-2026,Long Run,12.9,06:22,06:30,Yes,6.7,8.7,46,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R19,Intermediate,10-05-2026,Rest,,,,,4.1,7.8,67,No,None,Active recovery day. Legs feel refreshed and ready.
+R19,Intermediate,11-05-2026,Rest,,,,,1.9,8.4,93,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R19,Intermediate,12-05-2026,Easy Run,6.8,06:14,06:15,Yes,2.6,8.2,82,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R19,Intermediate,13-05-2026,Tempo Run,9.6,05:26,05:15,Yes,4.9,8.1,61,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R19,Intermediate,14-05-2026,Rest,,,,,2.4,8.8,89,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R19,Intermediate,15-05-2026,Easy Run,8.3,06:22,06:15,Yes,3.1,7.4,72,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R19,Intermediate,16-05-2026,Long Run,15.5,06:37,06:30,Yes,6.2,7.6,54,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R19,Intermediate,17-05-2026,Rest,,,,,3.6,8,73,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R19,Intermediate,18-05-2026,Rest,,,,,1.7,7.5,87,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R19,Intermediate,19-05-2026,Easy Run,8.9,06:15,06:15,Yes,2.5,7.7,81,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R19,Intermediate,20-05-2026,Tempo Run,7.2,05:13,05:15,Yes,4.8,7.9,60,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R19,Intermediate,21-05-2026,Rest,,,,,2.6,7.7,78,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R19,Intermediate,22-05-2026,Easy Run,6,06:19,06:15,Yes,3.4,7.9,75,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R19,Intermediate,23-05-2026,Long Run,13.3,06:32,06:30,Yes,6.5,8.4,49,No,None,Great session. Felt fully recovered and executed the plan as written.
+R19,Intermediate,24-05-2026,Rest,,,,,3.8,8.2,73,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R19,Intermediate,25-05-2026,Rest,,,,,1.6,8.5,89,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R19,Intermediate,26-05-2026,Easy Run,8.3,06:20,06:15,Yes,2.4,7.7,80,No,None,Great session. Felt fully recovered and executed the plan as written.
+R19,Intermediate,27-05-2026,Tempo Run,8.5,05:10,05:15,Yes,4.7,7.5,62,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R19,Intermediate,28-05-2026,Rest,,,,,2.5,7.9,82,No,None,Active recovery day. Legs feel refreshed and ready.
+R19,Intermediate,29-05-2026,Easy Run,6,06:12,06:15,Yes,3.2,8.1,76,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R19,Intermediate,30-05-2026,Long Run,12.2,06:21,06:30,Yes,6.3,8.1,46,No,None,Great session. Felt fully recovered and executed the plan as written.
+R20,Intermediate,01-05-2026,Rest,,,,,5.2,5.7,15,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R20,Intermediate,02-05-2026,Rest,,,,,3,7.5,37,Yes,Knee,Complete rest. Waiting for Knee to heal before running again.
+R20,Intermediate,03-05-2026,Rest,,,,,1.1,7.8,57,Yes,Knee,Resting due to Knee pain. Focused on light stretching and ice.
+R20,Intermediate,04-05-2026,Rest,,,,,1,7.8,63,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R20,Intermediate,05-05-2026,Rest,,,,,1,7.6,52,Yes,Knee,Complete rest. Waiting for Knee to heal before running again.
+R20,Intermediate,06-05-2026,Rest,,,,,1,7.5,87,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R20,Intermediate,07-05-2026,Easy Run,3.8,06:38,06:15,Yes,1.8,6.7,80,No,None,Recovery is going well. Mileage starting to feel normal again.
+R20,Intermediate,08-05-2026,Rest,,,,,1,7.3,92,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R20,Intermediate,09-05-2026,Easy Run,3.9,06:46,06:15,Yes,2.2,5.2,71,No,None,Recovery is going well. Mileage starting to feel normal again.
+R20,Intermediate,10-05-2026,Rest,,,,,1,7.6,90,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R20,Intermediate,11-05-2026,Rest,,,,,1,6.8,91,No,None,Active recovery day. Legs feel refreshed and ready.
+R20,Intermediate,12-05-2026,Easy Run,4.6,06:52,06:15,Yes,1.4,6.9,86,No,None,Recovery is going well. Mileage starting to feel normal again.
+R20,Intermediate,13-05-2026,Rest,,,,,1,7.9,96,No,None,Active recovery day. Legs feel refreshed and ready.
+R20,Intermediate,14-05-2026,Easy Run,7.1,06:49,06:15,Yes,1.4,8,87,No,None,No pain at all. Pace is coming back naturally.
+R20,Intermediate,15-05-2026,Rest,,,,,1,8.2,90,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R20,Intermediate,16-05-2026,Easy Run,7.8,06:53,06:15,Yes,1.4,8.9,91,No,None,Recovery is going well. Mileage starting to feel normal again.
+R20,Intermediate,17-05-2026,Rest,,,,,1,7,89,No,None,Active recovery day. Legs feel refreshed and ready.
+R20,Intermediate,18-05-2026,Rest,,,,,1,7.4,87,No,None,Active recovery day. Legs feel refreshed and ready.
+R20,Intermediate,19-05-2026,Easy Run,6.3,06:02,06:15,Yes,1.8,7.9,86,No,None,Felt stable and strong. Glad to be back in consistent training.
+R20,Intermediate,20-05-2026,Rest,,,,,1,7,89,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R20,Intermediate,21-05-2026,Easy Run,6.3,06:06,06:15,Yes,1.8,8,84,No,None,Felt stable and strong. Glad to be back in consistent training.
+R20,Intermediate,22-05-2026,Rest,,,,,1,7.1,90,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R20,Intermediate,23-05-2026,Easy Run,7.1,06:22,06:15,Yes,1.8,8,89,No,None,Recovery is going well. Mileage starting to feel normal again.
+R20,Intermediate,24-05-2026,Rest,,,,,1,8.2,99,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R20,Intermediate,25-05-2026,Rest,,,,,1,6.1,84,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R20,Intermediate,26-05-2026,Easy Run,6.6,06:09,06:15,Yes,1.8,7.4,82,No,None,No pain at all. Pace is coming back naturally.
+R20,Intermediate,27-05-2026,Rest,,,,,1,9.1,98,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R20,Intermediate,28-05-2026,Easy Run,6.7,06:11,06:15,Yes,1.8,7.2,90,No,None,No pain at all. Pace is coming back naturally.
+R20,Intermediate,29-05-2026,Rest,,,,,1,7.7,93,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R20,Intermediate,30-05-2026,Easy Run,6.5,06:08,06:15,Yes,1.8,8.6,89,No,None,No pain at all. Pace is coming back naturally.
+R21,Intermediate,01-05-2026,Rest,,,,,4.7,7.9,25,Yes,Knee,Resting due to Knee pain. Focused on light stretching and ice.
+R21,Intermediate,02-05-2026,Rest,,,,,2.5,7.6,46,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R21,Intermediate,03-05-2026,Rest,,,,,1,7.7,58,Yes,Knee,Complete rest. Waiting for Knee to heal before running again.
+R21,Intermediate,04-05-2026,Rest,,,,,1,7.9,58,Yes,Knee,Complete rest. Waiting for Knee to heal before running again.
+R21,Intermediate,05-05-2026,Rest,,,,,1,7.8,55,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R21,Intermediate,06-05-2026,Rest,,,,,1,6.7,92,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R21,Intermediate,07-05-2026,Easy Run,3.4,07:07,06:15,Yes,1.4,7.5,92,No,None,No pain at all. Pace is coming back naturally.
+R21,Intermediate,08-05-2026,Rest,,,,,1,6.9,84,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R21,Intermediate,09-05-2026,Easy Run,5,06:53,06:15,Yes,1.4,7.8,89,No,None,No pain at all. Pace is coming back naturally.
+R21,Intermediate,10-05-2026,Rest,,,,,1,6.5,90,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R21,Intermediate,11-05-2026,Rest,,,,,1,7.8,93,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R21,Intermediate,12-05-2026,Easy Run,6.7,06:43,06:15,Yes,1.4,7.6,93,No,None,No pain at all. Pace is coming back naturally.
+R21,Intermediate,13-05-2026,Rest,,,,,1,7.3,93,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R21,Intermediate,14-05-2026,Easy Run,7,06:48,06:15,Yes,1.4,6.9,87,No,None,Recovery is going well. Mileage starting to feel normal again.
+R21,Intermediate,15-05-2026,Rest,,,,,1,8.1,95,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R21,Intermediate,16-05-2026,Easy Run,7.9,06:50,06:15,Yes,1.4,6.9,81,No,None,Recovery is going well. Mileage starting to feel normal again.
+R21,Intermediate,17-05-2026,Rest,,,,,1,7.6,91,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R21,Intermediate,18-05-2026,Rest,,,,,1,8.2,96,No,None,Active recovery day. Legs feel refreshed and ready.
+R21,Intermediate,19-05-2026,Easy Run,6.2,06:13,06:15,Yes,1.8,7.4,85,No,None,No pain at all. Pace is coming back naturally.
+R21,Intermediate,20-05-2026,Rest,,,,,1,6.9,99,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R21,Intermediate,21-05-2026,Easy Run,6.9,06:10,06:15,Yes,2.5,6.1,75,No,None,Felt stable and strong. Glad to be back in consistent training.
+R21,Intermediate,22-05-2026,Rest,,,,,1.1,6.4,92,No,None,Active recovery day. Legs feel refreshed and ready.
+R21,Intermediate,23-05-2026,Easy Run,9,06:19,06:15,Yes,1.9,8.8,90,No,None,Recovery is going well. Mileage starting to feel normal again.
+R21,Intermediate,24-05-2026,Rest,,,,,1,7.4,92,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R21,Intermediate,25-05-2026,Rest,,,,,1,6.3,90,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R21,Intermediate,26-05-2026,Easy Run,8.5,06:05,06:15,Yes,1.8,8,92,No,None,Felt stable and strong. Glad to be back in consistent training.
+R21,Intermediate,27-05-2026,Rest,,,,,1,7.5,94,No,None,Active recovery day. Legs feel refreshed and ready.
+R21,Intermediate,28-05-2026,Easy Run,7.2,06:10,06:15,Yes,2.5,6.4,74,No,None,Recovery is going well. Mileage starting to feel normal again.
+R21,Intermediate,29-05-2026,Rest,,,,,1,8.9,98,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R21,Intermediate,30-05-2026,Easy Run,8.7,06:11,06:15,Yes,1.8,7.4,87,No,None,No pain at all. Pace is coming back naturally.
+R22,Intermediate,01-05-2026,Easy Run,6.6,06:04,06:15,Yes,3.8,7.7,71,No,None,Felt amazing! Pace felt easier than last week.
+R22,Intermediate,02-05-2026,Long Run,10.9,06:33,06:30,Yes,7.7,6.1,27,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R22,Intermediate,03-05-2026,Rest,,,,,4.9,7.9,62,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R22,Intermediate,04-05-2026,Rest,,,,,2.6,8,83,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R22,Intermediate,05-05-2026,Easy Run,5.5,06:16,06:15,Yes,3.4,8,71,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R22,Intermediate,06-05-2026,Rest,,,,,1.7,6.7,81,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R22,Intermediate,07-05-2026,Rest,,,,,1,7.6,80,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R22,Intermediate,08-05-2026,Easy Run,5.7,06:08,06:15,Yes,1.8,7.8,87,No,None,Felt amazing! Pace felt easier than last week.
+R22,Intermediate,09-05-2026,Long Run,12.9,06:32,06:30,Yes,4.9,8.3,63,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R22,Intermediate,10-05-2026,Rest,,,,,2.6,8,80,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R22,Intermediate,11-05-2026,Rest,,,,,1,7.5,93,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R22,Intermediate,12-05-2026,Easy Run,7.7,06:02,06:15,Yes,1.8,7.6,82,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R22,Intermediate,13-05-2026,Tempo Run,8.6,04:58,05:15,Yes,4.1,9.1,75,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R22,Intermediate,14-05-2026,Rest,,,,,2.1,7.4,79,No,None,Active recovery day. Legs feel refreshed and ready.
+R22,Intermediate,15-05-2026,Easy Run,8.8,06:07,06:15,Yes,2.9,7.7,73,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R22,Intermediate,16-05-2026,Long Run,15.1,06:19,06:30,Yes,6,8.4,53,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R22,Intermediate,17-05-2026,Rest,,,,,3.1,9.4,84,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R22,Intermediate,18-05-2026,Rest,,,,,1.4,7.2,92,No,None,Active recovery day. Legs feel refreshed and ready.
+R22,Intermediate,19-05-2026,Easy Run,8.8,06:08,06:15,Yes,2.1,7.7,81,No,None,Felt amazing! Pace felt easier than last week.
+R22,Intermediate,20-05-2026,Tempo Run,7.5,05:00,05:15,Yes,4.4,7,60,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R22,Intermediate,21-05-2026,Rest,,,,,2.2,7.8,79,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R22,Intermediate,22-05-2026,Easy Run,6.9,05:56,06:15,Yes,4.5,6.8,59,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R22,Intermediate,23-05-2026,Long Run,13.8,06:00,06:30,Yes,9.1,7.1,21,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R22,Intermediate,24-05-2026,Rest,,,,,6.3,6.8,46,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R22,Intermediate,25-05-2026,Rest,,,,,3.7,8,72,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R22,Intermediate,26-05-2026,Easy Run,9.7,06:04,06:15,Yes,4.5,8.3,66,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R22,Intermediate,27-05-2026,Tempo Run,9,05:02,05:15,Yes,7.6,6.3,28,No,None,Felt amazing! Pace felt easier than last week.
+R22,Intermediate,28-05-2026,Rest,,,,,4.9,7.3,61,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R22,Intermediate,29-05-2026,Easy Run,8,05:45,06:15,Yes,7.2,7.2,39,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R22,Intermediate,30-05-2026,Long Run,18.8,06:14,06:30,Yes,10,7.8,19,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R23,Intermediate,01-05-2026,Easy Run,6.2,06:16,06:15,Yes,4.1,5.5,58,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R23,Intermediate,02-05-2026,Long Run,10.2,06:37,06:30,Yes,7.2,7.7,40,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R23,Intermediate,03-05-2026,Rest,,,,,4.6,7.4,66,No,None,Active recovery day. Legs feel refreshed and ready.
+R23,Intermediate,04-05-2026,Rest,,,,,2.7,6.8,72,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R23,Intermediate,05-05-2026,Easy Run,6.1,06:10,06:15,Yes,3.5,8,75,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R23,Intermediate,06-05-2026,Rest,,,,,1.9,6.2,83,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R23,Intermediate,07-05-2026,Rest,,,,,1,7.5,92,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R23,Intermediate,08-05-2026,Easy Run,7.7,06:07,06:15,Yes,1.8,7.2,84,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R23,Intermediate,09-05-2026,Long Run,13.2,06:29,06:30,Yes,4.9,7.5,58,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R23,Intermediate,10-05-2026,Rest,,,,,2.7,7.5,78,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R23,Intermediate,11-05-2026,Rest,,,,,1,7.9,90,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R23,Intermediate,12-05-2026,Easy Run,6.1,06:09,06:15,Yes,1.8,6.7,81,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R23,Intermediate,13-05-2026,Tempo Run,8,05:06,05:15,Yes,4.1,7.6,66,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R23,Intermediate,14-05-2026,Rest,,,,,2.2,7,79,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R23,Intermediate,15-05-2026,Easy Run,6.5,06:06,06:15,Yes,3,7.7,74,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R23,Intermediate,16-05-2026,Long Run,12.1,06:16,06:30,Yes,6.1,8.3,55,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R23,Intermediate,17-05-2026,Rest,,,,,3.6,8,73,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R23,Intermediate,18-05-2026,Rest,,,,,1.6,8,87,No,None,Active recovery day. Legs feel refreshed and ready.
+R23,Intermediate,19-05-2026,Easy Run,8.7,05:55,06:15,Yes,3.9,8.2,70,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R23,Intermediate,20-05-2026,Tempo Run,7.2,04:58,05:15,Yes,6.2,7.8,51,No,None,Felt amazing! Pace felt easier than last week.
+R23,Intermediate,21-05-2026,Rest,,,,,3.7,7.8,70,No,None,Active recovery day. Legs feel refreshed and ready.
+R23,Intermediate,22-05-2026,Easy Run,7.4,06:08,06:15,Yes,4.5,6.7,52,No,None,Felt amazing! Pace felt easier than last week.
+R23,Intermediate,23-05-2026,Long Run,14,06:16,06:30,Yes,7.6,7.7,33,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R23,Intermediate,24-05-2026,Rest,,,,,5.2,6.3,51,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R23,Intermediate,25-05-2026,Rest,,,,,2.8,8,88,No,None,Active recovery day. Legs feel refreshed and ready.
+R23,Intermediate,26-05-2026,Easy Run,9.1,05:52,06:15,Yes,5,6.8,53,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R23,Intermediate,27-05-2026,Tempo Run,9.3,04:55,05:15,Yes,8.8,6.7,22,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R23,Intermediate,28-05-2026,Rest,,,,,5.7,8,53,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R23,Intermediate,29-05-2026,Easy Run,7.2,06:10,06:15,Yes,6.5,7.7,45,No,None,Felt amazing! Pace felt easier than last week.
+R23,Intermediate,30-05-2026,Long Run,15.4,06:16,06:30,Yes,9.6,7.6,16,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R24,Intermediate,01-05-2026,Rest,,,,,1,8.2,96,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R24,Intermediate,02-05-2026,Easy Run,6.5,06:10,06:15,Yes,1.8,7.5,84,No,None,Strong finish. Feeling fit and well-recovered.
+R24,Intermediate,03-05-2026,Rest,,,,,1,6.7,91,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R24,Intermediate,04-05-2026,Rest,,,,,1,8.6,95,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R24,Intermediate,05-05-2026,Tempo Run,7.3,05:22,05:15,Yes,2.8,6.6,72,No,None,Decent workout. Pace was steady and breathing controlled.
+R24,Intermediate,06-05-2026,Rest,,,,,1.1,7.1,91,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R24,Intermediate,07-05-2026,Easy Run,6.8,06:11,06:15,Yes,2.7,6.4,76,No,None,Decent workout. Pace was steady and breathing controlled.
+R24,Intermediate,08-05-2026,Rest,,,,,1,7.2,88,No,None,Active recovery day. Legs feel refreshed and ready.
+R24,Intermediate,09-05-2026,Tempo Run,7,05:23,05:15,Yes,2.8,7.4,77,No,None,Solid run. A little tight in the calves but overall good.
+R24,Intermediate,10-05-2026,Rest,,,,,1,8,89,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R24,Intermediate,11-05-2026,Rest,,,,,1,6.3,84,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R24,Intermediate,12-05-2026,Tempo Run,9.6,05:11,05:15,Yes,2.8,8.2,78,No,None,Solid run. A little tight in the calves but overall good.
+R24,Intermediate,13-05-2026,Rest,,,,,1,8.8,97,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R24,Intermediate,14-05-2026,Easy Run,6.3,06:16,06:15,Yes,1.8,7.3,85,No,None,Excellent session. Heart rate was low and energy was high.
+R24,Intermediate,15-05-2026,Rest,,,,,1,8.7,100,No,None,Active recovery day. Legs feel refreshed and ready.
+R24,Intermediate,16-05-2026,Tempo Run,8.5,05:02,05:15,Yes,2.8,7.5,78,No,None,Decent workout. Pace was steady and breathing controlled.
+R24,Intermediate,17-05-2026,Rest,,,,,1,8.3,96,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R24,Intermediate,18-05-2026,Rest,,,,,1,8.1,94,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R24,Intermediate,19-05-2026,Easy Run,6.4,06:17,06:15,Yes,2.5,6,70,No,None,Solid run. A little tight in the calves but overall good.
+R24,Intermediate,20-05-2026,Rest,,,,,1,8.2,92,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R24,Intermediate,21-05-2026,Easy Run,8.3,06:26,06:15,Yes,1.8,7.8,87,No,None,Felt light on my feet. Great run today.
+R24,Intermediate,22-05-2026,Rest,,,,,1,6.9,92,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R24,Intermediate,23-05-2026,Tempo Run,8.1,05:19,05:15,Yes,2.8,7.4,82,No,None,Strong finish. Feeling fit and well-recovered.
+R24,Intermediate,24-05-2026,Easy Run,8.3,06:13,06:15,Yes,4,8.8,73,No,None,Solid run. A little tight in the calves but overall good.
+R24,Intermediate,25-05-2026,Rest,,,,,2.2,6.5,79,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R24,Intermediate,26-05-2026,Easy Run,6.4,06:16,06:15,Yes,3,7.1,70,No,None,Decent workout. Pace was steady and breathing controlled.
+R24,Intermediate,27-05-2026,Rest,,,,,1,8.6,96,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R24,Intermediate,28-05-2026,Tempo Run,8,05:23,05:15,Yes,2.8,7,80,No,None,"Standard run. Felt decent, keeping up consistency."
+R24,Intermediate,29-05-2026,Rest,,,,,1,8.6,100,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R24,Intermediate,30-05-2026,Tempo Run,8,05:16,05:15,Yes,2.8,7.1,76,No,None,Decent workout. Pace was steady and breathing controlled.
+R25,Intermediate,01-05-2026,Rest,,,,,1.9,6.2,75,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R25,Intermediate,02-05-2026,Tempo Run,9.7,05:10,05:15,Yes,3.7,6.8,66,No,None,Solid run. A little tight in the calves but overall good.
+R25,Intermediate,03-05-2026,Easy Run,8.9,06:19,06:15,Yes,5,7.2,52,No,None,Solid run. A little tight in the calves but overall good.
+R25,Intermediate,04-05-2026,Rest,,,,,2.9,7.2,71,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R25,Intermediate,05-05-2026,Easy Run,8,06:04,06:15,Yes,3.6,6.9,64,No,None,"Standard run. Felt decent, keeping up consistency."
+R25,Intermediate,06-05-2026,Rest,,,,,1.7,7.3,84,No,None,Active recovery day. Legs feel refreshed and ready.
+R25,Intermediate,07-05-2026,Easy Run,6.9,06:01,06:15,Yes,2.5,7.9,75,No,None,"Standard run. Felt decent, keeping up consistency."
+R25,Intermediate,08-05-2026,Rest,,,,,1,8.4,90,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R25,Intermediate,09-05-2026,Easy Run,7.3,06:20,06:15,Yes,1.8,8.4,90,No,None,Strong finish. Feeling fit and well-recovered.
+R25,Intermediate,10-05-2026,Rest,,,,,1,8.4,96,No,None,Active recovery day. Legs feel refreshed and ready.
+R25,Intermediate,11-05-2026,Rest,,,,,1,7.4,90,No,None,Active recovery day. Legs feel refreshed and ready.
+R25,Intermediate,12-05-2026,Tempo Run,8.7,05:13,05:15,Yes,2.8,7.4,75,No,None,Solid run. A little tight in the calves but overall good.
+R25,Intermediate,13-05-2026,Rest,,,,,1,7.5,93,No,None,Active recovery day. Legs feel refreshed and ready.
+R25,Intermediate,14-05-2026,Easy Run,6.8,06:17,06:15,Yes,1.8,7.2,79,No,None,"Standard run. Felt decent, keeping up consistency."
+R25,Intermediate,15-05-2026,Rest,,,,,1,5.4,82,No,None,"Rest day, but slept poorly. Still feeling a bit tired."
+R25,Intermediate,16-05-2026,Easy Run,7.2,06:13,06:15,Yes,1.8,7.6,84,No,None,Felt light on my feet. Great run today.
+R25,Intermediate,17-05-2026,Rest,,,,,1,8,97,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R25,Intermediate,18-05-2026,Rest,,,,,1,7.9,95,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R25,Intermediate,19-05-2026,Tempo Run,8.8,05:16,05:15,Yes,2.8,7.9,71,No,None,Solid run. A little tight in the calves but overall good.
+R25,Intermediate,20-05-2026,Rest,,,,,1,8.4,96,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R25,Intermediate,21-05-2026,Easy Run,6.1,06:17,06:15,Yes,1.8,9.4,99,No,None,Felt light on my feet. Great run today.
+R25,Intermediate,22-05-2026,Rest,,,,,1,8.7,99,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R25,Intermediate,23-05-2026,Easy Run,6.5,06:08,06:15,Yes,1.8,8.7,92,No,None,Excellent session. Heart rate was low and energy was high.
+R25,Intermediate,24-05-2026,Rest,,,,,1,8.6,100,No,None,Active recovery day. Legs feel refreshed and ready.
+R25,Intermediate,25-05-2026,Rest,,,,,1,8.5,96,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R25,Intermediate,26-05-2026,Easy Run,7.2,06:16,06:15,Yes,1.8,7,88,No,None,Excellent session. Heart rate was low and energy was high.
+R25,Intermediate,27-05-2026,Rest,,,,,1,7.3,89,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R25,Intermediate,28-05-2026,Tempo Run,8.3,05:10,05:15,Yes,2.8,7.5,74,No,None,Decent workout. Pace was steady and breathing controlled.
+R25,Intermediate,29-05-2026,Rest,,,,,1,7.6,87,No,None,Active recovery day. Legs feel refreshed and ready.
+R25,Intermediate,30-05-2026,Easy Run,8.2,06:23,06:15,Yes,1.8,7.3,88,No,None,Felt light on my feet. Great run today.
+R26,Intermediate,01-05-2026,Rest,,,,,1,7.6,92,No,None,Active recovery day. Legs feel refreshed and ready.
+R26,Intermediate,02-05-2026,Easy Run,6.5,06:16,06:15,Yes,1.8,7.7,89,No,None,Excellent session. Heart rate was low and energy was high.
+R26,Intermediate,03-05-2026,Rest,,,,,1,9,99,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R26,Intermediate,04-05-2026,Rest,,,,,1,6.3,84,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R26,Intermediate,05-05-2026,Tempo Run,7.6,05:13,05:15,Yes,2.8,8.5,88,No,None,Excellent session. Heart rate was low and energy was high.
+R26,Intermediate,06-05-2026,Rest,,,,,1.3,6.6,86,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R26,Intermediate,07-05-2026,Easy Run,6.4,06:22,06:15,Yes,2,6.6,84,No,None,Strong finish. Feeling fit and well-recovered.
+R26,Intermediate,08-05-2026,Rest,,,,,1,6.7,95,No,None,Active recovery day. Legs feel refreshed and ready.
+R26,Intermediate,09-05-2026,Easy Run,7.9,06:07,06:15,Yes,1.8,8.7,86,No,None,Excellent session. Heart rate was low and energy was high.
+R26,Intermediate,10-05-2026,Rest,,,,,1,7.3,92,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R26,Intermediate,11-05-2026,Rest,,,,,1,7.1,89,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R26,Intermediate,12-05-2026,Tempo Run,8.1,05:03,05:15,No,4.6,6,20,Yes,Calf,Complete rest. Waiting for Calf to heal before running again.
+R26,Intermediate,13-05-2026,Rest,,,,,2.4,7.9,51,Yes,Calf,Complete rest. Waiting for Calf to heal before running again.
+R26,Intermediate,14-05-2026,Rest,,,,,1,7.9,55,Yes,Calf,Active rehab for Calf. Doing mobility work today.
+R26,Intermediate,15-05-2026,Rest,,,,,1,7.2,55,Yes,Calf,Resting due to Calf pain. Focused on light stretching and ice.
+R26,Intermediate,16-05-2026,Rest,,,,,1,7.3,59,Yes,Calf,Complete rest. Waiting for Calf to heal before running again.
+R26,Intermediate,17-05-2026,Rest,,,,,1,7.3,50,Yes,Calf,"Felt some pain in Calf yesterday, keeping it completely rested today."
+R26,Intermediate,18-05-2026,Rest,,,,,1,7.8,92,No,None,Active recovery day. Legs feel refreshed and ready.
+R26,Intermediate,19-05-2026,Easy Run,8.9,06:17,06:15,Yes,1.8,8.2,85,No,None,Strong finish. Feeling fit and well-recovered.
+R26,Intermediate,20-05-2026,Rest,,,,,1,6.7,91,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R26,Intermediate,21-05-2026,Easy Run,6.3,06:19,06:15,Yes,1.8,7.8,87,No,None,Excellent session. Heart rate was low and energy was high.
+R26,Intermediate,22-05-2026,Rest,,,,,1,5.9,82,No,None,"Rest day, but slept poorly. Still feeling a bit tired."
+R26,Intermediate,23-05-2026,Tempo Run,8.9,05:23,05:15,Yes,2.8,7.8,75,No,None,Decent workout. Pace was steady and breathing controlled.
+R26,Intermediate,24-05-2026,Rest,,,,,1.2,7,81,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R26,Intermediate,25-05-2026,Rest,,,,,1,7.3,90,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R26,Intermediate,26-05-2026,Tempo Run,7.8,05:15,05:15,Yes,3.6,5.9,68,No,None,"Standard run. Felt decent, keeping up consistency."
+R26,Intermediate,27-05-2026,Rest,,,,,2,6.4,78,No,None,Active recovery day. Legs feel refreshed and ready.
+R26,Intermediate,28-05-2026,Easy Run,7.4,06:11,06:15,Yes,2.8,7.4,75,No,None,Solid run. A little tight in the calves but overall good.
+R26,Intermediate,29-05-2026,Rest,,,,,1.3,6.3,82,No,None,Active recovery day. Legs feel refreshed and ready.
+R26,Intermediate,30-05-2026,Tempo Run,8.5,05:11,05:15,Yes,3.1,6.9,72,No,None,"Standard run. Felt decent, keeping up consistency."
+R27,Intermediate,01-05-2026,Easy Run,6.5,05:47,06:15,Yes,4.4,8.2,68,No,None,Felt good and ran way faster than suggested. Heavy breathing at the end.
+R27,Intermediate,02-05-2026,Long Run,13.6,06:02,06:30,Yes,9,6.8,18,No,None,Got carried away by enthusiasm and sprinted the last 2km. Spent now.
+R27,Intermediate,03-05-2026,Rest,,,,,5.9,7.8,46,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R27,Intermediate,04-05-2026,Rest,,,,,3.3,8.2,72,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R27,Intermediate,05-05-2026,Easy Run,8.8,05:41,06:15,Yes,5.5,7.6,50,No,None,Ran too fast. Need to learn to control my pacing on easy days.
+R27,Intermediate,06-05-2026,Tempo Run,7.3,04:43,05:15,Yes,9.3,6.6,16,No,None,Got carried away by enthusiasm and sprinted the last 2km. Spent now.
+R27,Intermediate,07-05-2026,Rest,,,,,6.4,7,45,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R27,Intermediate,08-05-2026,Easy Run,8.5,05:52,06:15,Yes,8.7,7.9,32,No,None,Felt good and ran way faster than suggested. Heavy breathing at the end.
+R27,Intermediate,09-05-2026,Long Run,12.5,06:02,06:30,Yes,10,7.3,19,No,None,Pushed the pace too hard. Calves feel very tight now.
+R27,Intermediate,10-05-2026,Rest,,,,,6.8,7.5,44,No,None,Active recovery day. Legs feel refreshed and ready.
+R27,Intermediate,11-05-2026,Rest,,,,,4.3,7.1,62,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R27,Intermediate,12-05-2026,Easy Run,8.3,05:40,06:15,Yes,6.5,7,39,No,None,Got carried away by enthusiasm and sprinted the last 2km. Spent now.
+R27,Intermediate,13-05-2026,Tempo Run,7.6,04:48,05:15,No,10,6.6,1,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R27,Intermediate,14-05-2026,Rest,,,,,6.9,7.2,3,Yes,Hamstring,Nursing my Hamstring. Feels a bit stiff but slowly improving.
+R27,Intermediate,15-05-2026,Rest,,,,,4.3,7.7,29,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R27,Intermediate,16-05-2026,Rest,,,,,2.2,7.6,51,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R27,Intermediate,17-05-2026,Rest,,,,,1,7.1,56,Yes,Hamstring,"Felt some pain in Hamstring yesterday, keeping it completely rested today."
+R27,Intermediate,18-05-2026,Rest,,,,,1,7.8,63,Yes,Hamstring,Active rehab for Hamstring. Doing mobility work today.
+R27,Intermediate,19-05-2026,Rest,,,,,1,7.5,56,Yes,Hamstring,"Felt some pain in Hamstring yesterday, keeping it completely rested today."
+R27,Intermediate,20-05-2026,Rest,,,,,1,8.4,57,Yes,Hamstring,Complete rest. Waiting for Hamstring to heal before running again.
+R27,Intermediate,21-05-2026,Rest,,,,,1,7.8,96,No,None,Active recovery day. Legs feel refreshed and ready.
+R27,Intermediate,22-05-2026,Easy Run,6.6,05:44,06:15,Yes,3.2,7.3,75,No,None,Ran too fast. Need to learn to control my pacing on easy days.
+R27,Intermediate,23-05-2026,Long Run,13.3,05:52,06:30,Yes,7.8,7,28,No,None,Pushed the pace too hard. Calves feel very tight now.
+R27,Intermediate,24-05-2026,Rest,,,,,5.4,6.2,45,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R27,Intermediate,25-05-2026,Rest,,,,,3.2,7,68,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R27,Intermediate,26-05-2026,Easy Run,7.7,05:59,06:15,Yes,4,9.1,72,No,None,Solid run. A little tight in the calves but overall good.
+R27,Intermediate,27-05-2026,Tempo Run,8.6,04:45,05:15,Yes,7.8,6.8,29,No,None,Got carried away by enthusiasm and sprinted the last 2km. Spent now.
+R27,Intermediate,28-05-2026,Rest,,,,,5.2,7,52,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R27,Intermediate,29-05-2026,Easy Run,6.7,05:43,06:15,Yes,7.5,7.2,31,No,None,Pushed the pace too hard. Calves feel very tight now.
+R27,Intermediate,30-05-2026,Long Run,14.6,06:02,06:30,Yes,10,7.4,8,No,None,Pushed the pace too hard. Calves feel very tight now.
+R28,Intermediate,01-05-2026,Easy Run,7.8,05:36,06:15,Yes,4.4,7.6,62,No,None,Felt good and ran way faster than suggested. Heavy breathing at the end.
+R28,Intermediate,02-05-2026,Long Run,15.4,05:55,06:30,Yes,9,6.6,24,No,None,Pushed the pace too hard. Calves feel very tight now.
+R28,Intermediate,03-05-2026,Rest,,,,,6.1,7.1,42,No,None,Active recovery day. Legs feel refreshed and ready.
+R28,Intermediate,04-05-2026,Rest,,,,,3.7,7.5,73,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R28,Intermediate,05-05-2026,Easy Run,8,05:56,06:15,Yes,6,7.2,47,No,None,Pushed the pace too hard. Calves feel very tight now.
+R28,Intermediate,06-05-2026,Tempo Run,8.1,04:50,05:15,No,10,7.6,1,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R28,Intermediate,07-05-2026,Rest,,,,,6.8,7.6,8,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R28,Intermediate,08-05-2026,Rest,,,,,4.3,7.2,27,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R28,Intermediate,09-05-2026,Rest,,,,,2,8.4,49,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R28,Intermediate,10-05-2026,Rest,,,,,1,8.2,59,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R28,Intermediate,11-05-2026,Rest,,,,,1,8.8,64,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R28,Intermediate,12-05-2026,Easy Run,7.7,05:56,06:15,Yes,3.8,6.8,70,No,None,Got carried away by enthusiasm and sprinted the last 2km. Spent now.
+R28,Intermediate,13-05-2026,Tempo Run,9.2,04:43,05:15,Yes,7.6,7.8,38,No,None,Pushed the pace too hard. Calves feel very tight now.
+R28,Intermediate,14-05-2026,Rest,,,,,5.2,6.2,53,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R28,Intermediate,15-05-2026,Easy Run,6.5,05:35,06:15,Yes,7.5,6.7,28,No,None,Got carried away by enthusiasm and sprinted the last 2km. Spent now.
+R28,Intermediate,16-05-2026,Long Run,15.9,05:58,06:30,No,10,7.8,1,Yes,Hamstring,Active rehab for Hamstring. Doing mobility work today.
+R28,Intermediate,17-05-2026,Rest,,,,,6.5,8.8,16,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R28,Intermediate,18-05-2026,Rest,,,,,4,7.4,30,Yes,Hamstring,Active rehab for Hamstring. Doing mobility work today.
+R28,Intermediate,19-05-2026,Rest,,,,,1.9,7.8,53,Yes,Hamstring,"Felt some pain in Hamstring yesterday, keeping it completely rested today."
+R28,Intermediate,20-05-2026,Tempo Run,8.9,04:48,05:15,Yes,4.8,6.9,52,No,None,Felt good and ran way faster than suggested. Heavy breathing at the end.
+R28,Intermediate,21-05-2026,Rest,,,,,2.9,6.5,67,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R28,Intermediate,22-05-2026,Easy Run,8.1,05:53,06:15,Yes,5.2,7.2,55,No,None,Got carried away by enthusiasm and sprinted the last 2km. Spent now.
+R28,Intermediate,23-05-2026,Long Run,12.1,05:57,06:30,No,10,7.1,1,Yes,Knee,"Felt some pain in Knee yesterday, keeping it completely rested today."
+R28,Intermediate,24-05-2026,Rest,,,,,6.8,7.6,4,Yes,Knee,Nursing my Knee. Feels a bit stiff but slowly improving.
+R28,Intermediate,25-05-2026,Rest,,,,,3.9,8.7,42,Yes,Knee,"Felt some pain in Knee yesterday, keeping it completely rested today."
+R28,Intermediate,26-05-2026,Rest,,,,,1.8,7.8,50,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R28,Intermediate,27-05-2026,Tempo Run,7.8,04:55,05:15,Yes,4.8,8.4,66,No,None,Pushed the pace too hard. Calves feel very tight now.
+R28,Intermediate,28-05-2026,Rest,,,,,2.5,8.1,81,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R28,Intermediate,29-05-2026,Easy Run,7.6,05:53,06:15,Yes,4.8,6.9,58,No,None,Felt good and ran way faster than suggested. Heavy breathing at the end.
+R28,Intermediate,30-05-2026,Long Run,14.1,05:56,06:30,Yes,9.4,8.1,20,No,None,Felt good and ran way faster than suggested. Heavy breathing at the end.
+R29,Intermediate,01-05-2026,Tempo Run,7.8,05:17,05:15,Yes,5.1,6.7,54,No,None,"Standard run. Felt decent, keeping up consistency."
+R29,Intermediate,02-05-2026,Long Run,17.3,06:36,06:30,No,10,7.3,1,Yes,Knee,Resting due to Knee pain. Focused on light stretching and ice.
+R29,Intermediate,03-05-2026,Rest,,,,,6.6,8.3,13,Yes,Knee,Complete rest. Waiting for Knee to heal before running again.
+R29,Intermediate,04-05-2026,Rest,,,,,4,8,36,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R29,Intermediate,05-05-2026,Rest,,,,,1.9,8,48,Yes,Knee,Nursing my Knee. Feels a bit stiff but slowly improving.
+R29,Intermediate,06-05-2026,Rest,,,,,1,8.2,61,Yes,Knee,Nursing my Knee. Feels a bit stiff but slowly improving.
+R29,Intermediate,07-05-2026,Rest,,,,,1,8,59,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R29,Intermediate,08-05-2026,Rest,,,,,1,6.9,52,Yes,Knee,Nursing my Knee. Feels a bit stiff but slowly improving.
+R29,Intermediate,09-05-2026,Rest,,,,,1,7.2,57,Yes,Knee,Complete rest. Waiting for Knee to heal before running again.
+R29,Intermediate,10-05-2026,Rest,,,,,1,7.5,52,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R29,Intermediate,11-05-2026,Rest,,,,,1,6.7,88,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R29,Intermediate,12-05-2026,Tempo Run,9.1,05:19,05:15,Yes,2.8,7.4,73,No,None,Decent workout. Pace was steady and breathing controlled.
+R29,Intermediate,13-05-2026,Interval Run,6.7,04:50,04:45,Yes,7,8.5,47,No,None,Solid run. A little tight in the calves but overall good.
+R29,Intermediate,14-05-2026,Rest,,,,,4.3,7.8,67,No,None,Active recovery day. Legs feel refreshed and ready.
+R29,Intermediate,15-05-2026,Tempo Run,9.2,05:22,05:15,Yes,6.1,7.4,49,No,None,Decent workout. Pace was steady and breathing controlled.
+R29,Intermediate,16-05-2026,Long Run,12.1,06:29,06:30,Yes,10,7.5,16,No,None,Struggled today. Even the easy pace felt like a chore.
+R29,Intermediate,17-05-2026,Rest,,,,,6.6,8.3,47,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R29,Intermediate,18-05-2026,Rest,,,,,4,7.7,62,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R29,Intermediate,19-05-2026,Tempo Run,9.2,05:22,05:15,Yes,5.8,7.7,50,No,None,"Standard run. Felt decent, keeping up consistency."
+R29,Intermediate,20-05-2026,Interval Run,7.3,04:50,04:45,Yes,10,8.6,22,No,None,Barely finished. Energy levels are low. Need more sleep.
+R29,Intermediate,21-05-2026,Rest,,,,,6.9,7,37,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R29,Intermediate,22-05-2026,Tempo Run,8,05:17,05:15,No,9.7,7.5,1,Yes,Ankle,Active rehab for Ankle. Doing mobility work today.
+R29,Intermediate,23-05-2026,Rest,,,,,6.3,8.5,17,Yes,Ankle,Resting due to Ankle pain. Focused on light stretching and ice.
+R29,Intermediate,24-05-2026,Rest,,,,,3.8,7.6,36,Yes,Ankle,"Felt some pain in Ankle yesterday, keeping it completely rested today."
+R29,Intermediate,25-05-2026,Rest,,,,,1.9,7.3,49,Yes,Ankle,"Felt some pain in Ankle yesterday, keeping it completely rested today."
+R29,Intermediate,26-05-2026,Rest,,,,,1,7.7,55,Yes,Ankle,Complete rest. Waiting for Ankle to heal before running again.
+R29,Intermediate,27-05-2026,Rest,,,,,1,8.2,61,Yes,Ankle,Resting due to Ankle pain. Focused on light stretching and ice.
+R29,Intermediate,28-05-2026,Rest,,,,,1,9.1,96,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R29,Intermediate,29-05-2026,Tempo Run,7.8,05:17,05:15,Yes,2.8,7,71,No,None,Decent workout. Pace was steady and breathing controlled.
+R29,Intermediate,30-05-2026,Long Run,14.7,06:39,06:30,Yes,7.4,6.8,34,No,None,Barely finished. Energy levels are low. Need more sleep.
+R30,Intermediate,01-05-2026,Tempo Run,7.1,05:12,05:15,Yes,4.7,7.8,58,No,None,"Standard run. Felt decent, keeping up consistency."
+R30,Intermediate,02-05-2026,Long Run,15.9,06:35,06:30,Yes,9.3,8.1,25,No,None,Struggled today. Even the easy pace felt like a chore.
+R30,Intermediate,03-05-2026,Rest,,,,,6.1,8,55,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R30,Intermediate,04-05-2026,Rest,,,,,3.8,7.2,65,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R30,Intermediate,05-05-2026,Tempo Run,8.3,05:11,05:15,Yes,5.6,6.5,48,No,None,Decent workout. Pace was steady and breathing controlled.
+R30,Intermediate,06-05-2026,Interval Run,7.6,04:43,04:45,Yes,9.8,7,12,No,None,Barely finished. Energy levels are low. Need more sleep.
+R30,Intermediate,07-05-2026,Rest,,,,,6.8,7,41,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R30,Intermediate,08-05-2026,Tempo Run,10,05:23,05:15,Yes,8.6,6.7,20,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R30,Intermediate,09-05-2026,Long Run,16.6,06:26,06:30,Yes,10,7.8,20,No,None,Barely finished. Energy levels are low. Need more sleep.
+R30,Intermediate,10-05-2026,Rest,,,,,6.6,8.3,47,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R30,Intermediate,11-05-2026,Rest,,,,,4.2,7,63,No,None,Active recovery day. Legs feel refreshed and ready.
+R30,Intermediate,12-05-2026,Tempo Run,8.2,05:07,05:15,Yes,6,6.5,44,No,None,"Standard run. Felt decent, keeping up consistency."
+R30,Intermediate,13-05-2026,Interval Run,6,04:46,04:45,Yes,10,8,16,No,None,Barely finished. Energy levels are low. Need more sleep.
+R30,Intermediate,14-05-2026,Rest,,,,,6.9,6.9,42,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R30,Intermediate,15-05-2026,Tempo Run,8.6,05:16,05:15,Yes,8.7,7.5,29,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R30,Intermediate,16-05-2026,Long Run,16.1,06:26,06:30,Yes,10,7.9,15,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R30,Intermediate,17-05-2026,Rest,,,,,7,6.8,34,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R30,Intermediate,18-05-2026,Rest,,,,,4.4,7.5,61,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R30,Intermediate,19-05-2026,Tempo Run,7.1,05:10,05:15,Yes,6.2,7.3,48,No,None,"Standard run. Felt decent, keeping up consistency."
+R30,Intermediate,20-05-2026,Interval Run,7.7,04:45,04:45,Yes,10,7.8,12,No,None,Struggled today. Even the easy pace felt like a chore.
+R30,Intermediate,21-05-2026,Rest,,,,,6.5,8.7,49,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R30,Intermediate,22-05-2026,Tempo Run,7.8,05:27,05:15,Yes,8.3,6.9,28,No,None,Barely finished. Energy levels are low. Need more sleep.
+R30,Intermediate,23-05-2026,Long Run,13,06:28,06:30,Yes,10,6.7,13,No,None,Barely finished. Energy levels are low. Need more sleep.
+R30,Intermediate,24-05-2026,Rest,,,,,6.7,8,45,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R30,Intermediate,25-05-2026,Rest,,,,,4.4,6.7,64,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R30,Intermediate,26-05-2026,Tempo Run,7.2,05:14,05:15,Yes,6.2,8.7,54,No,None,Decent workout. Pace was steady and breathing controlled.
+R30,Intermediate,27-05-2026,Interval Run,6.3,04:37,04:45,No,10,5.9,1,Yes,Ankle,Resting due to Ankle pain. Focused on light stretching and ice.
+R30,Intermediate,28-05-2026,Rest,,,,,6.7,8,10,Yes,Ankle,"Felt some pain in Ankle yesterday, keeping it completely rested today."
+R30,Intermediate,29-05-2026,Rest,,,,,4,8.2,32,Yes,Ankle,Complete rest. Waiting for Ankle to heal before running again.
+R30,Intermediate,30-05-2026,Rest,,,,,1.9,8.1,52,Yes,Ankle,Active rehab for Ankle. Doing mobility work today.
+R31,Advanced,01-05-2026,Interval Run,10.7,03:23,03:45,Yes,6.4,8.6,52,No,None,Ignored the suggested slow pace. Pushed hard to see what I could do.
+R31,Advanced,02-05-2026,Long Run,25.2,04:49,05:15,Yes,10,8.2,20,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R31,Advanced,03-05-2026,Easy Run,12.8,04:32,05:00,Yes,10,6.4,8,No,None,Ignored the suggested slow pace. Pushed hard to see what I could do.
+R31,Advanced,04-05-2026,Tempo Run,14.8,03:53,04:15,Yes,10,6.2,12,No,None,Pushed hard despite feeling tired. Determined to hit the numbers.
+R31,Advanced,05-05-2026,Interval Run,10.4,03:20,03:45,Yes,10,6.3,8,No,None,Fatigued but forced myself through it. Heart rate was higher than normal.
+R31,Advanced,06-05-2026,Easy Run,13.9,04:17,05:00,Yes,10,5.4,3,No,None,Ignored the suggested slow pace. Pushed hard to see what I could do.
+R31,Advanced,07-05-2026,Tempo Run,13.5,04:01,04:15,Yes,10,5.3,4,No,None,Fatigued but forced myself through it. Heart rate was higher than normal.
+R31,Advanced,08-05-2026,Interval Run,4,04:08,03:45,No,10,6.5,7,No,None,Had to abandon workout. Legs felt completely empty and fatigued.
+R31,Advanced,09-05-2026,Long Run,31,05:01,05:15,No,10,5.8,1,Yes,Knee,"Felt some pain in Knee yesterday, keeping it completely rested today."
+R31,Advanced,10-05-2026,Rest,,,,,7.1,6.3,2,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R31,Advanced,11-05-2026,Rest,,,,,4.9,5.9,16,Yes,Knee,Complete rest. Waiting for Knee to heal before running again.
+R31,Advanced,12-05-2026,Rest,,,,,2.7,7.4,39,Yes,Knee,Nursing my Knee. Feels a bit stiff but slowly improving.
+R31,Advanced,13-05-2026,Rest,,,,,1,8.5,60,Yes,Knee,Complete rest. Waiting for Knee to heal before running again.
+R31,Advanced,14-05-2026,Tempo Run,15.1,03:56,04:15,No,5.3,8.7,27,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R31,Advanced,15-05-2026,Rest,,,,,3.1,7.4,31,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R31,Advanced,16-05-2026,Rest,,,,,1.3,7.5,52,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R31,Advanced,17-05-2026,Rest,,,,,1,8,58,Yes,Shin,Complete rest. Waiting for Shin to heal before running again.
+R31,Advanced,18-05-2026,Rest,,,,,1,7.7,53,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R31,Advanced,19-05-2026,Rest,,,,,1,7.6,55,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R31,Advanced,20-05-2026,Easy Run,13.2,04:38,05:00,Yes,3.5,7.6,69,No,None,Ignored the suggested slow pace. Pushed hard to see what I could do.
+R31,Advanced,21-05-2026,Tempo Run,12.6,03:49,04:15,Yes,6.8,7.8,42,No,None,Ran faster than suggested again. Legs feel tight but keeping the streak alive.
+R31,Advanced,22-05-2026,Interval Run,12.6,03:19,03:45,No,10,7.9,1,Yes,Hamstring,"Felt some pain in Hamstring yesterday, keeping it completely rested today."
+R31,Advanced,23-05-2026,Rest,,,,,7.4,5,1,Yes,Hamstring,Active rehab for Hamstring. Doing mobility work today.
+R31,Advanced,24-05-2026,Rest,,,,,5.3,5.1,7,Yes,Hamstring,Complete rest. Waiting for Hamstring to heal before running again.
+R31,Advanced,25-05-2026,Rest,,,,,3,7.5,36,Yes,Hamstring,"Felt some pain in Hamstring yesterday, keeping it completely rested today."
+R31,Advanced,26-05-2026,Rest,,,,,1,8.3,63,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R31,Advanced,27-05-2026,Easy Run,13.7,04:31,05:00,Yes,3.5,8.1,74,No,None,Ran faster than suggested again. Legs feel tight but keeping the streak alive.
+R31,Advanced,28-05-2026,Tempo Run,12.2,03:41,04:15,Yes,6.8,8.1,44,No,None,Fatigued but forced myself through it. Heart rate was higher than normal.
+R31,Advanced,29-05-2026,Interval Run,12.3,03:24,03:45,No,10,8.3,1,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R31,Advanced,30-05-2026,Rest,,,,,7.1,6.2,1,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R32,Advanced,01-05-2026,Rest,,,,,1.1,8.3,96,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R32,Advanced,02-05-2026,Long Run,25.2,05:23,05:15,Yes,3,8,77,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R32,Advanced,03-05-2026,Easy Run,11.8,04:55,05:00,Yes,4,8,74,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R32,Advanced,04-05-2026,Rest,,,,,2,7.7,85,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R32,Advanced,05-05-2026,Interval Run,12.9,03:44,03:45,Yes,3.7,7.9,68,No,None,Great session. Felt fully recovered and executed the plan as written.
+R32,Advanced,06-05-2026,Easy Run,10.1,04:45,05:00,Yes,4.8,7.1,62,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R32,Advanced,07-05-2026,Tempo Run,13.5,04:15,04:15,Yes,7.1,7.8,41,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R32,Advanced,08-05-2026,Rest,,,,,4.3,8.1,63,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R32,Advanced,09-05-2026,Long Run,30.9,05:14,05:15,Yes,6.2,8.1,53,No,None,Great session. Felt fully recovered and executed the plan as written.
+R32,Advanced,10-05-2026,Easy Run,11.5,05:10,05:00,Yes,7.2,7.4,31,No,None,Great session. Felt fully recovered and executed the plan as written.
+R32,Advanced,11-05-2026,Rest,,,,,4.5,7.8,66,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R32,Advanced,12-05-2026,Interval Run,11.8,03:45,03:45,Yes,6.2,7.9,48,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R32,Advanced,13-05-2026,Easy Run,10.1,04:58,05:00,Yes,7.2,8.2,37,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R32,Advanced,14-05-2026,Tempo Run,14.4,04:08,04:15,Yes,9.5,7.9,23,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R32,Advanced,15-05-2026,Rest,,,,,6.3,7.8,49,No,None,Active recovery day. Legs feel refreshed and ready.
+R32,Advanced,16-05-2026,Long Run,27.9,05:10,05:15,Yes,8.2,8.4,34,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R32,Advanced,17-05-2026,Easy Run,13.7,05:01,05:00,Yes,9.2,8.4,26,No,None,Great session. Felt fully recovered and executed the plan as written.
+R32,Advanced,18-05-2026,Rest,,,,,5.9,8.4,53,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R32,Advanced,19-05-2026,Interval Run,10.5,03:42,03:45,Yes,7.6,7.8,31,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R32,Advanced,20-05-2026,Easy Run,11.1,04:59,05:00,Yes,8.7,7.7,29,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R32,Advanced,21-05-2026,Tempo Run,14.9,04:13,04:15,Yes,10,8.1,19,No,None,Great session. Felt fully recovered and executed the plan as written.
+R32,Advanced,22-05-2026,Rest,,,,,6.8,7.7,45,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R32,Advanced,23-05-2026,Long Run,22.8,05:20,05:15,Yes,8.7,8.5,35,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R32,Advanced,24-05-2026,Easy Run,13.3,04:52,05:00,Yes,9.8,8.2,21,No,None,Great session. Felt fully recovered and executed the plan as written.
+R32,Advanced,25-05-2026,Rest,,,,,6.6,7.7,42,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R32,Advanced,26-05-2026,Interval Run,12.3,03:45,03:45,Yes,8.2,8.4,37,No,None,Great session. Felt fully recovered and executed the plan as written.
+R32,Advanced,27-05-2026,Easy Run,11.9,04:56,05:00,Yes,9.2,7.8,17,No,None,Great session. Felt fully recovered and executed the plan as written.
+R32,Advanced,28-05-2026,Tempo Run,4.6,05:15,04:15,No,10,7.8,16,No,None,Had to abandon workout. Legs felt completely empty and fatigued.
+R32,Advanced,29-05-2026,Rest,,,,,6.6,8.3,45,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R32,Advanced,30-05-2026,Long Run,28.8,05:25,05:15,Yes,8.5,7.7,33,No,None,Great session. Felt fully recovered and executed the plan as written.
+R33,Advanced,01-05-2026,Rest,,,,,1,8.3,98,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R33,Advanced,02-05-2026,Long Run,27,05:14,05:15,Yes,2.9,8,75,No,None,Great session. Felt fully recovered and executed the plan as written.
+R33,Advanced,03-05-2026,Easy Run,12.4,04:59,05:00,Yes,4,7.9,67,No,None,Great session. Felt fully recovered and executed the plan as written.
+R33,Advanced,04-05-2026,Rest,,,,,1.8,8.2,92,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R33,Advanced,05-05-2026,Interval Run,12.5,03:53,03:45,Yes,3.5,8.9,80,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R33,Advanced,06-05-2026,Easy Run,12.6,05:11,05:00,Yes,4.5,8.1,63,No,None,Great session. Felt fully recovered and executed the plan as written.
+R33,Advanced,07-05-2026,Tempo Run,12,04:08,04:15,Yes,6.8,7.7,44,No,None,Great session. Felt fully recovered and executed the plan as written.
+R33,Advanced,08-05-2026,Rest,,,,,4.2,7.8,68,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R33,Advanced,09-05-2026,Long Run,27.1,05:20,05:15,Yes,6.1,8.4,54,No,None,Great session. Felt fully recovered and executed the plan as written.
+R33,Advanced,10-05-2026,Easy Run,11.9,04:59,05:00,Yes,7.1,7.2,36,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R33,Advanced,11-05-2026,Rest,,,,,4.3,8.1,64,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R33,Advanced,12-05-2026,Interval Run,11.6,03:41,03:45,Yes,6,7.9,55,No,None,Great session. Felt fully recovered and executed the plan as written.
+R33,Advanced,13-05-2026,Easy Run,11.5,04:52,05:00,Yes,7,8,41,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R33,Advanced,14-05-2026,Tempo Run,13.8,04:20,04:15,Yes,9.3,8.1,20,No,None,Great session. Felt fully recovered and executed the plan as written.
+R33,Advanced,15-05-2026,Rest,,,,,5.9,8.8,57,No,None,Active recovery day. Legs feel refreshed and ready.
+R33,Advanced,16-05-2026,Long Run,30,05:13,05:15,Yes,7.8,8.1,35,No,None,Great session. Felt fully recovered and executed the plan as written.
+R33,Advanced,17-05-2026,Easy Run,11,04:58,05:00,Yes,8.8,8.2,33,No,None,Great session. Felt fully recovered and executed the plan as written.
+R33,Advanced,18-05-2026,Rest,,,,,5.7,8,53,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R33,Advanced,19-05-2026,Interval Run,11.4,03:43,03:45,Yes,7.4,7.9,40,No,None,Great session. Felt fully recovered and executed the plan as written.
+R33,Advanced,20-05-2026,Easy Run,11.8,05:00,05:00,Yes,8.5,7.9,26,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R33,Advanced,21-05-2026,Tempo Run,13.7,04:19,04:15,Yes,10,7.6,17,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R33,Advanced,22-05-2026,Rest,,,,,6.8,7.7,40,No,None,Active recovery day. Legs feel refreshed and ready.
+R33,Advanced,23-05-2026,Long Run,25.2,05:24,05:15,Yes,8.7,8.6,33,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R33,Advanced,24-05-2026,Easy Run,10.8,05:02,05:00,Yes,9.8,7.8,20,No,None,Great session. Felt fully recovered and executed the plan as written.
+R33,Advanced,25-05-2026,Rest,,,,,6.5,8.2,51,No,None,Active recovery day. Legs feel refreshed and ready.
+R33,Advanced,26-05-2026,Interval Run,12.6,03:53,03:45,Yes,8.2,8,33,No,None,Perfect workout. Followed the structure exactly and finished feeling strong.
+R33,Advanced,27-05-2026,Easy Run,10.6,04:58,05:00,Yes,9.2,7.4,22,No,None,Hit the target pace perfectly. Controlled breathing and smooth stride.
+R33,Advanced,28-05-2026,Tempo Run,12.6,04:14,04:15,Yes,10,8,25,No,None,Great session. Felt fully recovered and executed the plan as written.
+R33,Advanced,29-05-2026,Rest,,,,,6.7,8,45,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R33,Advanced,30-05-2026,Long Run,31.6,05:22,05:15,Yes,8.6,8.3,30,No,None,Felt balanced. Slept well last night and it showed in the pacing.
+R34,Advanced,01-05-2026,Rest,,,,,4.8,7.5,23,Yes,Calf,Resting due to Calf pain. Focused on light stretching and ice.
+R34,Advanced,02-05-2026,Rest,,,,,2.5,7.9,42,Yes,Calf,Active rehab for Calf. Doing mobility work today.
+R34,Advanced,03-05-2026,Rest,,,,,1,7.8,60,Yes,Calf,Resting due to Calf pain. Focused on light stretching and ice.
+R34,Advanced,04-05-2026,Rest,,,,,1,7.9,57,Yes,Calf,Nursing my Calf. Feels a bit stiff but slowly improving.
+R34,Advanced,05-05-2026,Rest,,,,,1,7,49,Yes,Calf,Active rehab for Calf. Doing mobility work today.
+R34,Advanced,06-05-2026,Rest,,,,,1,8.4,89,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R34,Advanced,07-05-2026,Easy Run,6.1,05:29,05:00,Yes,1.3,8.6,90,No,None,Felt stable and strong. Glad to be back in consistent training.
+R34,Advanced,08-05-2026,Rest,,,,,1,7.9,99,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R34,Advanced,09-05-2026,Easy Run,6.5,05:43,05:00,Yes,1.3,8.5,91,No,None,No pain at all. Pace is coming back naturally.
+R34,Advanced,10-05-2026,Easy Run,6.8,05:34,05:00,Yes,2.1,8.2,85,No,None,Recovery is going well. Mileage starting to feel normal again.
+R34,Advanced,11-05-2026,Rest,,,,,1,8.6,91,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R34,Advanced,12-05-2026,Easy Run,9.6,05:33,05:00,Yes,1.3,8.3,92,No,None,No pain at all. Pace is coming back naturally.
+R34,Advanced,13-05-2026,Rest,,,,,1,8.5,95,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R34,Advanced,14-05-2026,Easy Run,12.1,05:32,05:00,Yes,1.3,8.3,96,No,None,Recovery is going well. Mileage starting to feel normal again.
+R34,Advanced,15-05-2026,Rest,,,,,1,8.3,94,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R34,Advanced,16-05-2026,Easy Run,13.5,05:39,05:00,Yes,1.3,8.5,98,No,None,No pain at all. Pace is coming back naturally.
+R34,Advanced,17-05-2026,Tempo Run,14.9,04:55,04:15,Yes,2.6,8.1,80,No,None,No pain at all. Pace is coming back naturally.
+R34,Advanced,18-05-2026,Rest,,,,,1,8.1,96,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R34,Advanced,19-05-2026,Easy Run,11.5,04:57,05:00,Yes,1.6,8.5,92,No,None,Felt stable and strong. Glad to be back in consistent training.
+R34,Advanced,20-05-2026,Rest,,,,,1,8.3,97,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R34,Advanced,21-05-2026,Easy Run,12,04:51,05:00,Yes,1.6,8.4,94,No,None,No pain at all. Pace is coming back naturally.
+R34,Advanced,22-05-2026,Rest,,,,,1,8.3,93,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R34,Advanced,23-05-2026,Easy Run,13.1,05:01,05:00,Yes,1.6,7.3,81,No,None,Recovery is going well. Mileage starting to feel normal again.
+R34,Advanced,24-05-2026,Tempo Run,12.4,04:13,04:15,Yes,3.4,9.1,76,No,None,Recovery is going well. Mileage starting to feel normal again.
+R34,Advanced,25-05-2026,Rest,,,,,1.4,8.1,86,No,None,Active recovery day. Legs feel refreshed and ready.
+R34,Advanced,26-05-2026,Easy Run,11,04:49,05:00,Yes,1.9,8.6,88,No,None,Recovery is going well. Mileage starting to feel normal again.
+R34,Advanced,27-05-2026,Rest,,,,,1,8.5,99,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R34,Advanced,28-05-2026,Easy Run,10.2,05:04,05:00,Yes,1.6,7.6,83,No,None,Felt stable and strong. Glad to be back in consistent training.
+R34,Advanced,29-05-2026,Rest,,,,,1,8.7,98,No,None,Active recovery day. Legs feel refreshed and ready.
+R34,Advanced,30-05-2026,Easy Run,13.7,04:52,05:00,Yes,1.6,8.3,97,No,None,Recovery is going well. Mileage starting to feel normal again.
+R35,Advanced,01-05-2026,Easy Run,10.1,05:06,05:00,Yes,3.1,8.8,83,No,None,Felt amazing! Pace felt easier than last week.
+R35,Advanced,02-05-2026,Long Run,24.3,05:16,05:15,Yes,5.5,8.1,52,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R35,Advanced,03-05-2026,Rest,,,,,3.1,7.8,77,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R35,Advanced,04-05-2026,Rest,,,,,1.3,7.6,94,No,None,Active recovery day. Legs feel refreshed and ready.
+R35,Advanced,05-05-2026,Interval Run,8.4,03:49,03:45,Yes,3,7.6,77,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R35,Advanced,06-05-2026,Easy Run,10.1,04:47,05:00,Yes,4,7.8,69,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R35,Advanced,07-05-2026,Rest,,,,,1.9,7.8,84,No,None,Active recovery day. Legs feel refreshed and ready.
+R35,Advanced,08-05-2026,Rest,,,,,1,7.9,94,No,None,Active recovery day. Legs feel refreshed and ready.
+R35,Advanced,09-05-2026,Long Run,21,05:07,05:15,Yes,2.9,8.9,78,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R35,Advanced,10-05-2026,Easy Run,9.8,04:55,05:00,Yes,4,8.2,66,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R35,Advanced,11-05-2026,Rest,,,,,1.8,8.3,86,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R35,Advanced,12-05-2026,Interval Run,11.1,03:32,03:45,Yes,3.5,7.8,76,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R35,Advanced,13-05-2026,Easy Run,9.3,04:51,05:00,Yes,4.5,8.6,68,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R35,Advanced,14-05-2026,Tempo Run,13.6,03:58,04:15,Yes,6.8,7.9,43,No,None,Felt amazing! Pace felt easier than last week.
+R35,Advanced,15-05-2026,Rest,,,,,4.2,7.7,66,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R35,Advanced,16-05-2026,Long Run,30.1,04:59,05:15,Yes,6.1,7.7,44,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R35,Advanced,17-05-2026,Easy Run,12.8,04:42,05:00,Yes,7.1,7.5,38,No,None,Progress feels great. Running at suggested pace felt very comfortable.
+R35,Advanced,18-05-2026,Rest,,,,,4.1,8.9,65,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R35,Advanced,19-05-2026,Interval Run,10.7,03:34,03:45,Yes,5.8,8,53,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R35,Advanced,20-05-2026,Easy Run,12.2,04:46,05:00,Yes,6.8,8,46,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R35,Advanced,21-05-2026,Tempo Run,14.6,03:59,04:15,Yes,9.1,8.2,28,No,None,Felt amazing! Pace felt easier than last week.
+R35,Advanced,22-05-2026,Rest,,,,,5.9,8.4,51,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R35,Advanced,23-05-2026,Long Run,27.5,04:49,05:15,Yes,9.3,8,18,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R35,Advanced,24-05-2026,Easy Run,7,05:56,05:00,No,10,8,20,No,None,Had to abandon workout. Legs felt completely empty and fatigued.
+R35,Advanced,25-05-2026,Rest,,,,,6.7,7.8,44,No,None,Active recovery day. Legs feel refreshed and ready.
+R35,Advanced,26-05-2026,Interval Run,14.2,03:26,03:45,Yes,9.9,8.5,17,No,None,Increasing mileage safely. Aerobic capacity is definitely improving.
+R35,Advanced,27-05-2026,Easy Run,14.6,04:51,05:00,Yes,10,8.7,20,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R35,Advanced,28-05-2026,Tempo Run,13.3,04:02,04:15,Yes,10,8.6,23,No,None,Felt amazing! Pace felt easier than last week.
+R35,Advanced,29-05-2026,Rest,,,,,6.3,9.3,59,No,None,Active recovery day. Legs feel refreshed and ready.
+R35,Advanced,30-05-2026,Long Run,31.4,04:56,05:15,Yes,9.7,8.1,17,No,None,"Strong, consistent pacing. Recovery between km felt quick."
+R36,Advanced,01-05-2026,Rest,,,,,1,8.3,98,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R36,Advanced,02-05-2026,Long Run,25.8,05:24,05:15,Yes,2.9,7.7,79,No,None,Decent workout. Pace was steady and breathing controlled.
+R36,Advanced,03-05-2026,Easy Run,12.8,04:59,05:00,Yes,4,8.4,66,No,None,Solid run. A little tight in the calves but overall good.
+R36,Advanced,04-05-2026,Rest,,,,,1.6,8.9,90,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R36,Advanced,05-05-2026,Interval Run,11.5,03:44,03:45,Yes,3.2,8.7,84,No,None,Excellent session. Heart rate was low and energy was high.
+R36,Advanced,06-05-2026,Easy Run,10,04:55,05:00,Yes,4.2,8.9,72,No,None,Decent workout. Pace was steady and breathing controlled.
+R36,Advanced,07-05-2026,Tempo Run,15.9,04:10,04:15,Yes,7.3,6.4,29,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R36,Advanced,08-05-2026,Rest,,,,,4.3,8.8,69,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R36,Advanced,09-05-2026,Long Run,28.2,05:12,05:15,Yes,6.2,8.3,56,No,None,Solid run. A little tight in the calves but overall good.
+R36,Advanced,10-05-2026,Easy Run,13.9,05:11,05:00,Yes,7.2,8.2,38,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R36,Advanced,11-05-2026,Rest,,,,,4.5,7.8,62,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R36,Advanced,12-05-2026,Interval Run,12.3,03:49,03:45,Yes,6.2,7.8,45,No,None,"Standard run. Felt decent, keeping up consistency."
+R36,Advanced,13-05-2026,Easy Run,10.8,04:55,05:00,Yes,7.2,8.4,44,No,None,Struggled today. Even the easy pace felt like a chore.
+R36,Advanced,14-05-2026,Tempo Run,15.8,04:07,04:15,Yes,9.5,7.4,20,No,None,Struggled today. Even the easy pace felt like a chore.
+R36,Advanced,15-05-2026,Rest,,,,,6.2,8.2,51,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R36,Advanced,16-05-2026,Long Run,30.6,05:26,05:15,Yes,8.1,8.7,35,No,None,Struggled today. Even the easy pace felt like a chore.
+R36,Advanced,17-05-2026,Easy Run,13,05:08,05:00,No,10,7.9,1,Yes,Ankle,"Felt some pain in Ankle yesterday, keeping it completely rested today."
+R36,Advanced,18-05-2026,Rest,,,,,6.5,8.6,14,Yes,Ankle,"Felt some pain in Ankle yesterday, keeping it completely rested today."
+R36,Advanced,19-05-2026,Rest,,,,,4,7.5,31,Yes,Ankle,Resting due to Ankle pain. Focused on light stretching and ice.
+R36,Advanced,20-05-2026,Rest,,,,,1.8,8.4,54,Yes,Ankle,Active rehab for Ankle. Doing mobility work today.
+R36,Advanced,21-05-2026,Tempo Run,14.1,04:25,04:15,Yes,2.8,8.5,78,No,None,Solid run. A little tight in the calves but overall good.
+R36,Advanced,22-05-2026,Rest,,,,,1,7.5,98,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R36,Advanced,23-05-2026,Long Run,27.4,05:16,05:15,Yes,2.9,8.1,75,No,None,"Standard run. Felt decent, keeping up consistency."
+R36,Advanced,24-05-2026,Easy Run,13.7,04:52,05:00,Yes,4,8.1,69,No,None,"Standard run. Felt decent, keeping up consistency."
+R36,Advanced,25-05-2026,Rest,,,,,2,7.7,81,No,None,Active recovery day. Legs feel refreshed and ready.
+R36,Advanced,26-05-2026,Interval Run,11.3,03:49,03:45,Yes,3.7,8.4,73,No,None,Decent workout. Pace was steady and breathing controlled.
+R36,Advanced,27-05-2026,Easy Run,11.1,05:04,05:00,Yes,4.8,8.5,67,No,None,Decent workout. Pace was steady and breathing controlled.
+R36,Advanced,28-05-2026,Tempo Run,16,04:17,04:15,Yes,7.1,8.8,47,No,None,Barely finished. Energy levels are low. Need more sleep.
+R36,Advanced,29-05-2026,Rest,,,,,4.4,7.9,64,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R36,Advanced,30-05-2026,Long Run,24.8,05:10,05:15,Yes,6.3,7.9,49,No,None,Solid run. A little tight in the calves but overall good.
+R37,Advanced,01-05-2026,Rest,,,,,1.3,8,87,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R37,Advanced,02-05-2026,Long Run,24.7,05:23,05:15,Yes,3.2,7.6,77,No,None,Decent workout. Pace was steady and breathing controlled.
+R37,Advanced,03-05-2026,Easy Run,11.4,04:59,05:00,Yes,4.2,8.1,66,No,None,Decent workout. Pace was steady and breathing controlled.
+R37,Advanced,04-05-2026,Rest,,,,,1.9,8.7,90,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R37,Advanced,05-05-2026,Interval Run,11.3,03:49,03:45,Yes,3.5,7.9,72,No,None,"Standard run. Felt decent, keeping up consistency."
+R37,Advanced,06-05-2026,Easy Run,12.7,05:02,05:00,Yes,4.5,8,64,No,None,"Standard run. Felt decent, keeping up consistency."
+R37,Advanced,07-05-2026,Tempo Run,15.9,04:11,04:15,Yes,6.8,8.3,51,No,None,Solid run. A little tight in the calves but overall good.
+R37,Advanced,08-05-2026,Rest,,,,,3.9,8.8,70,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R37,Advanced,09-05-2026,Long Run,29.6,05:17,05:15,Yes,5.8,8.6,59,No,None,Solid run. A little tight in the calves but overall good.
+R37,Advanced,10-05-2026,Easy Run,13.3,05:05,05:00,Yes,6.8,8.6,42,No,None,Decent workout. Pace was steady and breathing controlled.
+R37,Advanced,11-05-2026,Rest,,,,,4,8.3,70,No,None,Active recovery day. Legs feel refreshed and ready.
+R37,Advanced,12-05-2026,Interval Run,10.6,03:47,03:45,Yes,5.7,7.6,55,No,None,Decent workout. Pace was steady and breathing controlled.
+R37,Advanced,13-05-2026,Easy Run,10.8,04:58,05:00,Yes,6.8,8.4,48,No,None,"Standard run. Felt decent, keeping up consistency."
+R37,Advanced,14-05-2026,Tempo Run,12.4,04:19,04:15,Yes,9.1,7.9,24,No,None,Struggled today. Even the easy pace felt like a chore.
+R37,Advanced,15-05-2026,Rest,,,,,6,8,51,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R37,Advanced,16-05-2026,Long Run,26.1,05:10,05:15,Yes,7.9,7.7,37,No,None,Barely finished. Energy levels are low. Need more sleep.
+R37,Advanced,17-05-2026,Easy Run,12.5,05:08,05:00,Yes,9,8.4,29,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R37,Advanced,18-05-2026,Rest,,,,,5.8,8.1,55,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R37,Advanced,19-05-2026,Interval Run,12.6,03:49,03:45,Yes,7.5,7.7,31,No,None,Barely finished. Energy levels are low. Need more sleep.
+R37,Advanced,20-05-2026,Easy Run,11.4,05:06,05:00,Yes,8.6,9.1,30,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R37,Advanced,21-05-2026,Tempo Run,14.4,04:20,04:15,Yes,10,8.9,20,No,None,Barely finished. Energy levels are low. Need more sleep.
+R37,Advanced,22-05-2026,Rest,,,,,6.7,8.1,53,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R37,Advanced,23-05-2026,Long Run,26.4,05:08,05:15,Yes,8.6,8.3,33,No,None,Struggled today. Even the easy pace felt like a chore.
+R37,Advanced,24-05-2026,Easy Run,10.2,04:43,05:00,No,10,8.1,1,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R37,Advanced,25-05-2026,Rest,,,,,6.9,7,2,Yes,Knee,"Felt some pain in Knee yesterday, keeping it completely rested today."
+R37,Advanced,26-05-2026,Rest,,,,,4.1,8.2,36,Yes,Knee,Complete rest. Waiting for Knee to heal before running again.
+R37,Advanced,27-05-2026,Rest,,,,,1.7,8.9,55,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R37,Advanced,28-05-2026,Rest,,,,,1,7.7,56,Yes,Knee,Nursing my Knee. Feels a bit stiff but slowly improving.
+R37,Advanced,29-05-2026,Rest,,,,,1,8.1,63,Yes,Knee,Complete rest. Waiting for Knee to heal before running again.
+R37,Advanced,30-05-2026,Rest,,,,,1,7.7,56,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R38,Advanced,01-05-2026,Rest,,,,,1,8.3,97,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R38,Advanced,02-05-2026,Long Run,27.4,05:14,05:15,Yes,2.9,7.9,80,No,None,"Standard run. Felt decent, keeping up consistency."
+R38,Advanced,03-05-2026,Easy Run,13.1,04:48,05:00,Yes,4,8.5,63,No,None,Decent workout. Pace was steady and breathing controlled.
+R38,Advanced,04-05-2026,Rest,,,,,1.6,9.2,97,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R38,Advanced,05-05-2026,Interval Run,12.9,03:47,03:45,Yes,3.2,9.2,76,No,None,Decent workout. Pace was steady and breathing controlled.
+R38,Advanced,06-05-2026,Easy Run,11.8,04:54,05:00,Yes,4.2,7.8,65,No,None,Decent workout. Pace was steady and breathing controlled.
+R38,Advanced,07-05-2026,Tempo Run,12.9,04:18,04:15,Yes,6.5,7.9,46,No,None,"Standard run. Felt decent, keeping up consistency."
+R38,Advanced,08-05-2026,Rest,,,,,3.7,8.6,71,No,None,Active recovery day. Legs feel refreshed and ready.
+R38,Advanced,09-05-2026,Long Run,30.1,05:15,05:15,Yes,5.6,7,51,No,None,"Standard run. Felt decent, keeping up consistency."
+R38,Advanced,10-05-2026,Easy Run,13.7,05:01,05:00,Yes,6.6,7.3,44,No,None,Solid run. A little tight in the calves but overall good.
+R38,Advanced,11-05-2026,Rest,,,,,3.8,8.8,78,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R38,Advanced,12-05-2026,Interval Run,10.1,03:40,03:45,Yes,5.5,8.4,58,No,None,Solid run. A little tight in the calves but overall good.
+R38,Advanced,13-05-2026,Easy Run,13.6,05:01,05:00,Yes,6.5,7.8,45,No,None,Decent workout. Pace was steady and breathing controlled.
+R38,Advanced,14-05-2026,Tempo Run,14.4,04:15,04:15,Yes,8.8,7.3,22,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R38,Advanced,15-05-2026,Rest,,,,,5.7,7.9,57,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R38,Advanced,16-05-2026,Long Run,31.1,05:11,05:15,Yes,7.6,8.9,44,No,None,Barely finished. Energy levels are low. Need more sleep.
+R38,Advanced,17-05-2026,Easy Run,10.1,05:00,05:00,Yes,8.7,8.4,30,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R38,Advanced,18-05-2026,Rest,,,,,5.4,9.1,64,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R38,Advanced,19-05-2026,Interval Run,11.5,03:41,03:45,Yes,7.1,8.8,46,No,None,Struggled today. Even the easy pace felt like a chore.
+R38,Advanced,20-05-2026,Easy Run,10.1,05:09,05:00,Yes,8.2,8.5,38,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R38,Advanced,21-05-2026,Tempo Run,14.2,04:22,04:15,Yes,10,8.9,17,No,None,Barely finished. Energy levels are low. Need more sleep.
+R38,Advanced,22-05-2026,Rest,,,,,6.5,8.6,51,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R38,Advanced,23-05-2026,Long Run,28.2,05:13,05:15,Yes,8.4,7.2,27,No,None,Struggled today. Even the easy pace felt like a chore.
+R38,Advanced,24-05-2026,Easy Run,12.7,04:53,05:00,No,10,8.2,1,Yes,Calf,"Felt some pain in Calf yesterday, keeping it completely rested today."
+R38,Advanced,25-05-2026,Rest,,,,,6.8,7.6,10,Yes,Calf,Active rehab for Calf. Doing mobility work today.
+R38,Advanced,26-05-2026,Rest,,,,,4.2,7.6,31,Yes,Calf,Nursing my Calf. Feels a bit stiff but slowly improving.
+R38,Advanced,27-05-2026,Rest,,,,,2.2,7.4,49,Yes,Calf,Resting due to Calf pain. Focused on light stretching and ice.
+R38,Advanced,28-05-2026,Rest,,,,,1,7.2,61,Yes,Calf,Complete rest. Waiting for Calf to heal before running again.
+R38,Advanced,29-05-2026,Rest,,,,,1,7.6,64,Yes,Calf,Complete rest. Waiting for Calf to heal before running again.
+R38,Advanced,30-05-2026,Long Run,31.8,05:22,05:15,Yes,3.4,8.2,78,No,None,Decent workout. Pace was steady and breathing controlled.
+R39,Advanced,01-05-2026,Rest,,,,,1.3,8,98,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R39,Advanced,02-05-2026,Long Run,25.2,05:12,05:15,Yes,3.2,8.7,79,No,None,"Standard run. Felt decent, keeping up consistency."
+R39,Advanced,03-05-2026,Easy Run,13.3,04:57,05:00,Yes,4.2,9.3,75,No,None,Solid run. A little tight in the calves but overall good.
+R39,Advanced,04-05-2026,Rest,,,,,2.1,7.8,82,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R39,Advanced,05-05-2026,Interval Run,12,03:46,03:45,Yes,3.8,7.9,66,No,None,Solid run. A little tight in the calves but overall good.
+R39,Advanced,06-05-2026,Easy Run,13.2,05:01,05:00,Yes,4.8,8,61,No,None,Decent workout. Pace was steady and breathing controlled.
+R39,Advanced,07-05-2026,Tempo Run,12.8,04:13,04:15,Yes,7.1,9.1,41,No,None,Barely finished. Energy levels are low. Need more sleep.
+R39,Advanced,08-05-2026,Rest,,,,,4.6,7.1,59,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R39,Advanced,09-05-2026,Long Run,27.4,05:13,05:15,Yes,6.5,8.5,51,No,None,"Standard run. Felt decent, keeping up consistency."
+R39,Advanced,10-05-2026,Easy Run,10.4,04:59,05:00,Yes,7.5,8.1,42,No,None,Struggled today. Even the easy pace felt like a chore.
+R39,Advanced,11-05-2026,Rest,,,,,4.5,8.7,68,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R39,Advanced,12-05-2026,Interval Run,12.7,03:43,03:45,Yes,6.2,8.6,55,No,None,Decent workout. Pace was steady and breathing controlled.
+R39,Advanced,13-05-2026,Easy Run,12.4,05:11,05:00,Yes,7.2,7.5,34,No,None,Barely finished. Energy levels are low. Need more sleep.
+R39,Advanced,14-05-2026,Tempo Run,14.9,04:14,04:15,Yes,9.5,8,23,No,None,Barely finished. Energy levels are low. Need more sleep.
+R39,Advanced,15-05-2026,Rest,,,,,6.3,7.8,44,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R39,Advanced,16-05-2026,Long Run,22.2,05:23,05:15,Yes,8.2,9,36,No,None,Barely finished. Energy levels are low. Need more sleep.
+R39,Advanced,17-05-2026,Easy Run,10.5,04:59,05:00,No,10,7.7,1,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R39,Advanced,18-05-2026,Rest,,,,,6.7,7.9,10,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R39,Advanced,19-05-2026,Rest,,,,,3.9,8.4,34,Yes,Shin,"Felt some pain in Shin yesterday, keeping it completely rested today."
+R39,Advanced,20-05-2026,Rest,,,,,1.4,9.4,59,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R39,Advanced,21-05-2026,Rest,,,,,1,7.5,54,Yes,Shin,Resting due to Shin pain. Focused on light stretching and ice.
+R39,Advanced,22-05-2026,Rest,,,,,1,7.3,56,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R39,Advanced,23-05-2026,Rest,,,,,1,8.8,56,Yes,Shin,Active rehab for Shin. Doing mobility work today.
+R39,Advanced,24-05-2026,Rest,,,,,1,7.7,56,Yes,Shin,Nursing my Shin. Feels a bit stiff but slowly improving.
+R39,Advanced,25-05-2026,Rest,,,,,1,8.7,94,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R39,Advanced,26-05-2026,Interval Run,12.8,03:48,03:45,Yes,2.7,7.7,77,No,None,"Standard run. Felt decent, keeping up consistency."
+R39,Advanced,27-05-2026,Easy Run,11.2,05:04,05:00,Yes,3.8,8.1,75,No,None,Decent workout. Pace was steady and breathing controlled.
+R39,Advanced,28-05-2026,Tempo Run,12.1,04:14,04:15,Yes,6.1,7.9,49,No,None,"Standard run. Felt decent, keeping up consistency."
+R39,Advanced,29-05-2026,Rest,,,,,3.5,8.1,72,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R39,Advanced,30-05-2026,Long Run,27.8,05:28,05:15,Yes,5.4,7.6,56,No,None,"Standard run. Felt decent, keeping up consistency."
+R40,Advanced,01-05-2026,Rest,,,,,1,8.2,92,No,None,Active recovery day. Legs feel refreshed and ready.
+R40,Advanced,02-05-2026,Long Run,30.5,05:08,05:15,Yes,2.9,8,74,No,None,Solid run. A little tight in the calves but overall good.
+R40,Advanced,03-05-2026,Easy Run,12.3,05:02,05:00,Yes,4,8.4,68,No,None,Decent workout. Pace was steady and breathing controlled.
+R40,Advanced,04-05-2026,Rest,,,,,1.7,8.8,92,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R40,Advanced,05-05-2026,Interval Run,12.9,03:44,03:45,Yes,3.4,9.4,79,No,None,Decent workout. Pace was steady and breathing controlled.
+R40,Advanced,06-05-2026,Easy Run,12.6,04:56,05:00,Yes,4.5,8.3,65,No,None,"Standard run. Felt decent, keeping up consistency."
+R40,Advanced,07-05-2026,Tempo Run,15.3,04:13,04:15,Yes,6.8,8.4,45,No,None,Solid run. A little tight in the calves but overall good.
+R40,Advanced,08-05-2026,Rest,,,,,4,8.4,70,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R40,Advanced,09-05-2026,Long Run,24.4,05:29,05:15,Yes,5.9,8.7,59,No,None,Solid run. A little tight in the calves but overall good.
+R40,Advanced,10-05-2026,Easy Run,13.6,05:01,05:00,Yes,7,7.2,41,No,None,Decent workout. Pace was steady and breathing controlled.
+R40,Advanced,11-05-2026,Rest,,,,,4.3,8,63,No,None,Active recovery day. Legs feel refreshed and ready.
+R40,Advanced,12-05-2026,Interval Run,12.7,03:44,03:45,Yes,6,8.2,53,No,None,"Standard run. Felt decent, keeping up consistency."
+R40,Advanced,13-05-2026,Easy Run,10.3,05:01,05:00,Yes,7,9.4,50,No,None,Decent workout. Pace was steady and breathing controlled.
+R40,Advanced,14-05-2026,Tempo Run,15.7,04:18,04:15,Yes,9.3,7.5,19,No,None,Struggled today. Even the easy pace felt like a chore.
+R40,Advanced,15-05-2026,Rest,,,,,6.1,7.9,56,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R40,Advanced,16-05-2026,Long Run,30.4,05:20,05:15,Yes,8,8.7,37,No,None,Barely finished. Energy levels are low. Need more sleep.
+R40,Advanced,17-05-2026,Easy Run,13.9,05:14,05:00,Yes,9.1,8.6,28,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R40,Advanced,18-05-2026,Rest,,,,,5.9,8.3,58,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R40,Advanced,19-05-2026,Interval Run,12.8,03:42,03:45,Yes,7.6,9,38,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R40,Advanced,20-05-2026,Easy Run,11.6,05:09,05:00,Yes,8.7,9.7,33,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R40,Advanced,21-05-2026,Tempo Run,13.5,04:24,04:15,Yes,10,9.2,22,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R40,Advanced,22-05-2026,Rest,,,,,6.7,7.9,42,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R40,Advanced,23-05-2026,Long Run,26.7,05:22,05:15,Yes,8.6,8.1,34,No,None,Struggled today. Even the easy pace felt like a chore.
+R40,Advanced,24-05-2026,Easy Run,12.4,05:02,05:00,Yes,9.7,8,22,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R40,Advanced,25-05-2026,Rest,,,,,6.3,8.6,53,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R40,Advanced,26-05-2026,Interval Run,11.7,03:47,03:45,Yes,8,8,39,No,None,Barely finished. Energy levels are low. Need more sleep.
+R40,Advanced,27-05-2026,Easy Run,12.1,05:12,05:00,Yes,9.1,7.9,25,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R40,Advanced,28-05-2026,Tempo Run,14.4,04:21,04:15,Yes,10,8.4,20,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R40,Advanced,29-05-2026,Rest,,,,,6.8,7.6,44,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R40,Advanced,30-05-2026,Long Run,26.3,05:17,05:15,Yes,8.7,8.2,27,No,None,Struggled today. Even the easy pace felt like a chore.
+R41,Advanced,01-05-2026,Easy Run,13,04:52,05:00,Yes,3.6,7.4,71,No,None,"Standard run. Felt decent, keeping up consistency."
+R41,Advanced,02-05-2026,Long Run,25.2,05:25,05:15,Yes,6,8.7,63,No,None,"Standard run. Felt decent, keeping up consistency."
+R41,Advanced,03-05-2026,Easy Run,11.1,04:51,05:00,Yes,7.5,8.1,39,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R41,Advanced,04-05-2026,Rest,,,,,4.7,7.9,62,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R41,Advanced,05-05-2026,Interval Run,12.8,03:47,03:45,Yes,6.4,8,46,No,None,"Standard run. Felt decent, keeping up consistency."
+R41,Advanced,06-05-2026,Easy Run,13,04:55,05:00,Yes,7.5,8.4,41,No,None,Barely finished. Energy levels are low. Need more sleep.
+R41,Advanced,07-05-2026,Tempo Run,12.7,04:16,04:15,No,10,7.2,1,Yes,Calf,Nursing my Calf. Feels a bit stiff but slowly improving.
+R41,Advanced,08-05-2026,Rest,,,,,6.7,7.9,14,Yes,Calf,Complete rest. Waiting for Calf to heal before running again.
+R41,Advanced,09-05-2026,Rest,,,,,3.9,8.4,32,Yes,Calf,Complete rest. Waiting for Calf to heal before running again.
+R41,Advanced,10-05-2026,Rest,,,,,1.9,7.7,50,Yes,Calf,"Felt some pain in Calf yesterday, keeping it completely rested today."
+R41,Advanced,11-05-2026,Rest,,,,,1,7.8,54,Yes,Calf,Complete rest. Waiting for Calf to heal before running again.
+R41,Advanced,12-05-2026,Interval Run,11,03:44,03:45,Yes,3.2,7.7,72,No,None,"Standard run. Felt decent, keeping up consistency."
+R41,Advanced,13-05-2026,Easy Run,11.9,04:56,05:00,Yes,4.2,8.7,77,No,None,Decent workout. Pace was steady and breathing controlled.
+R41,Advanced,14-05-2026,Tempo Run,15.3,04:05,04:15,Yes,6.5,7.3,41,No,None,Decent workout. Pace was steady and breathing controlled.
+R41,Advanced,15-05-2026,Rest,,,,,3.6,8.9,77,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R41,Advanced,16-05-2026,Long Run,30.8,05:12,05:15,Yes,5.5,8.7,57,No,None,Decent workout. Pace was steady and breathing controlled.
+R41,Advanced,17-05-2026,Easy Run,12.9,05:05,05:00,Yes,6.5,8,47,No,None,Solid run. A little tight in the calves but overall good.
+R41,Advanced,18-05-2026,Rest,,,,,3.8,8.2,73,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R41,Advanced,19-05-2026,Interval Run,11.4,03:44,03:45,Yes,5.5,8.2,56,No,None,"Standard run. Felt decent, keeping up consistency."
+R41,Advanced,20-05-2026,Easy Run,13.9,05:02,05:00,Yes,6.5,7.9,43,No,None,Solid run. A little tight in the calves but overall good.
+R41,Advanced,21-05-2026,Tempo Run,13.1,04:02,04:15,Yes,8.8,8.7,33,No,None,Struggled today. Even the easy pace felt like a chore.
+R41,Advanced,22-05-2026,Rest,,,,,5.6,8.3,53,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R41,Advanced,23-05-2026,Long Run,28.6,05:16,05:15,Yes,7.5,8.2,35,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R41,Advanced,24-05-2026,Easy Run,10.7,05:02,05:00,Yes,8.6,9.2,28,No,None,Barely finished. Energy levels are low. Need more sleep.
+R41,Advanced,25-05-2026,Rest,,,,,5.5,8.2,55,No,None,Active recovery day. Legs feel refreshed and ready.
+R41,Advanced,26-05-2026,Interval Run,11.3,03:54,03:45,Yes,7.2,8.6,47,No,None,Barely finished. Energy levels are low. Need more sleep.
+R41,Advanced,27-05-2026,Easy Run,11.7,04:58,05:00,Yes,8.2,8.6,35,No,None,Barely finished. Energy levels are low. Need more sleep.
+R41,Advanced,28-05-2026,Tempo Run,13.8,04:13,04:15,No,10,8,1,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R41,Advanced,29-05-2026,Rest,,,,,6.7,8,12,Yes,Knee,Complete rest. Waiting for Knee to heal before running again.
+R41,Advanced,30-05-2026,Rest,,,,,4.2,7.4,30,Yes,Knee,Resting due to Knee pain. Focused on light stretching and ice.
+R42,Advanced,01-05-2026,Rest,,,,,1,8.1,94,No,None,Active recovery day. Legs feel refreshed and ready.
+R42,Advanced,02-05-2026,Long Run,23,05:26,05:15,Yes,2.9,8.6,79,No,None,"Standard run. Felt decent, keeping up consistency."
+R42,Advanced,03-05-2026,Easy Run,12,04:59,05:00,Yes,4,9,76,No,None,Solid run. A little tight in the calves but overall good.
+R42,Advanced,04-05-2026,Rest,,,,,1.9,8.1,80,No,None,Active recovery day. Legs feel refreshed and ready.
+R42,Advanced,05-05-2026,Interval Run,11.8,03:43,03:45,Yes,3.5,8,72,No,None,"Standard run. Felt decent, keeping up consistency."
+R42,Advanced,06-05-2026,Easy Run,10.5,04:57,05:00,Yes,4.5,8,68,No,None,Solid run. A little tight in the calves but overall good.
+R42,Advanced,07-05-2026,Tempo Run,14.5,04:19,04:15,Yes,6.8,8.6,47,No,None,Decent workout. Pace was steady and breathing controlled.
+R42,Advanced,08-05-2026,Easy Run,10.8,05:03,05:00,Yes,8.8,7.9,27,No,None,Struggled today. Even the easy pace felt like a chore.
+R42,Advanced,09-05-2026,Long Run,28,05:13,05:15,Yes,10,8.7,18,No,None,Barely finished. Energy levels are low. Need more sleep.
+R42,Advanced,10-05-2026,Easy Run,12.4,05:10,05:00,No,10,8.6,1,Yes,Knee,Resting due to Knee pain. Focused on light stretching and ice.
+R42,Advanced,11-05-2026,Rest,,,,,6.6,8.4,13,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R42,Advanced,12-05-2026,Rest,,,,,4.1,7.6,29,Yes,Knee,Resting due to Knee pain. Focused on light stretching and ice.
+R42,Advanced,13-05-2026,Rest,,,,,2.3,6.8,41,Yes,Knee,Resting due to Knee pain. Focused on light stretching and ice.
+R42,Advanced,14-05-2026,Rest,,,,,1,8,65,Yes,Knee,Active rehab for Knee. Doing mobility work today.
+R42,Advanced,15-05-2026,Rest,,,,,1,8.3,59,Yes,Knee,Complete rest. Waiting for Knee to heal before running again.
+R42,Advanced,16-05-2026,Long Run,31.4,05:12,05:15,Yes,3.4,9.2,77,No,None,Solid run. A little tight in the calves but overall good.
+R42,Advanced,17-05-2026,Easy Run,12,05:07,05:00,Yes,4.5,8.1,61,No,None,"Standard run. Felt decent, keeping up consistency."
+R42,Advanced,18-05-2026,Rest,,,,,2.3,8,83,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R42,Advanced,19-05-2026,Interval Run,12.5,03:46,03:45,Yes,4,8.1,67,No,None,Decent workout. Pace was steady and breathing controlled.
+R42,Advanced,20-05-2026,Easy Run,13.3,04:57,05:00,Yes,5,8.5,59,No,None,"Standard run. Felt decent, keeping up consistency."
+R42,Advanced,21-05-2026,Tempo Run,13.3,04:20,04:15,Yes,7.3,8.8,43,No,None,Barely finished. Energy levels are low. Need more sleep.
+R42,Advanced,22-05-2026,Easy Run,12.6,04:50,05:00,Yes,9.3,7.5,19,No,None,Struggled today. Even the easy pace felt like a chore.
+R42,Advanced,23-05-2026,Long Run,14.9,06:33,05:15,No,10,7.5,1,Yes,Hamstring,Nursing my Hamstring. Feels a bit stiff but slowly improving.
+R42,Advanced,24-05-2026,Rest,,,,,6.7,7.8,7,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R42,Advanced,25-05-2026,Rest,,,,,4,8.1,31,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R42,Advanced,26-05-2026,Rest,,,,,1.9,7.9,52,Yes,Hamstring,"Felt some pain in Hamstring yesterday, keeping it completely rested today."
+R42,Advanced,27-05-2026,Rest,,,,,1,7.6,54,Yes,Hamstring,Resting due to Hamstring pain. Focused on light stretching and ice.
+R42,Advanced,28-05-2026,Rest,,,,,1,7.9,57,Yes,Hamstring,Complete rest. Waiting for Hamstring to heal before running again.
+R42,Advanced,29-05-2026,Rest,,,,,1,7.1,53,Yes,Hamstring,Nursing my Hamstring. Feels a bit stiff but slowly improving.
+R42,Advanced,30-05-2026,Rest,,,,,1,7.8,59,Yes,Hamstring,"Felt some pain in Hamstring yesterday, keeping it completely rested today."
+R43,Advanced,01-05-2026,Rest,,,,,1,8.2,96,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R43,Advanced,02-05-2026,Long Run,28.8,05:11,05:15,Yes,2.9,7.8,75,No,None,Decent workout. Pace was steady and breathing controlled.
+R43,Advanced,03-05-2026,Easy Run,11.9,04:55,05:00,Yes,4,8.4,68,No,None,Decent workout. Pace was steady and breathing controlled.
+R43,Advanced,04-05-2026,Rest,,,,,1.8,8.5,89,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R43,Advanced,05-05-2026,Interval Run,12.3,03:49,03:45,Yes,3.5,8.4,74,No,None,Solid run. A little tight in the calves but overall good.
+R43,Advanced,06-05-2026,Easy Run,11.3,04:57,05:00,Yes,4.5,8.4,63,No,None,Solid run. A little tight in the calves but overall good.
+R43,Advanced,07-05-2026,Tempo Run,14,04:13,04:15,Yes,6.8,8,47,No,None,Decent workout. Pace was steady and breathing controlled.
+R43,Advanced,08-05-2026,Rest,,,,,4,8.3,63,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R43,Advanced,09-05-2026,Long Run,23.6,05:10,05:15,Yes,5.9,7.9,57,No,None,Solid run. A little tight in the calves but overall good.
+R43,Advanced,10-05-2026,Easy Run,12.8,05:07,05:00,Yes,7,8.1,45,No,None,Decent workout. Pace was steady and breathing controlled.
+R43,Advanced,11-05-2026,Rest,,,,,4.4,7.5,64,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R43,Advanced,12-05-2026,Interval Run,11.2,03:46,03:45,Yes,6.1,7.8,51,No,None,Solid run. A little tight in the calves but overall good.
+R43,Advanced,13-05-2026,Easy Run,11.8,05:01,05:00,Yes,7.1,8.2,40,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R43,Advanced,14-05-2026,Rest,,,,,4.5,7.4,59,No,None,Active recovery day. Legs feel refreshed and ready.
+R43,Advanced,15-05-2026,Rest,,,,,2.3,8,82,No,None,Active recovery day. Legs feel refreshed and ready.
+R43,Advanced,16-05-2026,Long Run,29,05:06,05:15,Yes,4.2,7.4,62,No,None,"Standard run. Felt decent, keeping up consistency."
+R43,Advanced,17-05-2026,Easy Run,12,05:03,05:00,Yes,5.2,8.2,65,No,None,Decent workout. Pace was steady and breathing controlled.
+R43,Advanced,18-05-2026,Rest,,,,,2.8,8.1,78,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R43,Advanced,19-05-2026,Interval Run,12.3,03:49,03:45,Yes,4.5,7.4,64,No,None,Decent workout. Pace was steady and breathing controlled.
+R43,Advanced,20-05-2026,Easy Run,12.9,04:55,05:00,Yes,5.5,8.3,55,No,None,"Standard run. Felt decent, keeping up consistency."
+R43,Advanced,21-05-2026,Tempo Run,14.7,04:19,04:15,Yes,7.8,7.6,33,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R43,Advanced,22-05-2026,Rest,,,,,4.9,8,59,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R43,Advanced,23-05-2026,Long Run,29.8,05:25,05:15,Yes,6.8,8.2,51,No,None,"Standard run. Felt decent, keeping up consistency."
+R43,Advanced,24-05-2026,Rest,,,,,4.4,7,56,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R43,Advanced,25-05-2026,Rest,,,,,2,8.8,86,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R43,Advanced,26-05-2026,Interval Run,10.8,03:49,03:45,Yes,3.7,7.2,62,No,None,Solid run. A little tight in the calves but overall good.
+R43,Advanced,27-05-2026,Easy Run,10.8,05:01,05:00,Yes,4.8,7.8,65,No,None,"Standard run. Felt decent, keeping up consistency."
+R43,Advanced,28-05-2026,Tempo Run,12.6,04:17,04:15,Yes,7.1,8.1,40,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R43,Advanced,29-05-2026,Rest,,,,,4.1,8.9,71,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R43,Advanced,30-05-2026,Long Run,23,05:08,05:15,Yes,6,9,59,No,None,Solid run. A little tight in the calves but overall good.
+R44,Advanced,01-05-2026,Rest,,,,,1,7.9,95,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R44,Advanced,02-05-2026,Long Run,24.6,05:08,05:15,Yes,2.9,8.2,80,No,None,Decent workout. Pace was steady and breathing controlled.
+R44,Advanced,03-05-2026,Easy Run,13.7,04:55,05:00,Yes,4,8.3,68,No,None,Solid run. A little tight in the calves but overall good.
+R44,Advanced,04-05-2026,Rest,,,,,1.8,8.2,88,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R44,Advanced,05-05-2026,Interval Run,11.3,03:43,03:45,Yes,3.5,9.1,82,No,None,Excellent session. Heart rate was low and energy was high.
+R44,Advanced,06-05-2026,Easy Run,10.7,05:05,05:00,Yes,4.5,7.7,63,No,None,Decent workout. Pace was steady and breathing controlled.
+R44,Advanced,07-05-2026,Tempo Run,13.2,04:13,04:15,Yes,6.8,8.3,44,No,None,"Standard run. Felt decent, keeping up consistency."
+R44,Advanced,08-05-2026,Rest,,,,,3.9,8.8,76,No,None,Active recovery day. Legs feel refreshed and ready.
+R44,Advanced,09-05-2026,Long Run,26.9,05:16,05:15,Yes,5.8,8.5,54,No,None,"Standard run. Felt decent, keeping up consistency."
+R44,Advanced,10-05-2026,Easy Run,12.3,04:55,05:00,Yes,6.8,7.6,42,No,None,Solid run. A little tight in the calves but overall good.
+R44,Advanced,11-05-2026,Rest,,,,,4,8.3,68,No,None,Active recovery day. Legs feel refreshed and ready.
+R44,Advanced,12-05-2026,Interval Run,11.6,03:41,03:45,Yes,5.7,8.7,54,No,None,Solid run. A little tight in the calves but overall good.
+R44,Advanced,13-05-2026,Easy Run,11.7,05:03,05:00,Yes,6.8,8.2,44,No,None,Solid run. A little tight in the calves but overall good.
+R44,Advanced,14-05-2026,Rest,,,,,4.2,7.5,69,No,None,Active recovery day. Legs feel refreshed and ready.
+R44,Advanced,15-05-2026,Rest,,,,,1.9,8.6,83,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R44,Advanced,16-05-2026,Long Run,30.2,05:22,05:15,Yes,3.8,7.8,71,No,None,Solid run. A little tight in the calves but overall good.
+R44,Advanced,17-05-2026,Easy Run,12.8,05:07,05:00,Yes,4.8,7.8,61,No,None,Solid run. A little tight in the calves but overall good.
+R44,Advanced,18-05-2026,Rest,,,,,2.5,8.1,80,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R44,Advanced,19-05-2026,Interval Run,11.7,03:48,03:45,Yes,4.2,8.1,69,No,None,Decent workout. Pace was steady and breathing controlled.
+R44,Advanced,20-05-2026,Easy Run,10.7,05:04,05:00,Yes,5.2,8,57,No,None,Solid run. A little tight in the calves but overall good.
+R44,Advanced,21-05-2026,Tempo Run,15.8,04:16,04:15,Yes,7.5,7.4,40,No,None,Struggled today. Even the easy pace felt like a chore.
+R44,Advanced,22-05-2026,Rest,,,,,4.4,9.1,66,No,None,Active recovery day. Legs feel refreshed and ready.
+R44,Advanced,23-05-2026,Long Run,27.4,05:19,05:15,Yes,6.3,7.4,44,No,None,"Standard run. Felt decent, keeping up consistency."
+R44,Advanced,24-05-2026,Easy Run,11,05:07,05:00,Yes,7.3,8.3,38,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R44,Advanced,25-05-2026,Rest,,,,,4.7,7.3,60,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R44,Advanced,26-05-2026,Interval Run,11.3,03:43,03:45,Yes,6.4,8.6,47,No,None,Solid run. A little tight in the calves but overall good.
+R44,Advanced,27-05-2026,Easy Run,11.1,05:00,05:00,Yes,7.5,8.3,36,No,None,Barely finished. Energy levels are low. Need more sleep.
+R44,Advanced,28-05-2026,Rest,,,,,4.6,8.3,60,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R44,Advanced,29-05-2026,Rest,,,,,2.4,7.9,81,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R44,Advanced,30-05-2026,Long Run,29.9,05:23,05:15,Yes,4.3,8.5,71,No,None,Solid run. A little tight in the calves but overall good.
+R45,Advanced,01-05-2026,Rest,,,,,1,7.8,92,No,None,Active recovery day. Legs feel refreshed and ready.
+R45,Advanced,02-05-2026,Long Run,25,05:08,05:15,Yes,2.9,8.5,76,No,None,"Standard run. Felt decent, keeping up consistency."
+R45,Advanced,03-05-2026,Easy Run,12.9,05:17,05:00,Yes,4,8.4,68,No,None,"Standard run. Felt decent, keeping up consistency."
+R45,Advanced,04-05-2026,Rest,,,,,2,7.6,84,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R45,Advanced,05-05-2026,Interval Run,10.9,03:38,03:45,Yes,3.7,8.5,70,No,None,"Standard run. Felt decent, keeping up consistency."
+R45,Advanced,06-05-2026,Easy Run,13.5,05:09,05:00,Yes,4.8,9,65,No,None,Solid run. A little tight in the calves but overall good.
+R45,Advanced,07-05-2026,Tempo Run,13,04:07,04:15,Yes,7.1,8.8,45,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R45,Advanced,08-05-2026,Rest,,,,,4.3,8.1,69,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R45,Advanced,09-05-2026,Long Run,23.6,05:16,05:15,Yes,6.2,8.3,57,No,None,Decent workout. Pace was steady and breathing controlled.
+R45,Advanced,10-05-2026,Easy Run,11.5,05:01,05:00,Yes,7.2,8.7,41,No,None,Barely finished. Energy levels are low. Need more sleep.
+R45,Advanced,11-05-2026,Rest,,,,,4.3,8.7,68,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R45,Advanced,12-05-2026,Interval Run,12.7,03:53,03:45,Yes,6,8.8,55,No,None,"Standard run. Felt decent, keeping up consistency."
+R45,Advanced,13-05-2026,Easy Run,11.7,05:07,05:00,Yes,7,8.6,46,No,None,Solid run. A little tight in the calves but overall good.
+R45,Advanced,14-05-2026,Rest,,,,,4.4,7.4,56,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R45,Advanced,15-05-2026,Rest,,,,,2.1,8.5,91,No,None,Active recovery day. Legs feel refreshed and ready.
+R45,Advanced,16-05-2026,Long Run,29,05:16,05:15,Yes,4,7.9,70,No,None,"Standard run. Felt decent, keeping up consistency."
+R45,Advanced,17-05-2026,Easy Run,10.7,04:53,05:00,Yes,5,7.5,62,No,None,"Standard run. Felt decent, keeping up consistency."
+R45,Advanced,18-05-2026,Rest,,,,,2.6,8.4,84,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R45,Advanced,19-05-2026,Interval Run,10.6,03:38,03:45,Yes,4.2,7.4,63,No,None,Decent workout. Pace was steady and breathing controlled.
+R45,Advanced,20-05-2026,Easy Run,10.3,04:55,05:00,Yes,5.2,7.3,48,No,None,Decent workout. Pace was steady and breathing controlled.
+R45,Advanced,21-05-2026,Tempo Run,12.5,04:13,04:15,Yes,7.5,7.8,35,No,None,Barely finished. Energy levels are low. Need more sleep.
+R45,Advanced,22-05-2026,Rest,,,,,4.6,8.4,66,No,None,Rest day. Feeling good and look forward to tomorrow's run.
+R45,Advanced,23-05-2026,Long Run,25.8,05:13,05:15,Yes,6.5,9.2,50,No,None,Decent workout. Pace was steady and breathing controlled.
+R45,Advanced,24-05-2026,Easy Run,12.2,05:02,05:00,Yes,7.5,8.2,42,No,None,Heavy legs from the start. Felt sluggish throughout the session.
+R45,Advanced,25-05-2026,Rest,,,,,4.7,8.1,61,No,None,Active recovery day. Legs feel refreshed and ready.
+R45,Advanced,26-05-2026,Interval Run,11,03:40,03:45,Yes,6.4,8.7,49,No,None,Decent workout. Pace was steady and breathing controlled.
+R45,Advanced,27-05-2026,Easy Run,11.9,04:46,05:00,Yes,7.5,8.4,37,No,None,Struggled today. Even the easy pace felt like a chore.
+R45,Advanced,28-05-2026,Rest,,,,,4.7,7.8,59,No,None,Good rest day. Spent time rolling out calves and hamstrings.
+R45,Advanced,29-05-2026,Rest,,,,,2.3,8.6,86,No,None,Felt good to rest today. Focused on hydration and nutrition.
+R45,Advanced,30-05-2026,Long Run,23.8,05:17,05:15,Yes,4.2,8.6,69,No,None,Decent workout. Pace was steady and breathing controlled.

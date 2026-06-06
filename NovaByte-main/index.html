@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RecoverAI - Athlete Recovery System</title>
+  <link rel="stylesheet" href="/src/index.css">
+  <!-- Chart.js for beautiful interactive trends -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+  <!-- Loading Overlay -->
+  <div id="loadingOverlay" class="loading-overlay">
+    <div class="spinner"></div>
+    <div class="loading-text" id="loadingText">Seeding athlete recovery database...</div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <!-- Firebase Configuration Modal -->
+  <div id="configModal" class="modal-overlay">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Firebase Configuration</h3>
+        <button id="closeConfigBtn" class="modal-close">&times;</button>
+      </div>
+      <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1rem;">
+        Paste your Firebase client SDK configuration JSON below to connect this MVP to your live Firebase project.
+      </p>
+      <form id="firebaseConfigForm">
+        <div class="form-group">
+          <label for="configJson">Firebase Config Object (JSON)</label>
+          <textarea id="configJson" class="form-control" rows="8"
+            placeholder='{&#10;  "apiKey": "...",&#10;  "authDomain": "...",&#10;  "projectId": "...",&#10;  "storageBucket": "...",&#10;  "messagingSenderId": "...",&#10;  "appId": "..."&#10;}'></textarea>
+        </div>
+        <div style="display: flex; gap: 0.5rem; justify-content: flex-end;">
+          <button type="button" id="useMockModeBtn" class="btn btn-secondary">Use Mock Mode</button>
+          <button type="submit" class="btn btn-primary">Save & Connect</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- AUTHENTICATION VIEWS CONTAINER -->
+  <div id="authContainer" class="auth-container">
+
+    <!-- Login Card -->
+    <div id="loginCard" class="card auth-card">
+      <div class="auth-header">
+        <div
+          style="display: inline-flex; width: 44px; height: 44px; background: var(--color-accent); border-radius: 10px; align-items: center; justify-content: center; font-weight: 800; font-size: 1.5rem;">
+          N</div>
+        <h2>Welcome Back</h2>
+        <p>Enter your Runner ID &amp; password to access your recovery metrics</p>
+        <p style="font-size:0.78rem; color: var(--color-accent); margin-top: 0.25rem;">💡 Hint: Your password is the
+          same as your Runner ID (e.g. R01 / R01)</p>
+      </div>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="loginRunnerId">Runner ID</label>
+          <input type="text" id="loginRunnerId" class="form-control" placeholder="e.g. R01" required>
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" class="form-control" placeholder="••••••••" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Log In</button>
+      </form>
+      <div class="auth-footer">
+        Don't have an account? <a href="#" id="toRegisterLink">Register here</a>
+      </div>
+    </div>
+
+    <!-- Registration Card -->
+    <div id="registerCard" class="card auth-card" style="display: none;">
+      <div class="auth-header">
+        <div
+          style="display: inline-flex; width: 44px; height: 44px; background: var(--color-accent); border-radius: 10px; align-items: center; justify-content: center; font-weight: 800; font-size: 1.5rem;">
+          N</div>
+        <h2>Create Account</h2>
+        <p>Register as a runner to track recovery stats</p>
+      </div>
+      <form id="registerForm">
+        <div class="form-group">
+          <label for="registerName">Full Name</label>
+          <input type="text" id="registerName" class="form-control" placeholder="John Doe" required>
+        </div>
+        <div class="form-group">
+          <label for="registerRunnerId">Runner ID</label>
+          <input type="text" id="registerRunnerId" class="form-control" placeholder="e.g. R46" required>
+        </div>
+        <div class="form-group">
+          <label for="registerPassword">Password</label>
+          <input type="password" id="registerPassword" class="form-control" placeholder="••••••••" required>
+        </div>
+        <div class="form-group">
+          <label for="registerLevel">Runner Level</label>
+          <select id="registerLevel" class="form-control" required>
+            <option value="Beginner">Beginner</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Advanced">Advanced</option>
+          </select>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div class="form-group">
+            <label for="registerAge">Age</label>
+            <input type="number" id="registerAge" class="form-control" placeholder="30" min="15" max="100" required>
+          </div>
+          <div class="form-group">
+            <label for="registerWeight">Weight (kg)</label>
+            <input type="number" id="registerWeight" class="form-control" placeholder="70" min="30" max="200" required>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Register</button>
+      </form>
+      <div class="auth-footer">
+        Already have an account? <a href="#" id="toLoginLink">Log In here</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- MAIN APPLICATION LAYOUT -->
+  <div id="appLayout" class="app-layout" style="display: none;">
+
+    <!-- Sidebar -->
+    <aside>
+      <div class="sidebar-logo">
+        <div class="sidebar-logo-icon">N</div>
+        <span class="sidebar-logo-text">RecoverAI</span>
+      </div>
+
+      <nav>
+        <a id="navDashboard" class="nav-link active">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path
+              d="M4 6a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+          </svg>
+          <span class="nav-text">Dashboard</span>
+        </a>
+        <a id="navLogWorkout" class="nav-link">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M12 4v16m8-8H4" />
+          </svg>
+          <span class="nav-text">Log Workout</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-profile-badge">
+          <div class="user-avatar" id="sidebarAvatar">R</div>
+          <div class="user-meta">
+            <div class="user-name" id="sidebarName">Runner Name</div>
+            <div class="user-level" id="sidebarLevel">Level</div>
+          </div>
+        </div>
+
+        <button id="openConfigBtn" class="btn btn-secondary"
+          style="width: 100%; margin-bottom: 0.75rem; font-size: 0.8rem; padding: 0.5rem;">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path
+              d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+            <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+          <span>Firebase Setup</span>
+        </button>
+
+        <div class="mode-toggle-panel">
+          <div>Mode: <span id="currentModeText" class="mode-badge mock">Mock</span></div>
+        </div>
+
+        <button id="logoutBtn" class="btn btn-danger"
+          style="width: 100%; margin-top: 1rem; padding: 0.5rem; font-size: 0.8rem;">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+          </svg>
+          <span>Log Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main>
+
+      <!-- DASHBOARD VIEW -->
+      <section id="dashboardView" class="view-section active">
+        <div class="page-header">
+          <div>
+            <h1>Athlete Dashboard</h1>
+            <p style="color: var(--text-secondary); font-size: 0.9rem;">Monitor recovery metrics, pace violations, and
+              overtraining thresholds.</p>
+          </div>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="card" style="margin-bottom: 1.5rem; padding: 1rem;">
+          <div class="filter-bar">
+            <!-- Date range filtering (affects charts & metric cards only. History table always shows all records) -->
+            <div class="filter-group" style="min-width: 130px;">
+              <label for="filterStartDate">Start Date <span
+                  style="color:var(--text-muted);font-size:0.7rem;">(charts)</span></label>
+              <input type="date" id="filterStartDate" class="form-control" value="2024-01-01">
+            </div>
+            <div class="filter-group" style="min-width: 130px;">
+              <label for="filterEndDate">End Date <span
+                  style="color:var(--text-muted);font-size:0.7rem;">(charts)</span></label>
+              <input type="date" id="filterEndDate" class="form-control" value="2026-12-31">
+            </div>
+          </div>
+        </div>
+
+        <!-- Overtraining Danger Alert -->
+        <div id="overtrainingAlert" class="overtraining-banner" style="display: none;">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path
+              d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+          </svg>
+          <div>
+            <strong>Overtraining Risk Detected!</strong>
+            <span style="font-size: 0.85rem; display: block; font-weight: normal; margin-top: 0.1rem; color: #fecaca;">
+              This athlete exhibits chronic high fatigue, poor sleep hours, and declining recovery. Rest is strongly
+              advised.
+            </span>
+          </div>
+        </div>
+
+        <!-- Injury Monitor Panel -->
+        <div id="injuryAlert" class="card"
+          style="border-left: 4px solid var(--status-fatigue-text); margin-bottom: 1.5rem; display: none; background: rgba(239,68,68,0.05);">
+          <div style="display: flex; gap: 1rem; align-items: flex-start;">
+            <div style="color: var(--status-fatigue-text);">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path
+                  d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636" />
+              </svg>
+            </div>
+            <div>
+              <h4 style="color: var(--text-primary); font-size: 1rem;">Active Injury Alert: <span id="injuryTypeLabel"
+                  style="color: var(--status-fatigue-text)">None</span></h4>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 0.25rem;" id="injuryDetailsText">
+                Active injury history: Sidelined. Running is restricted.
+              </p>
+              <div
+                style="margin-top: 0.5rem; font-size: 0.85rem; padding: 0.5rem; background: rgba(0, 0, 0, 0.2); border-radius: 6px;"
+                id="injuryRecommendationText">
+                <strong>Rehab Plan:</strong> Complete rest. Focus on static stretching and rehabilitation exercises.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dashboard Grid Row 1 (Core Cards) -->
+        <div class="dashboard-grid" style="margin-bottom: 1.5rem;">
+
+          <!-- Recovery Score Card -->
+          <div class="card col-4">
+            <h3 style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 1rem;">Recovery Status</h3>
+            <div class="recovery-card-body">
+              <div class="score-display">
+                <svg class="score-ring-svg">
+                  <circle class="score-ring-bg" cx="60" cy="60" r="52"></circle>
+                  <circle class="score-ring-fill" id="scoreRing" cx="60" cy="60" r="52" stroke-dasharray="326.7"
+                    stroke-dashoffset="326.7"></circle>
+                </svg>
+                <div class="score-text">
+                  <span id="scoreNumber">--</span>
+                  <span>SCORE</span>
+                </div>
+              </div>
+              <div class="recovery-meta">
+                <span id="statusLabel" class="recovery-status-label status-recovered">Fully Recovered</span>
+                <p style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.3;" id="statusDesc">
+                  Excellent condition. Body is fully recovered and prepared for optimal performance.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recent Workout Card -->
+          <div class="card col-4">
+            <h3 style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 1rem;">Recent Logged Activity</h3>
+            <div id="recentWorkoutEmpty"
+              style="display: none; padding: 1.5rem 0; text-align: center; color: var(--text-muted);">
+              No workouts logged in selected range.
+            </div>
+            <div id="recentWorkoutDetails">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                <span id="recentWorkoutType" style="font-size: 1.15rem; font-weight: 700;">Easy Run</span>
+                <span id="recentWorkoutDate" style="font-size: 0.8rem; color: var(--text-secondary);">2026-05-30</span>
+              </div>
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 0.75rem;">
+                <div class="kpi-box" style="padding: 0.5rem;">
+                  <div class="kpi-val" id="recentWorkoutDist" style="font-size: 1.35rem;">8.5 <span
+                      style="font-size: 0.75rem; font-weight: 500;">km</span></div>
+                  <div class="kpi-title" style="font-size: 0.65rem;">Distance</div>
+                </div>
+                <div class="kpi-box" style="padding: 0.5rem;">
+                  <div class="kpi-val" id="recentWorkoutCompleted" style="font-size: 1.35rem;">Yes</div>
+                  <div class="kpi-title" style="font-size: 0.65rem;">Completed</div>
+                </div>
+              </div>
+              <div
+                style="font-size: 0.85rem; color: var(--text-secondary); display: flex; flex-direction: column; gap: 0.25rem;">
+                <div>Actual Pace: <strong id="recentWorkoutPace" style="color: var(--text-primary);">5:45
+                    min/km</strong></div>
+                <div>Suggested Pace: <span id="recentWorkoutSuggested" style="color: var(--text-muted);">6:00
+                    min/km</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Recovery Summary Indicators -->
+          <div class="card col-4">
+            <h3 style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 1rem;">Recovery Indicators</h3>
+            <div class="kpi-row" style="margin-bottom: 1rem;">
+              <div class="kpi-box">
+                <div class="kpi-val" id="summarySleep">--</div>
+                <div class="kpi-title">Sleep (h)</div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-val" id="summaryFatigue">--</div>
+                <div class="kpi-title">Fatigue</div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-val" id="summaryInjury" style="font-size: 1.1rem; padding: 0.35rem 0;">No</div>
+                <div class="kpi-title">Injury</div>
+              </div>
+            </div>
+            <div class="insight-card card" id="recommendationCard"
+              style="padding: 0.75rem 1rem; border-radius: 10px; background: rgba(255,255,255,0.01);">
+              <h4
+                style="font-size: 0.8rem; text-transform: uppercase; color: var(--text-muted); letter-spacing: 0.05em; margin-bottom: 0.25rem;">
+                AI Recovery Recommendation</h4>
+              <p id="recommendationText" style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.3;">
+                Ensure proper sleep. Follow the planned easy recovery jogs.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Dashboard Grid Row 2 (Charts + Analytics) -->
+        <div class="dashboard-grid" style="margin-bottom: 1.5rem;">
+
+          <!-- Interactive Timeline Card -->
+          <div class="card col-8">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+              <h3 style="font-size: 1rem; color: var(--text-secondary);">Athlete Recovery Timeline</h3>
+              <div class="chart-tabs">
+                <button class="chart-tab-btn active" data-chart="recovery">Recovery</button>
+                <button class="chart-tab-btn" data-chart="fatigue">Fatigue</button>
+                <button class="chart-tab-btn" data-chart="sleep">Sleep</button>
+                <button class="chart-tab-btn" data-chart="mileage">Mileage</button>
+              </div>
+            </div>
+            <div class="chart-container">
+              <canvas id="timelineChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Pace Analysis and Insights -->
+          <div class="card col-4">
+            <h3 style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 1rem;">Pace & Load Analysis</h3>
+
+            <div style="display: flex; flex-direction: column; gap: 1rem;">
+
+              <!-- Pace Compliance Panel -->
+              <div id="paceComplianceBox" class="insight-card card"
+                style="padding: 1rem; border-radius: 12px; background: rgba(0,0,0,0.15);">
+                <div style="font-weight: 600; font-size: 0.9rem; margin-bottom: 0.35rem;">Pace Compliance</div>
+                <p id="paceComplianceText" style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.3;">
+                  Pace complies with suggestions. Good training discipline.
+                </p>
+              </div>
+
+              <!-- General Insights Panel -->
+              <div class="card" style="padding: 1rem; border-radius: 12px; background: rgba(0,0,0,0.15);">
+                <div style="font-weight: 600; font-size: 0.9rem; margin-bottom: 0.5rem;">Insights & Warnings</div>
+                <div style="display: flex; flex-direction: column; gap: 0.5rem;" id="insightsList">
+                  <div class="insight-item">
+                    <span class="insight-icon info">i</span>
+                    <span class="insight-text" id="insightText1">Weekly load is currently within suggested
+                      guidelines.</span>
+                  </div>
+                  <div class="insight-item">
+                    <span class="insight-icon alert">!</span>
+                    <span class="insight-text" id="insightText2">Sleep is slightly inconsistent. Aim for 8+
+                      hours.</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Dashboard Grid Row 3 (History Logs Table) -->
+        <div class="card col-12" style="margin-bottom: 1.5rem;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+            <h3 style="font-size: 1rem; color: var(--text-secondary);">Workout Logging History</h3>
+            <span style="font-size:0.75rem; color:var(--text-muted);">All records · most recent first</span>
+          </div>
+          <div class="table-container" style="max-height: 480px; overflow-y: auto;">
+            <table>
+              <thead style="position:sticky; top:0; z-index:1; background: var(--bg-secondary);">
+                <tr>
+                  <th>Date</th>
+                  <th>Workout Type</th>
+                  <th>Distance (km)</th>
+                  <th>Actual Pace</th>
+                  <th>Suggested Pace</th>
+                  <th>Sleep (h)</th>
+                  <th>Fatigue</th>
+                  <th>Recovery Score</th>
+                  <th>Injury status</th>
+                  <th>Notes</th>
+                </tr>
+              </thead>
+              <tbody id="workoutHistoryTableBody">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </section>
+
+
+      <!-- WORKOUT LOGGER VIEW -->
+      <section id="logWorkoutView" class="view-section">
+        <div class="page-header">
+          <div>
+            <h1>Log New Workout</h1>
+            <p style="color: var(--text-secondary); font-size: 0.9rem;">Record daily run stats and recovery metrics to
+              update your profile.</p>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+
+          <!-- Logging Form Card -->
+          <div class="card col-8">
+            <form id="workoutLogForm">
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+
+                <div class="form-group">
+                  <label for="logDate">Date</label>
+                  <input type="date" id="logDate" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="logWorkoutType">Workout Type</label>
+                  <select id="logWorkoutType" class="form-control" required>
+                    <option value="Rest">Rest</option>
+                    <option value="Easy Run">Easy Run</option>
+                    <option value="Tempo Run">Tempo Run</option>
+                    <option value="Interval Run">Interval Run</option>
+                    <option value="Long Run">Long Run</option>
+                  </select>
+                </div>
+
+              </div>
+
+              <!-- Run specifics (hidden for Rest) -->
+              <div id="runSpecificsFields"
+                style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 0.5rem;">
+                <div class="form-group">
+                  <label for="logDistance">Distance (km)</label>
+                  <input type="number" id="logDistance" class="form-control" step="0.1" min="0.1" max="100"
+                    placeholder="e.g. 8.5">
+                </div>
+
+                <div class="form-group">
+                  <label for="logActualPace">Actual Pace (MM:SS)</label>
+                  <input type="text" id="logActualPace" class="form-control" placeholder="e.g. 5:45"
+                    pattern="^[0-9]+:[0-5][0-9]$">
+                </div>
+
+                <div class="form-group">
+                  <label for="logSuggestedPace">Suggested Pace (MM:SS)</label>
+                  <input type="text" id="logSuggestedPace" class="form-control" placeholder="e.g. 6:00"
+                    pattern="^[0-9]+:[0-5][0-9]$">
+                </div>
+              </div>
+
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.5rem;">
+
+                <div class="form-group">
+                  <label for="logSleep">Sleep Duration (Hours)</label>
+                  <input type="number" id="logSleep" class="form-control" step="0.1" min="1" max="24"
+                    placeholder="e.g. 7.5" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="logFatigue">Fatigue Score (1 - 10)</label>
+                  <input type="number" id="logFatigue" class="form-control" min="1" max="10"
+                    placeholder="1 = fresh, 10 = exhausted" required>
+                </div>
+
+              </div>
+
+              <!-- Injury Details -->
+              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.5rem;">
+
+                <div class="form-group">
+                  <label for="logInjuryFlag">Injury Present?</label>
+                  <select id="logInjuryFlag" class="form-control" required>
+                    <option value="No">No</option>
+                    <option value="Yes">Yes</option>
+                  </select>
+                </div>
+
+                <div class="form-group" id="injuryTypeGroup" style="display: none;">
+                  <label for="logInjuryType">Injury Type</label>
+                  <select id="logInjuryType" class="form-control">
+                    <option value="None">None</option>
+                    <option value="Calf">Calf</option>
+                    <option value="Knee">Knee</option>
+                    <option value="Hamstring">Hamstring</option>
+                    <option value="Shin">Shin</option>
+                    <option value="Ankle">Ankle</option>
+                  </select>
+                </div>
+
+              </div>
+
+              <div class="form-group" style="margin-top: 0.5rem;">
+                <label for="logNotes">Runner Notes / Comments</label>
+                <textarea id="logNotes" class="form-control" rows="3"
+                  placeholder="How did you feel? Any muscle soreness or tightness?"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="margin-top: 1rem; width: 100%;">Save Activity
+                Log</button>
+            </form>
+          </div>
+
+          <!-- Instant Calculations Preview Panel -->
+          <div class="card col-4">
+            <h3 style="font-size: 1rem; color: var(--text-secondary); margin-bottom: 1.5rem;">Live Score Preview</h3>
+
+            <div
+              style="display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2rem 0; background: rgba(0,0,0,0.15); border-radius: 12px; margin-bottom: 1.5rem;">
+              <div
+                style="font-size: 4rem; font-weight: 800; font-family: 'Outfit', sans-serif; line-height: 1; color: var(--color-accent);"
+                id="previewScore">100</div>
+              <div
+                style="font-size: 0.8rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em; margin-top: 0.5rem;">
+                Estimated Recovery Score</div>
+              <span id="previewStatus" class="recovery-status-label status-recovered"
+                style="margin-top: 1rem; margin-bottom: 0;">Fully Recovered</span>
+            </div>
+
+            <div style="font-size: 0.85rem; color: var(--text-secondary);">
+              <h4 style="color: var(--text-primary); font-size: 0.9rem; margin-bottom: 0.5rem;">Calculation Factors:
+              </h4>
+              <ul style="list-style-type: none; display: flex; flex-direction: column; gap: 0.5rem;">
+                <li style="display: flex; justify-content: space-between;"><span>Baseline Score:</span>
+                  <strong>100</strong>
+                </li>
+                <li style="display: flex; justify-content: space-between;"><span>Fatigue Penalty:</span> <strong
+                    id="previewFatigueFactor">0</strong></li>
+                <li style="display: flex; justify-content: space-between;"><span>Sleep Adjustment:</span> <strong
+                    id="previewSleepFactor">0</strong></li>
+                <li style="display: flex; justify-content: space-between;"><span>Workout Penalty:</span> <strong
+                    id="previewWorkoutFactor">0</strong></li>
+                <li style="display: flex; justify-content: space-between;"><span>Injury Penalty:</span> <strong
+                    id="previewInjuryFactor">0</strong></li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- AI COACH CHAT BUBBLE + PANEL                        -->
+  <!-- ═══════════════════════════════════════════════════ -->
+
+  <!-- Floating Chat Bubble Button -->
+  <button id="chatBubbleBtn" class="chat-bubble-btn" title="Ask AI Coach" style="display:none;">
+    <svg id="chatBubbleIcon" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"
+      viewBox="0 0 24 24">
+      <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" />
+    </svg>
+    <svg id="chatCloseIcon" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5"
+      viewBox="0 0 24 24" style="display:none;">
+      <path d="M18 6L6 18M6 6l12 12" />
+    </svg>
+    <span id="chatUnreadBadge" class="chat-unread-badge" style="display:none;">1</span>
+  </button>
+
+  <!-- Slide-up Chat Panel -->
+  <div id="chatPanel" class="chat-panel">
+
+    <!-- Panel Header -->
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <div class="chat-avatar-bot">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M12 2a2 2 0 012 2v1h3a2 2 0 012 2v10a2 2 0 01-2 2H7a2 2 0 01-2-2V7a2 2 0 012-2h3V4a2 2 0 012-2zm0 2v1H8V7h8V4h-4zM7 9v8h10V9H7zm2 2h2v4H9v-4zm4 0h2v4h-2v-4z" />
+          </svg>
+        </div>
+        <div>
+          <div class="chat-bot-name">RecoverAI Coach</div>
+          <div class="chat-bot-status"><span class="chat-status-dot"></span> Ready to help</div>
+        </div>
+      </div>
+      <div class="chat-header-actions">
+        <button id="chatClearBtn" class="chat-icon-btn" title="Clear chat">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6" />
+          </svg>
+        </button>
+        <button id="chatSettingsBtn" class="chat-icon-btn" title="API Key Settings">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path
+              d="M10.3 4.3c.4-1.8 2.9-1.8 3.4 0a1.7 1.7 0 002.6 1.1c1.5-1 3.3.8 2.4 2.4a1.7 1.7 0 001.1 2.6c1.8.4 1.8 2.9 0 3.4a1.7 1.7 0 00-1.1 2.6c1 1.5-.8 3.3-2.4 2.4a1.7 1.7 0 00-2.6 1.1c-.4 1.8-2.9 1.8-3.4 0a1.7 1.7 0 00-2.6-1.1c-1.5 1-3.3-.8-2.4-2.4A1.7 1.7 0 004.2 14c-1.8-.4-1.8-2.9 0-3.4a1.7 1.7 0 001.1-2.6C4.3 6.5 6 4.7 7.6 5.7a1.7 1.7 0 002.6-1.1z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- API Key Setup Banner (shown if no key saved) -->
+    <div id="chatApiKeyBanner" class="chat-api-banner" style="display:none;">
+      <div class="chat-api-banner-content">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path
+            d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.74 5.74L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.59a1 1 0 01.29-.7l5.46-5.46A6 6 0 1121 9z" />
+        </svg>
+        <span>Enter your OpenAI API Key to activate</span>
+      </div>
+      <div class="chat-api-input-row">
+        <input type="password" id="chatApiKeyInput" class="chat-api-input" placeholder="sk-...">
+        <button id="chatApiKeySaveBtn" class="chat-api-save-btn">Save</button>
+      </div>
+    </div>
+
+    <!-- Messages Container -->
+    <div id="chatMessages" class="chat-messages">
+      <!-- Populated by JS -->
+    </div>
+
+    <!-- Quick Actions -->
+    <div id="chatQuickActions" class="chat-quick-actions">
+      <button class="chat-quick-btn" data-action="nutrition">🥗 Nutrition Tips</button>
+      <button class="chat-quick-btn" data-action="recovery">🧘 Recovery Plan</button>
+      <button class="chat-quick-btn" data-action="injury">🩹 Injury Help</button>
+      <button class="chat-quick-btn" data-action="sleep">😴 Sleep Advice</button>
+    </div>
+
+    <!-- Input Bar -->
+    <div class="chat-input-bar">
+      <textarea id="chatInput" class="chat-input" placeholder="Ask about nutrition, recovery, injuries..."
+        rows="1"></textarea>
+      <button id="chatSendBtn" class="chat-send-btn" title="Send">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z" />
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Main script loaded as ES Module -->
+  <script type="module" src="/src/app.js"></script>
+</body>
+
+</html>
